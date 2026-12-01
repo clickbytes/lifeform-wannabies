@@ -1,8 +1,8 @@
 # Projekt LIFE
 
-[Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. Wersja **0.2.0** łączy 15 pozycji katalogu z badaniami nad źródłami węgla, tworzeniem przedziałów, dziedziczeniem, zależnością od gospodarzy, zanikiem i fosylizacją. Zawiera też porównanie harmonogramu pomiarów z archiwum Raman z Omanu oraz model wykrywania krótkotrwałych obiektów.
+[Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. Wersja **0.3.0** obejmuje [audyt 20 pytań](life.md#wyniki-audytu-20-pytań), w tym porównanie zapisów pojedynczych mikrożeli, odczyt udziału aktywnych komórek w odwiercie BA3A oraz porównanie wyglądu osłon na materiale o znanej genezie. Przykład WF4-1 ze Strelley Pool pokazuje, jak sprawdzić interpretację niejednoznacznej skamieniałości na kolejnych obrazach tego samego okazu.
 
-Plan następnej iteracji zawiera [20 pytań badawczych do v0.3.0](iteracje/plan-v0.3.0.md) wraz z materiałem do sprawdzenia i kryteriami oceny.
+[Plan v0.3.0](iteracje/plan-v0.3.0.md) zachowuje pytania i kryteria oceny zapisane przed audytem. Numeracja w manuskrypcie pozwala zestawić plan z wynikami. Stan manuskryptu, od którego zaczynał się audyt, odtwarza polecenie `git show v0.2.0:life.md`.
 
 ## Kompilacja
 
@@ -24,7 +24,8 @@ Cytowanie pojedynczej pracy ma postać `[@uwins]`, a grupy publikacji `[@dodd; @
 
 | Wydanie | Data | Zakres |
 |---|---|---|
+| `v0.3.0` | 1 grudnia 2026 | Wyniki dla 20 pytań, rycina S3C i spis BA3A, historie pojedynczych żeli, kontrola ścian i okaz WF4-1. |
 | `v0.2.0` | 1 grudnia 2026 | Powiązania między etapami, kontrole empiryczne, audyt metadanych i analiza wpływu odstępu między obserwacjami. |
 | `v0.1.0` | 1 grudnia 2026 | Katalog 15 przypadków, cztery studia zapisu kopalnego i pierwsza kompilowalna wersja pracy. |
 
-Zmiany w manuskrypcie pomiędzy wydaniami pokazuje `git diff v0.1.0 v0.2.0 -- life.md`. Przy kolejnym wydaniu zaktualizuj numer i datę w pracy, zbuduj ją i oznacz odpowiadający jej commit nowym tagiem.
+Zmiany w manuskrypcie pomiędzy wydaniami pokazuje `git diff v0.2.0 v0.3.0 -- life.md`. Przy kolejnym wydaniu zaktualizuj numer i datę w pracy, zbuduj ją i oznacz odpowiadający jej commit nowym tagiem.
