@@ -38,7 +38,7 @@ def measurements(sheet, arm):
     return results
 
 
-def transfer_correlation(sheet, readings, generation, arm):
+def transfer_map(sheet, generation, arm):
     rows = iter(sheet.values)
     header = next(rows)
     donor_column, = [i for i in range(len(header) - 1)
@@ -50,13 +50,39 @@ def transfer_correlation(sheet, readings, generation, arm):
             continue
         donor = row[donor_column].strip("' ")
         a, b = literal_eval(row[donor_column + 1])
-        if donor in parents or a == b or a in children or b in children:
-            raise ValueError('Repeated assignment in transfer map')
-        parents[donor] = mean([readings[generation + 1][a], readings[generation + 1][b]])
+        if donor not in WELLS or donor in parents or a == b or a in children or b in children:
+            raise ValueError('Invalid assignment in transfer map')
+        parents[donor] = (a, b)
         children.update([a, b])
     if len(parents) != 48 or children != WELLS:
         raise ValueError('Incomplete transfer map')
-    return correlation([readings[generation][key] for key in parents], list(parents.values()))
+    return parents
+
+
+def transfer_correlation(sheet, readings, generation, arm):
+    pairs = transfer_map(sheet, generation, arm)
+    return correlation([readings[generation][donor] for donor in pairs],
+                       [mean(readings[generation + 1][child] for child in children)
+                        for children in pairs.values()])
+
+
+def summarize_founders(folder):
+    print('file,arm,G0,G1,G2,G3,G4,G5,G6,G7,G8,G9,G10')
+    for replicate in (1, 2, 3):
+        path = folder / f'FR{replicate}_log.xlsx'
+        book = load_workbook(path, read_only=True, data_only=True)
+        try:
+            for label, arm in [('dr', 'D'), ('sel', 'S')]:
+                founders = {well: well for well in WELLS}
+                counts = [len(founders)]
+                for generation in range(10):
+                    pairs = transfer_map(book[f'{label}code'], generation, arm)
+                    founders = {child: founders[donor] for donor, children in pairs.items()
+                                for child in children}
+                    counts.append(len(set(founders.values())))
+                print(path.name, arm, *counts, sep=',')
+        finally:
+            book.close()
 
 
 def plot_differences(differences, destination):
@@ -101,6 +127,11 @@ def summarize(folder, figure):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('folder', type=Path)
-    parser.add_argument('--figure', type=Path, help='Optional PNG output (requires matplotlib)')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--figure', type=Path, help='Optional PNG output (requires matplotlib)')
+    mode.add_argument('--founders', action='store_true', help='Count G0 well families per generation')
     args = parser.parse_args()
-    summarize(args.folder, args.figure)
+    if args.founders:
+        summarize_founders(args.folder)
+    else:
+        summarize(args.folder, args.figure)

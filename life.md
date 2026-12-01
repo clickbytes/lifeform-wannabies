@@ -3,16 +3,20 @@ title: "Czy życie nadal powstaje na Ziemi?"
 subtitle: "Granice wykrywania abiogenezy w środowiskach współczesnych i w zapisie kopalnym"
 date: "1 grudnia 2026"
 lang: pl
-version: "0.4.0"
+version: "0.5.0"
 ---
 
-**Projekt LIFE · wersja 0.4.0 · przegląd badań i analiza wykrywalności**
+**Projekt LIFE · wersja 0.5.0 · przegląd badań i analiza wykrywalności**
 
 ## Streszczenie
 
 Czy w dzisiejszym środowisku można prześledzić powstanie dziedzicznej organizacji niezależnej od istniejącego życia? W przeglądzie celowym porównano naturalne agregaty, modelowe przedziały chemiczne, nietypowe elementy dziedziczne i struktury kopalne. Dla każdej obserwacji ustalano, co można przypisać temu samemu obiektowi i jak długo zachowuje on tożsamość w zapisie. W doświadczeniach z wodą morską cząstki żelowe powstawały z prekursorów przenikających przez membranę. W osobnym doświadczeniu węgiel pochodzący z żelu wykryto w RNA bakterii. W modelowych populacjach pęcherzyków dobór według mętności wpływał na kolejne transfery. Własne przeliczenie trzech serii wykazało w dziesiątej rundzie różnice między płytką poddaną selekcji i kontrolą od 0,0004 do 0,0844 jednostki absorbancji. Rodowód dotyczył populacji w studzienkach. [@passowform; @taylorc; @vesselect]
 
 W publicznych danych z odwiertu BA3A odnaleziono 1337 zapisów widmowych. W jednym wariancie i terminie oznaczenia w 36 identyfikatorach pliku były rozbieżne z kolumną warunku, co ogranicza możliwość niezależnej rekonstrukcji odsetka aktywnych komórek. W krzemieniu z Mink Mountain tomografia tego samego pola ujawniła część włókna niewidoczną optycznie. Wyniki pokazują, jak metoda może ujawnić przeoczony obiekt lub zmienić jego interpretację. W przejrzanym materiale wciąż brakuje naturalnego przypadku, w którym od chwili powstania przedziału udokumentowano przekaz zmiennej cechy, pochodzenie mechanizmu przekazu i czas zapoczątkowania linii. [@kashyap; @mink; @coutant]
+
+Na lądzie jakość dowodu zależy między innymi od tego, co pozostało na powierzchni przed następnym deszczem. W dwóch próbkach z Yellowstone całkowita ilość rozpuszczonego węgla organicznego ogranicza możliwe początkowe stężenie kwasu laurynowego do najwyżej 4,12 i 3,65 µmol/l. W doświadczeniu z tą wodą dodano amfifile w stężeniu 10 mmol/l. W biologicznej skorupie glebowej cztery oznaczone struktury można rozpoznać po obu stronach zwilżenia. Modelowe krople koacerwatu po pięciu cyklach suszenia i zwilżania odzyskiwały zdolność gromadzenia znacznika. Te trzy wyniki dotyczą kolejno dostępności budulca, ciągłości obiektu i powrotu funkcji. Pozostaje ustalić, czy naturalna pozostałość przekazuje potomkom cechę zależną od swojej historii. [@springs; @crustwet; @faresdry]
+
+Bezpośrednie porównanie wody rzecznej i morskiej pokazało samorzutną agregację rodzimej materii do mikrożeli o rozmiarze około 3–4 µm w ciągu 72 godzin. W wodach jeziornych rozpad i ponowne powstanie cząstek zależały od dostępności jonów wapnia i żelaza. Daje to podlegające doświadczalnemu sprawdzeniu wyjaśnienie, dlaczego po zmianie warunków podobna struktura może pojawić się ponownie. [@shiuestuary; @lakereche]
 
 ## Pytanie badawcze i zakres wnioskowania
 
@@ -351,6 +355,107 @@ Procesy prowadzące do zachowania śladu można obserwować również w młodych
 
 **Pytania 13–14, 16–17 i 19–20.** Odkrycie obelisku w starszych danych wyznacza termin, w którym sygnał już istniał. W przypadku Borgów konkretna para hipotez dotyczy elementów Orange i Ochre oraz genomu proponowanego gospodarza *Methanoperedens*. Współwystępowanie i stosunki ilościowe dopuszczają m.in. różną liczbę kopii w komórce. Źródłem silniejszego świadectwa byłoby przypisanie do pojedynczej komórki i jej potomków. Jest to odpowiednik problemu napotkanego w doświadczeniu z pęcherzykami: rodowód studzienek nie rozstrzyga rodowodu każdego ich mieszkańca. W skale zachowanie tej samej lokalizacji przy zmianie metody pozwala odzyskać pominiętą budowę. W archiwum sekwencji pozwala odzyskać wcześniejszą obecność. Żaden z tych wyników sam nie datuje ustanowienia dziedziczności. [@obelisk; @borgcore; @vesselect; @mink]
 
+## Co zachowuje się między deszczami? {#miedzy-deszczami}
+
+Sprawdzono [20 pytań zapisanych przed iteracją](iteracje/plan-v0.5.0.md). Rozważamy cztery odrębne jednostki obserwacji. Są nimi pojedynczy przedział, pozostałość po całej próbce, studzienka z populacją oraz pole w skale. Poniżej podajemy, dla której jednostki odpowiedź wynika z pomiaru. Przegląd był celowy. Wskazane luki odnoszą się do sprawdzonych materiałów.
+
+### Co pojawia się po zwilżeniu? Pytania 1–5
+
+**1. Czy w źródle było dość rodzimego budulca?** Milshteyn i współpracownicy pobrali wodę z dwóch stanowisk w Yellowstone. W doświadczeniu terenowym wlali po 3 ml wody do odważonych przez badaczy suchych amfifili. Dla wariantu z samym kwasem laurynowym porównaliśmy zastosowane 10 mmol/l z pomiarem rozpuszczonego węgla organicznego (DOC). Jedna cząsteczka tego kwasu zawiera 12 atomów węgla. Nawet przy założeniu, że należał do niej **cały** zmierzony DOC, stężenie kwasu mogło wynosić najwyżej DOC/12. W obliczeniu użyto jednostki z wierszy DOC w tabeli 1 publikacji, podanych w mikromolach węgla na litr. [@springs, tab. 1 i metody]
+
+| Woda pobrana w Yellowstone | DOC (µmol C/l) | Górna granica kwasu C₁₂ (µmol/l) | Minimalne zagęszczenie do zastosowanych 10 mmol/l |
+|---|---:|---:|---:|
+| Odpływ Bison Pool, pH 7,9 | 49,4 | 4,12 | ok. 2430 razy |
+| Midway Geyser Basin, pH 3,3 | 43,8 | 3,65 | ok. 2740 razy |
+
+Ostatnią kolumnę obliczono jako 120 000/DOC przy doskonałym zatrzymaniu kwasu i braku dalszego dopływu. Dawka doświadczenia została dobrana do mikroskopii. Próg powstawania pęcherzyków w naturalnej błonce wymaga osobnego pomiaru. Powtarzany dopływ, adsorpcja na skale i parowanie mogą zmieniać miejscową ilość budulca. Odpowiedź terenową dałoby oznaczenie poszczególnych amfifili w tej samej wodzie przed wyschnięciem, w pozostałości na znanej powierzchni i w pierwszej wodzie po jej zwilżeniu, wraz z obserwacją tworzących się przedziałów. [@springs]
+
+**2. Kiedy powstaje produkt?** Jia i współpracownicy wysuszyli roztwory α-hydroksykwasów i wykryli w produktach poliestry metodą spektrometrii mas. Po ponownym dodaniu rozpuszczalnika obserwowali krople. Można więc osobno przypisać powstanie budulca etapowi suszenia i zobaczyć jego organizację po zwilżeniu. Wyjściowe 500 mmol/l i tydzień suszenia w 80°C opisują konkretny model laboratoryjny. W naturalnym zagłębieniu nadal brakuje takiego szeregu chemicznego sprzężonego z obrazem tej samej powierzchni. [@jiadrops]
+
+**3. Czy obiekt powstał na miejscu?** W modelu poru pojedyncze krople dotarły do granicy gaz–woda z wnętrza cieczy. W żywej skorupie glebowej przemieszczające się nici sinic zasiedlały naniesioną warstwę ziaren. Obie obserwacje pokazują, że można wykryć dopływ obiektu do obserwowanej powierzchni. Dla obiektu po raz pierwszy widocznego po deszczu czas narodzin pozostaje otwarty, jeżeli zabrakło zapisu w głębi próbki, na krawędzi pola lub w napływającej wodzie. [@rockfission; @crustwet]
+
+**4. Ile struktur wróciło?** Na rycinie 4P–Q Li i współpracowników odczytaliśmy cztery odpowiadające sobie oznaczenia włókien lub struktur zewnątrzkomórkowych, ponumerowane od 1 do 4. Autorzy obrazowali tę samą skorupę pobraną w terenie, utrwaloną aldehydem glutarowym, wybarwioną, wysuszoną i ponownie zwilżoną. Każdy z dwóch obrazów łączy dziesięć kolejnych przekrojów. Na rysunku jest więc dodatni dowód ciągłości czterech wybranych struktur. Liczba wszystkich struktur możliwych do dopasowania pozostaje nieznana. Przynajmniej 50 pomiarów na kategorię w panelu O dotyczy promieni. [@crustwet, ryc. 4]
+
+| Odległość między wskazanymi cząstkami (ryc. 4P → 4Q) | Zmiana względem wartości na sucho |
+|---|---:|
+| 212 → 259 µm | +22,2% |
+| 213 → 309 µm | +45,1% |
+| 172 → 231 µm | +34,3% |
+| 2411 → 2539 µm | +5,3% |
+
+Są to cztery odległości odczytane z ilustracji, odrębne od czterech numerów struktur. Zmiana geometrii jest lokalnie nierównomierna. Jedno sztywne przesunięcie obrazu względem drugiego nie wystarczy do śledzenia wszystkich punktów. Część preparatu wyszła z pola. Autorzy udostępniają surowe stosy obrazów i modele segmentacji na prośbę. Publiczne panele pozwalają sprawdzić oznaczone pary, ale nie obliczyć odsetka obiektów nowo powstałych. [@crustwet]
+
+**5. Co może naśladować narodziny?** W utrwalonej skorupie istniejąca osłona sinicy pęcznieje po nawodnieniu, choć utrwalenie zatrzymało aktywność biologiczną. W odrębnej serii żywe nici mogły podczas inkubacji opuszczać osłony. W morzu bezpośrednio obserwowano również uwalnianie żelu przez fitoplankton. Zatem warto osobno oznaczać chwilę zwilżenia, powiększenie osłony, nadejście komórki i pojawienie się wydzieliny. Sam wzrost liczby widocznych granic łączy te zdarzenia w jeden wynik. [@crustwet; @chinsecret]
+
+Woda śródlądowa dostarcza też przykładu z rodzimym budulcem. W laboratoryjnych inkubacjach filtrowanej wody rzecznej Kerner i współpracownicy stwierdzili przejście do 25% rozpuszczonego węgla organicznego w cząstki o średnicy 0,4–0,8 µm. Ich przyrost zachodził w tempie porównywalnym ze wzrostem bakterii. Daje to dodatnią kontrolę dla pozornego przyrostu liczebności organizmów w pomiarze opartym na samym liczeniu cząstek. Jest to środowisko słodkowodne. Przeniesienie wyniku na wysychającą powierzchnię wymaga obserwacji w czasie osuszania i ponownego nawodnienia tej powierzchni. [@kernerriver]
+
+### Co przenosi się pomiędzy epizodami? Pytania 6–10
+
+**6. Jak długo kropla zachowuje odmienny skład?** W pracy Agrawala i współpracowników zebrana w Houston deszczówka stabilizowała przygotowane przez badaczy krople koacerwatu. Na rycinie 3C dwie populacje z różnymi znacznikami białkowymi pozostają rozróżnialne po godzinie i po dobie. W odrębnym doświadczeniu z ustabilizowanymi kroplami wymiana znakowanego RNA o długości 49 nukleotydów była niewykrywalna przez 5 godzin, a dostrzegalna po dwóch dniach. Krótsze cząsteczki przechodziły wcześniej. Źródło daje czas obserwowalnej retencji określonej cząsteczki. Zawartość powstała przed kontaktem z deszczówką. [@raincoac, ryc. 3 i 5]
+
+**7. Co przetrwało pełne wysuszenie?** Fares i współpracownicy pięciokrotnie suszyli i ponownie zwilżali mieszaninę dwóch polimerów. Po zwilżeniu dodawali znacznik RNA U₁₅. Po pięciu cyklach w fazie skoncentrowanej zmierzyli około 10 µmol/l znacznika. Po kolejnych cyklach powracała zdolność mieszaniny do gromadzenia świeżo dostarczonej substancji. To mocniejsze świadectwo zachowania funkcji niż samo odzyskanie okrągłego kształtu. Ponowne zawieszanie całej suchej próbki usuwa informację potrzebną do powiązania konkretnej kropli z jej poprzedniczką. [@faresdry, ryc. 4]
+
+**8. Co wnosi liczba cykli?** Po pięciu cyklach współczynnik podziału U₁₅ między fazy nie zmienił się istotnie w badanej serii. Na rycinie 5 autorzy uzyskali podobne wyniki podziału i wymiany znacznika w świeżo przygotowanych mieszaninach o składzie odpowiadającym próbkom częściowo odwodnionym. Sam skład wyjaśnia zatem znaczną część obserwacji w tym modelu. Osobną próbą dla wpływu częstości deszczu byłoby porównanie kilku krótkich epizodów z jednym długim przy tym samym czasie zwilżenia, takim samym końcowym składzie i tej samej temperaturze. [@faresdry]
+
+**9. Dokąd trafia materiał zanikającej kropli?** W morskiej próbce Taylor i Cunliffe wykryli węgiel ze znakowanych mikrożeli w RNA bakterii. W lądowym modelu Fares i współpracowników część polimeru mogła pozostać na ściance po ponownym zawieszeniu. Pierwszy wynik wskazuje odbiorcę, drugi możliwą stratę przy odzysku. Dla jednej naturalnej lądowej kropli brakuje bilansu uwzględniającego osad, frakcję rozpuszczoną, odpływ i konsumentów wraz z czasem zaniku granicy. [@taylorc; @faresdry]
+
+**10. Czy cecha podąża za materiałem, czy za miejscem?** Dla dwóch miejsc A i B potrzebne są cztery zestawienia pochodzenia osadu i podłoża (A→A, A→B, B→A, B→B), uzupełnione o puste podłoża i świeże mieszaniny o odtworzonym składzie. Mierzoną cechą może być stosunek stężenia znacznika w każdej kropli do stężenia w otaczającej wodzie po ustalonym czasie. Jeśli osad A daje wyższą wartość na obu podłożach, mamy efekt przenoszonego materiału. Jeżeli oba osady zachowują się podobnie na danym podłożu, wynik wspiera wpływ miejsca. Zmiana kierunku różnicy po zamianie wskazałaby na współdziałanie obu czynników. Odtworzenie efektu ze świeżych składników wsparłoby wyjaśnienie składem chemicznym. **To projekt doświadczenia.** Powrót cechy wraz z osadem uzasadniałby dopiero test przekazu między przedziałami z pytania 12. [@faresdry; @raincoac]
+
+### Podział, rodziny i samodzielny przekaz. Pytania 11–15
+
+**11. Czy widać jedną kroplę dającą dwie?** Ianeselli i współpracownicy sfilmowali rozciąganie i rozdzielenie koacerwatu na granicy gaz–woda w ogrzewanej komorze modelującej por. Na rycinie 4a można prześledzić oznaczoną kroplę od 0 do 192 s, a film uzupełniający 2 obejmuje około 248 s. Uwidocznienie obu części to bezpośredni wynik dotyczący jednego podziału. Nie zmierzono w nim, czy różne krople rodzicielskie przekazywały charakterystyczne dla siebie właściwości ani czy ich potomstwo przechodziło kolejny podział. [@rockfission, ryc. 4a i film 2]
+
+**12. Czy cecha rodzinna przeżywa wymianę pierwotnego materiału?** Badania przynoszą trzy osobne obserwacje. Jedne krople zatrzymują znacznik przez określony czas, mieszanina innych odzyskuje funkcję z nowym znacznikiem, a jeszcze inne można obserwować podczas podziału. Do połączenia wyników potrzebna jest wspólna historia kilku rodzin. Należy zmierzyć różnicę między rodzinami po przeniesieniu do wspólnego środowiska oraz ilość pierwotnego budulca pozostałą w każdym potomku. Jeżeli zdolność gromadzenia znacznika zrównuje się po wymianie materiału, prostym wyjaśnieniem początkowej różnicy pozostaje odziedziczony zapas. [@raincoac; @faresdry; @rockfission]
+
+**13. Która jednostka ma udokumentowaną genealogię?** W danych Sokolskiego i Bauma odtworzyliśmy wszystkie dziesięć map transferu w każdym z sześciu przebiegów FR. Każdej studzience początkowej nadano osobny identyfikator. Przy każdym transferze dwie studzienki biorców przejmowały identyfikator studzienki dawcy. Tabela podaje liczbę różnych rodzin G0 nadal reprezentowanych wśród 96 studzienek. [@vesselect] [Zbiór Dryad](https://doi.org/10.5061/dryad.fbg79cp99)
+
+| Seria i zasada wyboru dawcy | Start | Po 2 transferach | Po 5 | Po 10 |
+|---|---:|---:|---:|---:|
+| FR1, losowanie | 96 | 35 | 24 | 17 |
+| FR1, wybór wg mętności | 96 | 33 | 17 | 12 |
+| FR2, losowanie | 96 | 36 | 22 | 15 |
+| FR2, wybór wg mętności | 96 | 35 | 20 | 11 |
+| FR3, losowanie | 96 | 39 | 22 | 13 |
+| FR3, wybór wg mętności | 96 | 33 | 20 | 12 |
+
+**14. Czy cecha zwiększa liczbę dalszych potomków?** W trzech seriach selekcyjnych pozostało odpowiednio o 5, 4 i 1 rodzin założycielskich mniej niż w sparowanej próbie losowej. Także przy losowaniu liczba rodzin spadła z 96 do 13–17. Sam zanik rodzin jest więc oczekiwany przy wielokrotnym pobieraniu części populacji. W każdym transferze badacz wyznaczał 48 dawców, a każdy otrzymywał dokładnie dwóch biorców. Dane dotyczą różnic w dalszej reprezentacji studzienek. Do oceny autonomicznego sukcesu pojedynczej kropli trzeba policzyć jej dalszych potomków i oddzielnie odnotować wyschnięcie lub utratę z pola. [@vesselect]
+
+**15. Skąd pochodzi mechanizm przekazu?** Siła zewnętrzna wystarcza w modelu do podziału kropli. W doświadczeniu z deszczówką materiał i zawartość przygotowano uprzednio. W skorupie osłony pochodzą od znanych sinic. Żaden z tych zapisów nie łączy narodzin naturalnego przedziału z powtarzalnym przekazem zmiennej cechy. Dopóki brakuje samego przekazu, niezależnej genezy jego mechanizmu nie da się ustalić. Dla naturalnego przypadku kandydackiego potrzebne byłyby obserwacje wykluczające odziedziczoną komórkę lub inny już działający układ powielający, z określoną czułością ich wykrycia. [@rockfission; @raincoac; @crustwet; @obelisk]
+
+### Co pozwalają odzyskać skała i film? Pytania 16–20
+
+**16. Co zachowuje się po mineralizacji?** W formacji Dresser, na stanowisku 16N, rycina 5a pracy Djokic i współpracowników pokazuje zaokrąglone struktury z kwarcem i barytem. Powiększenie 5b i mapa tytanu 5c opisują mineralną wyściółkę interpretowaną jako anataz. Przecinanie ściany przez minerały wypełnienia w 5d pomaga ustalić kolejność przemian. Panel 5e przedstawia współczesne pęcherzyki gazu w macierzy biologicznej z Nowej Zelandii, a 5f i 5g inne, młodsze utwory. To porównanie różnych obiektów. Obserwacja macierzy biologicznej wokół gazu dostarcza wyjaśnienia dla pustej kulistej struktury. Do oszacowania częstości pomyłek między kroplą, komórką i pęcherzykiem gazu potrzebna jest wspólna seria o znanym stanie wyjściowym i porównywalnym przebiegu mineralizacji. Eksperymenty z organicznymi biomorfami pokazują, że szansa zachowania śladu również zależy od jego rodzaju. [@dresserland, ryc. 5; @nims]
+
+**17. Czy mogliśmy mieć okaz w kolekcji i przeoczyć istotną cechę?** Tak. W polu z Mink Mountain obraz optyczny i tomografia sięgająca rozdzielczości 52 nm dały różny obraz tego samego włókna. Jeszcze bliższy pytaniu o dawne zbiory jest okaz **GSC24380** ze Schreiber Channel, pobrany w 1967 r. González-Flores i współpracownicy zestawili obrazy z różnych głębokości. Udokumentowali m.in. wypustki i wewnętrzne pasma ciał podobnych do cyst, które zinterpretowali jako przemawiające za protistami. Wykonali po 300 obrazów o rozszerzonej głębi ostrości w trzech najbogatszych preparatach. Wybór preferował większe, złożone obiekty. Te 900 obrazów dokumentuje budowę wyselekcjonowanego materiału. Częstość przeoczeń w całej kolekcji i pokrewieństwo tych form wymagają innych dowodów. [@mink; @gsc24380]
+
+Sprawdziliśmy również nagłówki rekonstrukcji Drishti przechowywanych w publicznym depozycie. Objętości pozwalają z góry wybrać pola bez kierowania się opublikowanymi strzałkami. Poniższe wartości oznaczają odstęp próbkowania wzdłuż każdej osi. Fizyczna zdolność rozdzielenia dwóch szczegółów może być gorsza. [@archivevol]
+
+| Okaz i skan | Nagłówek wewnątrz archiwum | Siatka w zapisie depozytu | Bok woksela |
+|---|---|---|---:|
+| Mink Mountain G15, Nikon | `DW_Mink_.pvl.nc` | 1255 × 1523 × 1652 | 7,7 µm |
+| Mink Mountain G15, Versa | `Mink_G15_recon.pvl.nc` | 992 × 992 × 1014 | 1,12 µm |
+| Dresser DR1 | `DresserStromatolite.pvl.nc` | 1926 × 671 × 1014 | 42,3 µm |
+
+Przy hipotetycznej średnicy obiektu 5 µm na jego szerokość przypada odpowiednio około 0,65, 4,46 i 0,12 woksela. Nawet zgodność nazwy formacji daje więc bardzo różne szanse detekcji. G15 ma dwa skany tego samego okazu, co umożliwia porównanie po dopasowaniu wspólnej objętości. Nie potwierdziliśmy zgodności jego współrzędnych z włóknem z publikacji Maldanisa ani zgodności DR1 z polem 16N. W tej iteracji sprawdzono nagłówki i opublikowane pola. Ślepa klasyfikacja losowanych pól i porównanie rozbieżnych ocen pozostają do wykonania. [@archivevol; @mink; @dresserland]
+
+**18. Ile traci rzadsza obserwacja?** Przeliczyliśmy 192 klatki publicznego filmu 2 z doświadczenia Ianesellego. Zegar na obrazie biegnie od 0 do 248 s, czyli średnio około 1,30 s na odstęp. Dla wybranego obszaru rozdzielającej się kropli (współrzędne liczone od zera, x od 119 do 203, y od 80 do 227) braliśmy maksymalną jasność każdej kolumny. Liczyliśmy oddzielne pasma o szerokości co najmniej 6 pikseli, pomijając pasma ucięte na skraju obszaru. Wynikiem dodatnim była obecność klatki z jednym pasmem, a następnie klatki z dwoma. Przeliczyliśmy każde możliwe przesunięcie początku próbkowania od zera do kroku pomniejszonego o jeden. [@rockfission] [Film źródłowy](https://pmc-oa-opendata.s3.amazonaws.com/PMC8755537.1/41557_2021_830_MOESM3_ESM.avi)
+
+| Co ile klatek zapisywano obraz | Odstęp w czasie badania | Przesunięcia pokazujące przejście przy progu 190/255 | Przy progach 160 i 220/255 |
+|---:|---:|---:|---:|
+| 1 | ok. 1,3 s | 1/1 | 1/1 i 1/1 |
+| 16 | ok. 21 s | 16/16 | 13/16 i 16/16 |
+| 32 | ok. 42 s | 32/32 | 14/32 i 32/32 |
+| 64 | ok. 83 s | 54/64 | 16/64 i 62/64 |
+| 96 | ok. 125 s | 53/96 | 16/96 i 58/96 |
+
+Przy kroku 64 klatek wcześniejszą i późniejszą historię **dwa pasma → jedno → dwa** zachowało tylko 28/64 przesunięć przy progu 190. Licznik wykrywa zmianę obrazu. Zbliżenie obiektów w projekcji albo spadek kontrastu może również zmienić liczbę pasm. Jednostką jest wariant odczytu jednego wybranego nagrania. Wartości nie wyznaczają prawdopodobieństwa dostrzeżenia podziału w przyrodzie. Odrębnej kalibracji wymagają fizyczne rozdzielenie, faza sucha, napływ i współzależność stanowisk zwilżonych tym samym deszczem. Bez takiej kalibracji zero rejestracji nie daje terenowej granicy tempa abiogenezy. [@rockfission]
+
+**19. Czy obserwacja na lądzie ma odpowiednik w morzu?** Dla samorzutnej agregacji istnieje bezpośrednie porównanie. Shiu i Lee pobrali trzy próbki wód od rzeki Houjin po Cieśninę Tajwańską. Po filtracji przez 0,22 µm śledzili zmiany metodą cytometrii przepływowej przez dziesięć dni. W próbkach słodkowodnych i morskich rodzime polimery tworzyły mikrożele, osiągając rozmiar około 3–4 µm w ciągu 72 godzin. Po 240 godzinach autorzy nie wykazali istotnej różnicy rozmiaru w trzech rodzajach wody. Każdy pomiar obejmował populację cząstek. Zgodność zakresów wielkości nie przesądza, czy pojedyncze żele zachowywały się jednakowo. [@shiuestuary, ryc. 1]
+
+W wodzie dwóch jezior, Paul i Hummingbird, Reche i współpracownicy zbadali rozpad powstałych cząstek po związaniu jonów metali oraz ponowną agregację po dodaniu jonów. Wapń sprzyjał większym rozmiarom hydrodynamicznym niż żelazo w badanych warunkach. Ta odwracalność dostarcza konkretnego alternatywnego wyjaśnienia dla „powrotu rodziny” z pytania 10. Powracający skład jonowy może odtworzyć podobny rozkład rozmiarów, nawet gdy straciliśmy ciągłość poszczególnych żeli. Z kolei przy tej samej dawce amfifili w eksperymencie z Yellowstone stabilne pęcherzyki powstawały w badanej wodzie źródlanej, a w próbce morskiej nie uzyskano stabilnych pęcherzyków. Zależność od środowiska warto więc sprawdzać osobno dla żelu i błony. Dla dziedziczenia pozostaje wspólny test funkcji potomka w obu środowiskach, przy rozpoznanym rodzicu i skalibrowanym progu detekcji. [@lakereche; @springs; @passowform]
+
+**20. Kiedy zaczęła się linia?** Żaden z przejrzanych zapisów nie zamyka tej daty pomiędzy dwoma zwilżeniami. Pierwsze pojawienie się kropli określa najwcześniejszy zarejestrowany moment widoczności. Przejście do wniosku o początku linii wymaga zachowanego stanu wyjściowego i progu detekcji, kontroli napływu, zarejestrowanego podziału, powtarzalnej różnicy między rodzinami oraz ustalenia źródła mechanizmu przekazu. Znalezienie tego samego działającego układu w starszej suchej próbce przesunęłoby najpóźniejszą możliwą datę jego pochodzenia wstecz. Wykazanie zależności przekazu od aparatu istniejącej komórki podważyłoby interpretację niezależnego początku. Skała może niezależnie zachować ślad istnienia określonej organizacji w danej epoce. [@crustwet; @rockfission; @vesselect; @mink]
+
 ## Wnioski i dostępność materiału
 
 Najbliższy test części hipotezy o „kiełkowaniu” daje woda przybrzeżna, w której po filtracji ponownie wzrósł sygnał TEP. W tym konkretnym materiale są co najmniej trzy możliwości: powstały nowe żele, urosły wcześniejsze obiekty leżące poniżej granicy detekcji albo zmieniła się ilość barwnika związanego przez istniejący materiał. Jednostką następnego pomiaru powinno być miejsce w polu widzenia, śledzone już przed pojawieniem się obiektu. Pozwoliłoby to wyznaczyć granicę rozmiaru początkowego i odróżnić lokalny wzrost od napływu. Zachowanie tożsamości takiego żelu po fragmentacji otworzyłoby dopiero pytanie o cechę wspólną potomkom. Kopalny odpowiednik tej procedury polega na powrocie do tych samych współrzędnych okazu przy zmianie metody obrazowania, jak w WF4-1. W skale można w ten sposób ustalić kolejność przemian mineralnych. Do ustalenia rodowodu wciąż potrzebna jest obserwacja przekazu cechy. [@barzeev; @chin; @coutant]
@@ -362,6 +467,8 @@ W środowiskach współczesnych pozostają otwarte dwa rozróżnienia. Układ mo
 Własny wkład v0.3.0 obejmuje porównanie tożsamości śledzonych obiektów w czterech seriach morskich, odczyt 16 punktów ryciny S3C z porównaniem spisu plików BA3A, ocenę zakresu informacji w obrazach kontrolnych oraz dobranie okazu WF4-1 do porównania metod na tym samym materiale. Interpretacje mineralogiczne, identyfikacja organizmów i klasyfikacja widm pochodzą z publikacji źródłowych. Do dalszej weryfikacji pozostają przede wszystkim tabela zakwalifikowanych komórek BA3A, film śledzący od narodzin wolny żel z wody morskiej oraz niezależnie oceniona seria okazów o znanej genezie. Każdy z tych materiałów pozwoliłby zastąpić konkretną lukę wynikiem pomiaru. [@kashyap; @chin; @barzeev; @nims; @coutant]
 
 W v0.4.0 najsilniej zmieniła się ocena dwóch ogniw. Izotop w RNA wskazuje konkretnego odbiorcę węgla z żelu. Rodowody studzienek pozwalają ilościowo zbadać wpływ historii populacji pęcherzyków na następną rundę. Nierozstrzygnięte połączenie leży między nimi: czy naturalny przedział wykształca różnicę przekazywaną potomkom, zanim ulegnie wymianie, rozpadowi lub konsumpcji? Najwięcej rozstrzygnąłby jeden zapis obejmujący pojawienie się żelu poza membraną, znakowanie jego pierwotnego materiału, los fragmentów od kilku rodziców we wspólnym środowisku i ponowny pomiar cechy po wymianie materiału. Zanik różnic rodzinnych po wymianie polimerów przemawiałby za początkowym współdzieleniem budulca. Zachowanie różnic uzasadniałoby badanie mechanizmu przekazu i jego pochodzenia. [@passowform; @taylorc; @vesselect]
+
+W v0.5.0 najbliższe połączenie między hipotezą morską i lądową dotyczy czasu, przez jaki przedział zachowuje odmienny skład. Deszczówka może spowolnić zlewanie przygotowanych kropli, a mieszanina polimerów może po wysuszeniu ponownie zgromadzić świeży znacznik. W obu przypadkach istnieje mierzalna funkcja, którą można śledzić przy następnym podziale. Najwięcej rozstrzygnie wzajemna zamiana naturalnych pozostałości między miejscami połączona z obserwacją potomków we wspólnej wodzie. Jeżeli różnice znikną po wyrównaniu składu, wyjaśnienie daje chemia samego materiału. Jeżeli utrzymają się po wymianie pierwotnego budulca i będą zależeć od rodzica, otrzymamy konkretny powód do poszukiwania mechanizmu dziedziczenia. [@faresdry; @raincoac; @rockfission]
 
 ## Literatura {.unnumbered}
 
