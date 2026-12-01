@@ -1,51 +1,54 @@
-# Projekt LIFE
+# Project LIFE
 
-[Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. [Wersja 0.5.0](life.md#miedzy-deszczami) obejmuje odpowiedzi na 20 pytań o środowiska lądowe. Zestawia bilans węgla w wodzie źródlanej, odpowiadające sobie struktury suchej i mokrej skorupy, powrót funkcji kropli po suszy oraz archiwalne tomogramy. Dwa przeliczenia pokazują wpływ odstępu między klatkami filmu i los rodzin studzienek po dziesięciu transferach.
+The [English manuscript, version 0.6.0](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
 
-[Wersja 0.4.0](life.md#nowe-pomiary-i-kontrole) zawiera wcześniejsze analizy selekcji pęcherzyków i aktywności w odwiercie BA3A. Łączy te wyniki z doświadczeniami nad powstawaniem i konsumpcją mikrożeli, z obrazowaniem tego samego pola w krzemieniu Gunflint i z [wykazem prac cytujących pierwotny opis nanobów](iteracje/cytowania-uwins-v0.4.0.tsv).
+[Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
-[Plan v0.3.0](iteracje/plan-v0.3.0.md) zachowuje pytania i kryteria oceny zapisane przed audytem. Numeracja w manuskrypcie pozwala zestawić plan z wynikami. Stan manuskryptu, od którego zaczynał się audyt, odtwarza polecenie `git show v0.2.0:life.md`.
+The [v0.3.0 plan](iterations/plan-v0.3.0.md) preserves the questions and assessment criteria recorded before the audit. Question numbers link the plan to the findings. Run `git show v0.2.0:life.md` to recover the manuscript as it stood at the start of that audit.
 
-## Kompilacja
+## Build
 
-[Plan v0.5.0](iteracje/plan-v0.5.0.md) obejmuje 20 pytań o współczesne środowiska lądowe i ich zapis kopalny. Punktem odniesienia jest wydanie v0.4.0. Aby zbudować plan z bibliografią, uruchom w katalogu projektu `pandoc --defaults=pandoc.yaml iteracje/plan-v0.5.0.md -o iteracje/plan-v0.5.0.html`.
+The [v0.5.0 plan](iterations/plan-v0.5.0.md) contains 20 questions about contemporary terrestrial environments and their fossil record. Version v0.4.0 is its starting point. Build the plan and its references with `pandoc --defaults=pandoc.yaml iterations/plan-v0.5.0.md -o iterations/plan-v0.5.0.html`.
 
-Projekt używa Pandoca z wbudowanym procesorem cytowań. Do odtworzenia tego wydania wystarczy Pandoc 3.9. Po instalacji uruchom w katalogu projektu poniższe polecenie. Powstanie plik `life.html` do otwarcia w przeglądarce. Kompilacja korzysta z lokalnej bibliografii i działa bez sieci. [Instalacja Pandoca](https://pandoc.org/installing.html) · [Podręcznik](https://pandoc.org/MANUAL.html)
+The project uses Pandoc's built-in citation processor. Pandoc 3.9 suffices to reproduce this edition. Run the following command in the project directory after installation. It produces `life.html` for a web browser. The build uses the local bibliography and works offline. [Pandoc installation](https://pandoc.org/installing.html) · [Manual](https://pandoc.org/MANUAL.html)
 
 ```sh
 pandoc --defaults=pandoc.yaml life.md -o life.html
 ```
 
-Wersję PDF można zapisać z widoku wydruku przeglądarki. Do wymiany tekstu z redakcją można też wybrać `-o life.docx` w tym samym poleceniu.
+A PDF can be saved from the browser's print view. To exchange the manuscript with an editor, change the output option to `-o life.docx`.
 
-## Cytowania i kolejne prace
+## Citations and further work
 
-Tekst i metadane pracy znajdują się w [life.md](life.md), rekordy BibTeX w [literatura.bib](literatura.bib), a wspólne ustawienia w [pandoc.yaml](pandoc.yaml). Każda nowa praca może być osobnym plikiem Markdown z własnym tytułem, językiem i datą. W poleceniu kompilacji zmień nazwę wejścia i wyjścia. Pandoc dołączy wyłącznie cytowane pozycje.
+The text and metadata are in [life.md](life.md), BibTeX records in [references.bib](references.bib), and shared settings in [pandoc.yaml](pandoc.yaml). Each new paper can be a separate Markdown file with its own title, language, and date. Change the input and output filenames in the build command. Pandoc includes only cited references.
 
-Cytowanie pojedynczej pracy ma postać `[@uwins]`, a grupy publikacji `[@dodd; @mcmahon]`. Wpisz identyfikator z pliku BibTeX i umieść cytowanie przy zdaniu, które źródło uzasadnia. Nagłówek „Literatura” i pusty blok o identyfikatorze `refs` w manuskrypcie wyznaczają miejsce bibliografii. Nieznany klucz cytowania powoduje błąd kompilacji.
+Article titles and author names in the bibliography and citation export retain their published spelling, including original-language titles, so that source records remain identifiable.
 
-## Odtworzenie obliczeń z v0.4.0
+Cite a single work as `[@uwins]` or multiple works as `[@dodd; @mcmahon]`. Use keys from the BibTeX file and place citations beside the claims they support. The “References” heading and empty `refs` block in the manuscript mark the bibliography position. An unknown citation key fails the build.
 
-Do kompilacji tekstu wystarczą Pandoc, bibliografia i katalog `ryciny`. Poniższe czynności służą do niezależnego przeliczenia wyników. Ścieżki w poleceniach oznaczają miejsce zapisania pobranych danych.
+## Reproduce the v0.4.0 calculations
 
-1. Z depozytu [BioStudies S-MBRS23](https://www.ebi.ac.uk/biostudies/studies/S-MBRS23) pobierz `Raman_spectra_tidy.csv`. SHA-256 użytej wersji wynosi `a42f6606bcd0f1cda9406632d65005d23f23101941ed90ad258fc3341f1a4a82`. Z Pythonem i NumPy 2 wykonaj `python analizy/ba3a.py /sciezka/Raman_spectra_tidy.csv`. Wynik obejmuje liczebności w terminach, próg z kontroli H₂O, powtarzające się profile i kontrolę oznaczeń.
-2. Pobierz [wersję 422652 zbioru Dryad](https://datadryad.org/api/v2/versions/422652/download) i rozpakuj archiwum. Z Pythonem 3.10 lub nowszym oraz openpyxl wykonaj `python analizy/pecherzyki.py /sciezka/do/arkuszy`. Skrypt porównuje serie FR1–FR3 z plików `FR1_log.xlsx`, `FR2_log.xlsx` i `FR3_log.xlsx`. Dane absorbancji pochodzą z wierszy 2–97 w arkuszach `drdata` i `seldata`. Pary dawca–biorcy pochodzą z `drcode` i `selcode`. Z zainstalowanym Matplotlib dodaj opcję `--figure ryciny/metnosc-fr.png`, aby odtworzyć wykres. [Opis zbioru i jednostki](https://doi.org/10.5061/dryad.fbg79cp99)
+Only Pandoc, the bibliography, and the `figures` directory are required to build the text. The following steps independently reproduce the analyses. The paths in the commands indicate where the downloaded data should be saved.
 
-## Odtworzenie obliczeń z v0.5.0
+1. Download `Raman_spectra_tidy.csv` from [BioStudies S-MBRS23](https://www.ebi.ac.uk/biostudies/studies/S-MBRS23). The SHA-256 checksum of the version used is `a42f6606bcd0f1cda9406632d65005d23f23101941ed90ad258fc3341f1a4a82`. With Python and NumPy 2, run `python analyses/ba3a.py /path/to/Raman_spectra_tidy.csv`. The output gives counts at each time point, the H₂O control threshold, repeated profiles, and a label consistency check.
+2. Download and unpack [Dryad dataset version 422652](https://datadryad.org/api/v2/versions/422652/download). With Python 3.10 or later and openpyxl, run `python analyses/vesicles.py /path/to/spreadsheets`. The script compares the FR1–FR3 series in `FR1_log.xlsx`, `FR2_log.xlsx`, and `FR3_log.xlsx`. Absorbance readings come from rows 2–97 of `drdata` and `seldata`. Donor–recipient pairs come from `drcode` and `selcode`. Add `--figure figures/turbidity-fr.png` with Matplotlib installed to reproduce the plot. [Dataset and measurement units](https://doi.org/10.5061/dryad.fbg79cp99)
 
-1. Pobierz [film uzupełniający 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8755537.1/41557_2021_830_MOESM3_ESM.avi). Polecenie `python analizy/film_kropli.py 41557_2021_830_MOESM3_ESM.avi` wymaga Pythona 3, Pillow i NumPy. Skrypt sprawdza sumę SHA-256, odczytuje 192 klatki w oryginalnym rozmiarze i wypisuje liczbę przesunięć początku próbkowania, przy których zarejestrowano każdą z dwóch sekwencji. Jednostką jest przesunięcie w obrębie tego filmu.
-2. Na arkuszach FR1–FR3 z Dryad wskazanych powyżej wykonaj `python analizy/pecherzyki.py /sciezka/do/arkuszy --founders`. Wynikiem jest liczba reprezentowanych początkowych studzienek w każdej rundzie obu wariantów. Bez tej opcji skrypt nadal wypisuje wyniki v0.4.0.
-3. Dwa bilanse źródeł odtwarza dzielenie DOC z tabeli 1 przez 12. Zmiany odległości w skorupie pochodzą z podpisów na rycinie 4P–Q i odpowiadają wzorowi `100 × (mokra − sucha) / sucha`. [Woda źródlana](https://doi.org/10.3390/life8020011) · [Skorupa glebowa](https://doi.org/10.1016/j.xinn.2025.100947)
-4. W depozycie 58161 pobierz pliki G15 Nikon, G15 Versa i DR1. Wskaźniki `gridsize`, `voxelunit` i `voxelsize` w nagłówkach o nazwach podanych w manuskrypcie pozwalają odtworzyć porównanie skal. Wartości w milimetrach pomnóż przez 1000, aby otrzymać mikrometry. [Dane tomograficzne](https://doi.org/10.5281/zenodo.58161)
+## Reproduce the v0.5.0 calculations
 
-## Historia wersji
+1. Download [Supplementary Video 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8755537.1/41557_2021_830_MOESM3_ESM.avi). Run `python analyses/droplet_film.py 41557_2021_830_MOESM3_ESM.avi` with Python 3, Pillow, and NumPy. The script checks the SHA-256 checksum, reads 192 frames at their original size, and reports the number of sampling offsets that retain each of two observed sequences. An offset within this one film is the unit of analysis.
+2. Run `python analyses/vesicles.py /path/to/spreadsheets --founders` on the FR1–FR3 Dryad files above. The result is the number of founding wells still represented in each generation of both arms. Without this option, the script produces the v0.4.0 outputs.
+3. Reproduce the two spring-water bounds by dividing the DOC values in Table 1 by 12. The distance changes in the soil crust come from the labels in Fig. 4P–Q and use `100 × (wet − dry) / dry`. [Spring water](https://doi.org/10.3390/life8020011) · [Soil crust](https://doi.org/10.1016/j.xinn.2025.100947)
+4. Download the G15 Nikon, G15 Versa, and DR1 files from deposit 58161. The `gridsize`, `voxelunit`, and `voxelsize` fields in the headers named in the manuscript reproduce the scale comparison. Multiply millimetres by 1000 to obtain micrometres. [Tomography data](https://doi.org/10.5281/zenodo.58161)
 
-| Wydanie | Data | Zakres |
+## Version history
+
+| Release | Date | Scope |
 |---|---|---|
-| `v0.5.0` | 1 grudnia 2026 | 20 pytań lądowych, granice stężeń w dwóch źródłach, cztery dopasowane struktury skorupy, 192 klatki podziału, sześć rodowodów studzienek i trzy archiwalne tomogramy. |
-| `v0.4.0` | 1 grudnia 2026 | Reanaliza 1337 widm BA3A i trzech serii pęcherzyków, TEP po dializie i w RNA konsumentów, porównanie zdjęcia z tomografią w Mink Mountain, 110 rekordów cytowań Uwins. |
-| `v0.3.0` | 1 grudnia 2026 | Wyniki dla 20 pytań, rycina S3C i spis BA3A, historie pojedynczych żeli, kontrola ścian i okaz WF4-1. |
-| `v0.2.0` | 1 grudnia 2026 | Powiązania między etapami, kontrole empiryczne, audyt metadanych i analiza wpływu odstępu między obserwacjami. |
-| `v0.1.0` | 1 grudnia 2026 | Katalog 15 przypadków, cztery studia zapisu kopalnego i pierwsza kompilowalna wersja pracy. |
+| `v0.6.0` | 1 December 2026 | English edition of the complete manuscript, iteration plans, documentation, scripts, and figure labels. |
+| `v0.5.0` | 1 December 2026 | Twenty terrestrial questions, concentration bounds for two springs, four matched soil-crust structures, 192 film frames, six well genealogies, and three archived tomograms. |
+| `v0.4.0` | 1 December 2026 | Reanalysis of 1,337 BA3A spectra and three vesicle series, TEP after dialysis and in consumers' RNA, optical versus tomographic imaging at Mink Mountain, and 110 Uwins citation records. |
+| `v0.3.0` | 1 December 2026 | Findings for 20 questions, Fig. S3C and the BA3A file inventory, individual gel histories, wall controls, and specimen WF4-1. |
+| `v0.2.0` | 1 December 2026 | Links between stages, empirical controls, metadata audit, and the effects of observation intervals. |
+| `v0.1.0` | 1 December 2026 | Catalog of 15 cases, four fossil studies, and the first compilable manuscript. |
 
-Zmiany w manuskrypcie pomiędzy wydaniami pokazuje `git diff v0.4.0 v0.5.0 -- life.md`. Przy kolejnym wydaniu zaktualizuj numer i datę w pracy, zbuduj ją i oznacz odpowiadający jej commit nowym tagiem.
+Use `git diff v0.5.0 v0.6.0 -- life.md` to inspect the English edition. Update the version and date in the manuscript, build it, and tag the corresponding commit for each later release.

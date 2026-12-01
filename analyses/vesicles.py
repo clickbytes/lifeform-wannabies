@@ -1,6 +1,6 @@
 """Reproduce the well-level comparisons using the three FR logs from Dryad.
 
-Usage: python analizy/pecherzyki.py directory_with_FR_logs
+Usage: python analyses/vesicles.py directory_with_FR_logs
 Requires Python >= 3.10 and openpyxl. Dataset DOI: 10.5061/dryad.fbg79cp99.
 """
 
@@ -92,7 +92,7 @@ def plot_differences(differences, destination):
     axis.axhline(0, color='#56636a', linewidth=1)
     for values, label, style in zip(differences, ['FR1', 'FR2', 'FR3'], ['o-', 's--', '^-.']):
         axis.plot(range(11), values, style, label=label, markersize=4)
-    axis.set(xlabel='Numer transferu', ylabel='Różnica średniej absorbancji A₄₀₀\n(selekcja − dryf)',
+    axis.set(xlabel='Transfer number', ylabel='Difference in mean absorbance A₄₀₀\n(selection − drift)',
              xticks=range(11))
     axis.spines[['right', 'top']].set_visible(False)
     axis.legend(frameon=False, ncol=3)

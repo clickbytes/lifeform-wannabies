@@ -1,6 +1,6 @@
 """Temporal subsampling of Ianeselli et al., Supplementary Video 2.
 
-Usage: python analizy/film_kropli.py 41557_2021_830_MOESM3_ESM.avi
+Usage: python analyses/droplet_film.py 41557_2021_830_MOESM3_ESM.avi
 Requires Pillow and NumPy. Coordinates use the published movie without resizing.
 """
 

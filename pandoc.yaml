@@ -1,10 +1,10 @@
 from: markdown
 standalone: true
 citeproc: true
-bibliography: literatura.bib
+bibliography: references.bib
 metadata:
   link-citations: true
-  toc-title: Spis treści
+  toc-title: Contents
 table-of-contents: true
 toc-depth: 3
 fail-if-warnings: true

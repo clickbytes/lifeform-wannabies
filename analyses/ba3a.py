@@ -1,6 +1,6 @@
 """Recount archived BA3A spectra and estimate a control-calibrated band ratio.
 
-Usage: python analizy/ba3a.py Raman_spectra_tidy.csv
+Usage: python analyses/ba3a.py Raman_spectra_tidy.csv
 Requires NumPy >= 2.0. Input: EMBL-EBI BioStudies S-MBRS23.
 """
 
