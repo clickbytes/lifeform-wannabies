@@ -1,6 +1,6 @@
 # Projekt LIFE
 
-[Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. Wersja **0.1.0** z 1 grudnia 2026 r. obejmuje katalog 15 przypadków, analizę czterech stanowisk lub zespołów kopalnych oraz propozycje ponownego zbadania materiału.
+[Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. Wersja **0.2.0** łączy 15 pozycji katalogu z badaniami nad źródłami węgla, tworzeniem przedziałów, dziedziczeniem, zależnością od gospodarzy, zanikiem i fosylizacją. Zawiera też porównanie harmonogramu pomiarów z archiwum Raman z Omanu oraz model wykrywania krótkotrwałych obiektów.
 
 ## Kompilacja
 
@@ -20,4 +20,9 @@ Cytowanie pojedynczej pracy ma postać `[@uwins]`, a grupy publikacji `[@dodd; @
 
 ## Historia wersji
 
-Git przechowuje razem tekst, źródła i konfigurację. Tag `v0.1.0` oznacza pierwszą kompilowalną wersję przeglądu. Przy kolejnym wydaniu zaktualizuj numer i datę w manuskrypcie, zbuduj pracę i oznacz odpowiadający jej commit nowym tagiem. Historię zmian treści można odczytać poleceniem `git log -p -- life.md`.
+| Wydanie | Data | Zakres |
+|---|---|---|
+| `v0.2.0` | 1 grudnia 2026 | Powiązania między etapami, kontrole empiryczne, audyt metadanych i analiza wpływu odstępu między obserwacjami. |
+| `v0.1.0` | 1 grudnia 2026 | Katalog 15 przypadków, cztery studia zapisu kopalnego i pierwsza kompilowalna wersja pracy. |
+
+Zmiany w manuskrypcie pomiędzy wydaniami pokazuje `git diff v0.1.0 v0.2.0 -- life.md`. Przy kolejnym wydaniu zaktualizuj numer i datę w pracy, zbuduj ją i oznacz odpowiadający jej commit nowym tagiem.
