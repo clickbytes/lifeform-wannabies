@@ -2,6 +2,8 @@
 
 [Manuskrypt](life.md) bada, jakie obserwacje mogłyby ujawnić współczesną abiogenezę i co da się ustalić na podstawie nierozpoznanych struktur kopalnych. Wersja **0.2.0** łączy 15 pozycji katalogu z badaniami nad źródłami węgla, tworzeniem przedziałów, dziedziczeniem, zależnością od gospodarzy, zanikiem i fosylizacją. Zawiera też porównanie harmonogramu pomiarów z archiwum Raman z Omanu oraz model wykrywania krótkotrwałych obiektów.
 
+Plan następnej iteracji zawiera [20 pytań badawczych do v0.3.0](iteracje/plan-v0.3.0.md) wraz z materiałem do sprawdzenia i kryteriami oceny.
+
 ## Kompilacja
 
 Projekt używa Pandoca z wbudowanym procesorem cytowań. Do odtworzenia tego wydania wystarczy Pandoc 3.9. Po instalacji uruchom w katalogu projektu poniższe polecenie. Powstanie plik `life.html` do otwarcia w przeglądarce. Kompilacja korzysta z lokalnej bibliografii i działa bez sieci. [Instalacja Pandoca](https://pandoc.org/installing.html) · [Podręcznik](https://pandoc.org/MANUAL.html)
