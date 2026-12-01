@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "1 December 2026"
 lang: en
-version: "0.6.0"
+version: "0.6.1"
 ---
 
-**Project LIFE · version 0.6.0 · research review and detection analysis**
+**Project LIFE · version 0.6.1 · research review and detection analysis**
 
 ## Abstract
 
@@ -455,6 +455,26 @@ At a 64-frame step, only 28/64 offsets retained the fuller **two bands → one �
 In water from Paul and Hummingbird lakes, Reche and colleagues tested particle disassembly when metal ions were chelated and reassembly after they were added. Calcium favored larger hydrodynamic sizes than iron under the tested conditions. Reversibility supplies a concrete alternative explanation for “family return” in question 10: restored ion composition may reproduce a size distribution after individual-gel continuity has been lost. With the same added amphiphile dose, the Yellowstone experiment produced stable vesicles in tested spring water but not its seawater sample. Environmental dependence should thus be tested separately for gels and membranes. An inheritance comparison still needs offspring function in both settings with known parents and calibrated detection. [@lakereche; @springs; @passowform]
 
 **20. When did the lineage begin?** None of the reviewed records brackets that date between two wetting events. First droplet appearance gives the first recorded visibility time. Inferring lineage origin additionally requires a preserved baseline and detection threshold, immigration control, recorded division, repeatable family differences, and the source of the transmission mechanism. Finding the same working system in an older dry sample moves its latest possible origin date backward. Dependence on an existing cell's inherited machinery would undermine an independent-origin interpretation. Rock can independently preserve evidence that a particular organization existed in an earlier era. [@crustwet; @rockfission; @vesselect; @mink]
+
+## Following the same object in water, soil, and rock {#object-identity-audit}
+
+Which observation links the object at the beginning of a record to the one at its end? For seawater we examined whether a series starts before an object appears. For soil crust we compared the same field on either side of rewetting. For rock the link is a physical location shared by two imaging methods. This local audit used the existing manuscript, cached study material, and locally archived supplementary data. The available material differs by case.
+
+| Marine series and source locator | What can be identified at the start? | Visibility and end of follow-up | Material inspected for this edition |
+|---|---|---|---|
+| Passow, flocculator experiments [@passowform, p. 2] | A sample of seawater filtrate before shear. | Prefiltration used 0.2 µm pores. The operational definition of TEP used retention on a 0.4 µm filter. Concentration was measured again after 24 h. Neither pore size supplies an optical detection threshold for an individual gel. | Methods page reread. The measured difference is between two concentrations. |
+| *Phaeocystis* secretion [@chinsecret; @verdugo, fig. 6] | A secreting cell anchors the identity of the expanding gel. | The reported 30 video fields per second describe time resolution. The minimum visible gel size is unresolved. The record follows expansion. | Previous figure assessment carried forward. |
+| Coastal flow chamber [@barzeev, fig. 2 and video S1] | A particle is visible on entry into the field. | Surface contact can be scored. Its history before entry and detection threshold remain unresolved. | Previous video description carried forward. |
+| Filtered seawater incubation [@verdugo] | Successive subsamples represent a population. | Fixation ends each subsample's history. A record of the same location before one gel's appearance is missing. | Previous sampling-method assessment carried forward. |
+| Model sinking particle [@alcolombri, source data] | The supplementary workbook includes particle number, displacement, size, and sinking speed fields. | These variables describe motion of the carrier. Establishing a gel's first appearance would require a time series and a detection limit for material on or around that carrier. | Inspected the worksheet names and field labels in supplementary workbook MOESM11 (11 sheets). |
+
+For the marine series, the next observation to score is the last frame before first visibility at a fixed location. Record the time, focal plane, field boundary, smallest recoverable object under the same conditions, and whether a particle or secreting cell enters the location. Follow the visible object to a recorded endpoint such as attachment, fragmentation, exit, or end of film. Local appearance without a visible arrival would narrow the origin interval only to the extent that the preceding frames could detect the precursor. None of the five records above supplies a calibrated interval from free-gel formation through transmission of a variable trait.
+
+For land, we reread the paired images of fixed soil crust in panels 4P and 4Q. Both panels carry arrows numbered 1 through 4 and a 500 µm scale bar. The long indicated grain separation changes from 2,411 to 2,539 µm, an increase of 128 µm. A shorter separation changes from 213 to 309 µm, an increase of 96 µm. Relative to the dry distances these changes are 5.3% and 45.1%. This difference matters for locating a faint wet structure from its dry coordinates. A uniform rescaling that fits the long separation would misplace the shorter pair. The four author-selected correspondences demonstrate recovery in this prepared material. To estimate a recovery fraction, define an overlapping field from mineral landmarks, enumerate all eligible wet structures before revealing dry labels, and score each as matched, unmatched within searchable material, or unresolved owing to deformation or loss of field. Retain the counts in all three categories. Full-field coverage and the denominator remain open. [@crustwet, fig. 4P–Q]
+
+For rock, the existing specimen-level comparison identifies the type-2 spheroid of Strelley Pool WF4-1 in the optical view (Fig. 4a) and section maps (Fig. 5). A local file search did not identify the original panels under the specimen name, author, or DOI. The following comparison therefore remains to be scored. Record the outer boundary and interior separately on the optical view, retain orientation and section depth, then reveal the maps and record where each carbon feature follows or crosses a quartz boundary. A reader who has already seen the interpretation should declare that prior knowledge. An independently scored change would show which observation changes the assessment of that structure. The published panels are a selected field, so estimating how often such structures were missed in collections requires a series that includes unselected fields. [@coutant, figs. 4a and 5]
+
+Across the three settings, establishing identity makes persistence testable. Testing heredity adds a further requirement: measurements on identifiable parents and descendants under shared conditions. A present-day date of independent origin would also require evidence about the copying mechanism and the population already present before first detection.
 
 ## Conclusions and material availability
 

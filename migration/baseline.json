@@ -1,0 +1,950 @@
+{
+  "commit": "ebf1484f0847a20046bb6affab4d188a9f4f2e4e",
+  "branch": "main",
+  "origin": "https://github.com/clickbytes/lifeform-wannabies.git",
+  "tags": [
+    "v0.1.0",
+    "v0.2.0",
+    "v0.3.0",
+    "v0.4.0",
+    "v0.5.0",
+    "v0.6.0"
+  ],
+  "clean_checkout": true,
+  "codegraph_index": false,
+  "python": "3.14.7",
+  "pandoc": "pandoc 3.9",
+  "html_build": "passed",
+  "tracked_blobs": [
+    "100644 blob f028f7ac68d99904d6f2ef9840f27896a6fdefd8\t.gitignore",
+    "100644 blob c0637908162112861ee7fa194bfb6c964cbf1f00\tCITATION.cff",
+    "100644 blob f0acfa1a1fb8fa7b51443da6d490fcbc6e3e8431\tREADME.md",
+    "100644 blob 6812e0a3c247cbcf150adef83d4dc02871c05369\tRESEARCH_PROGRAM.md",
+    "100644 blob 8c906d79c56a8ad45a005199e8f9672ec4972330\tanalyses/ba3a.py",
+    "100644 blob 993f57c2e1d692f1c187996de5adf80bb175aca2\tanalyses/droplet_film.py",
+    "100644 blob 144e4935cbfa8ebdaeafe28742e96ed18358fb9a\tanalyses/vesicles.py",
+    "100644 blob a3f9f697b04e140193edcb75d8cac16d9009db45\tdocs/migration/README.md",
+    "100644 blob fcc57aa2d183fac2124377450f5875ee1d6881f5\tdocs/migration/architecture.md",
+    "100644 blob ffddc299d9d7a82841ddd8103cff7876aedaac1f\tdocs/migration/contracts.md",
+    "100644 blob b53fe3bb5b41cd150758a919efc8a4cd8beef2d9\tdocs/migration/tasks.md",
+    "100644 blob 0be4b4a299570d15fb370da8108d038d386b2e41\tdocs/migration/verification.md",
+    "100644 blob b69f52b785d9b6e6071def65223d3cfd2ad80865\tfigures/turbidity-fr.png",
+    "100644 blob dc48ab3502a711f9e241cc97261621364f4d32a8\titerations/plan-v0.3.0.md",
+    "100644 blob bf48ca100485daef8c7496ff1b66f407490b558a\titerations/plan-v0.5.0.md",
+    "100644 blob b5cca2eaed8147fd2f2eee03aa86ec61689ec9d2\titerations/uwins-citations-v0.4.0.tsv",
+    "100644 blob c2427844e4f48de97385c33cc877b1931e758ccf\tlife.md",
+    "100644 blob 3ea6f139ba2cff8d9c31058f3784ddd54a134d87\tpandoc.yaml",
+    "100644 blob de322b581743ecfdc1cd0244e14c4f9791b7cee8\treferences.bib"
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "anchor": "abstract"
+    },
+    {
+      "level": 2,
+      "anchor": "research-question-and-scope-of-inference"
+    },
+    {
+      "level": 2,
+      "anchor": "materials-and-review-method"
+    },
+    {
+      "level": 2,
+      "anchor": "what-has-been-observed-on-earth"
+    },
+    {
+      "level": 3,
+      "anchor": "where-do-the-ingredients-come-from-and-what-holds-them-together"
+    },
+    {
+      "level": 3,
+      "anchor": "nanobes.-what-happened-after-the-original-report"
+    },
+    {
+      "level": 3,
+      "anchor": "microgels-and-other-natural-organic-aggregates"
+    },
+    {
+      "level": 3,
+      "anchor": "does-the-biosphere-supply-material-sustain-function-or-consume-an-object"
+    },
+    {
+      "level": 3,
+      "anchor": "what-actually-passes-to-offspring"
+    },
+    {
+      "level": 3,
+      "anchor": "what-do-molecular-methods-and-short-observations-miss"
+    },
+    {
+      "level": 2,
+      "anchor": "could-unrecognized-forms-already-be-in-collections"
+    },
+    {
+      "level": 3,
+      "anchor": "aspidella.-when-a-sedimentary-structure-becomes-a-fossil"
+    },
+    {
+      "level": 3,
+      "anchor": "gunflint.-a-named-form-with-uncertain-affinity"
+    },
+    {
+      "level": 3,
+      "anchor": "apex.-do-carbon-and-filament-shape-belong-to-one-original-object"
+    },
+    {
+      "level": 3,
+      "anchor": "nuvvuagittuq.-rock-age-and-the-origin-of-hematite-filaments"
+    },
+    {
+      "level": 3,
+      "anchor": "what-remains-of-an-organism-and-of-its-chemical-analogue"
+    },
+    {
+      "level": 3,
+      "anchor": "how-can-the-overlooked-specimen-hypothesis-be-tested"
+    },
+    {
+      "level": 3,
+      "anchor": "what-can-be-connected-to-luca"
+    },
+    {
+      "level": 2,
+      "anchor": "how-many-events-could-escape-observation"
+    },
+    {
+      "level": 3,
+      "anchor": "how-does-lifetime-affect-detection-probability"
+    },
+    {
+      "level": 2,
+      "anchor": "which-measurements-connect-the-findings"
+    },
+    {
+      "level": 2,
+      "anchor": "findings-from-the-20-question-audit"
+    },
+    {
+      "level": 3,
+      "anchor": "material-compartments-and-the-fate-of-an-individual-gel"
+    },
+    {
+      "level": 3,
+      "anchor": "time-material-loss-and-identification-limits"
+    },
+    {
+      "level": 3,
+      "anchor": "walls-fossils-and-chronology"
+    },
+    {
+      "level": 2,
+      "anchor": "new-measurements-and-controls"
+    },
+    {
+      "level": 3,
+      "anchor": "what-crosses-a-membrane-what-forms-from-it-and-who-consumes-the-carbon"
+    },
+    {
+      "level": 3,
+      "anchor": "does-a-chemical-population-retain-a-trait-after-transfer"
+    },
+    {
+      "level": 3,
+      "anchor": "ba3a.-what-is-actually-in-the-spectra-archive"
+    },
+    {
+      "level": 3,
+      "anchor": "how-can-a-missed-structure-be-recovered-in-the-same-rock"
+    },
+    {
+      "level": 3,
+      "anchor": "hydrothermal-pores-nanobes-and-missed-lineages"
+    },
+    {
+      "level": 2,
+      "anchor": "between-rainfall-events"
+    },
+    {
+      "level": 3,
+      "anchor": "what-appears-after-rewetting-questions-15"
+    },
+    {
+      "level": 3,
+      "anchor": "what-passes-between-episodes-questions-610"
+    },
+    {
+      "level": 3,
+      "anchor": "division-families-and-autonomous-transmission.-questions-1115"
+    },
+    {
+      "level": 3,
+      "anchor": "what-can-rock-and-film-recover-questions-1620"
+    },
+    {
+      "level": 2,
+      "anchor": "conclusions-and-material-availability"
+    },
+    {
+      "level": 2,
+      "anchor": "references"
+    }
+  ],
+  "div_ids": [
+    "refs"
+  ],
+  "tables": 15,
+  "math_nodes": 0,
+  "images": [
+    "figures/turbidity-fr.png"
+  ],
+  "citation_groups": [
+    [
+      "passowform",
+      "taylorc",
+      "vesselect"
+    ],
+    [
+      "kashyap",
+      "mink",
+      "coutant"
+    ],
+    [
+      "springs",
+      "crustwet",
+      "faresdry"
+    ],
+    [
+      "shiuestuary",
+      "lakereche"
+    ],
+    [
+      "formate",
+      "zhu"
+    ],
+    [
+      "theobald",
+      "martins",
+      "shadow"
+    ],
+    [
+      "uwins"
+    ],
+    [
+      "chin",
+      "verdugo"
+    ],
+    [
+      "obelisk"
+    ],
+    [
+      "sforna"
+    ],
+    [
+      "lost"
+    ],
+    [
+      "nanon"
+    ],
+    [
+      "borg"
+    ],
+    [
+      "garcia"
+    ],
+    [
+      "luef"
+    ],
+    [
+      "huber"
+    ],
+    [
+      "asgard"
+    ],
+    [
+      "vesicles"
+    ],
+    [
+      "prions"
+    ],
+    [
+      "lomstein",
+      "morono",
+      "kashyap"
+    ],
+    [
+      "dodd",
+      "brasier15",
+      "schopf18"
+    ],
+    [
+      "formate",
+      "lost",
+      "sforna",
+      "pores"
+    ],
+    [
+      "gloves",
+      "sforna"
+    ],
+    [
+      "muchowska",
+      "lost"
+    ],
+    [
+      "springs",
+      "chin"
+    ],
+    [
+      "uwins"
+    ],
+    [
+      "uq",
+      "uwinsconf",
+      "nanon"
+    ],
+    [
+      "boom",
+      "cisar",
+      "uwins"
+    ],
+    [
+      "chin",
+      "verdugo",
+      "tep",
+      "csp"
+    ],
+    [
+      "vesicles",
+      "uvgel"
+    ],
+    [
+      "micrograd",
+      "verdugo",
+      "vesicles"
+    ],
+    [
+      "zhu",
+      "lincoln",
+      "kurihara"
+    ],
+    [
+      "segre",
+      "vasas",
+      "prions"
+    ],
+    [
+      "obelisk"
+    ],
+    [
+      "oceanrna",
+      "borg",
+      "borgcore",
+      "borgconvergence"
+    ],
+    [
+      "luef",
+      "vesicles",
+      "tm7",
+      "huber",
+      "jahn"
+    ],
+    [
+      "diffusion",
+      "asgard",
+      "morono",
+      "kashyap"
+    ],
+    [
+      "omanarch",
+      "kashyap"
+    ],
+    [
+      "kashyap",
+      "omanarch",
+      "verdugo"
+    ],
+    [
+      "aspidella"
+    ],
+    [
+      "gunflint",
+      "brasier15"
+    ],
+    [
+      "brasier15"
+    ],
+    [
+      "schopf93",
+      "brasier02",
+      "brasier15",
+      "schopf18"
+    ],
+    [
+      "brasier15",
+      "schopf18"
+    ],
+    [
+      "dodd",
+      "papineau",
+      "mcmahon",
+      "botryoid"
+    ],
+    [
+      "sole",
+      "dodd"
+    ],
+    [
+      "carbonsulfur",
+      "nims"
+    ],
+    [
+      "brasier15",
+      "papineau",
+      "nims"
+    ],
+    [
+      "moody",
+      "gunflint",
+      "brasier15"
+    ],
+    [
+      "shadow",
+      "prions",
+      "obelisk",
+      "borgcore"
+    ],
+    [
+      "luef",
+      "kashyap",
+      "nims",
+      "aspidella"
+    ],
+    [
+      "formate",
+      "pores",
+      "sforna"
+    ],
+    [
+      "chin",
+      "verdugo",
+      "micrograd"
+    ],
+    [
+      "cisar",
+      "prions",
+      "lincoln"
+    ],
+    [
+      "diffusion",
+      "tm7",
+      "asgard",
+      "kashyap"
+    ],
+    [
+      "obelisk",
+      "oceanrna",
+      "borgcore"
+    ],
+    [
+      "carbonsulfur",
+      "nims",
+      "aspidella"
+    ],
+    [
+      "kurihara",
+      "shadow",
+      "moody"
+    ],
+    [
+      "chin",
+      "verdugo",
+      "vesicles",
+      "omanarch",
+      "luef",
+      "nims"
+    ],
+    [
+      "carbonsulfur",
+      "nims",
+      "vesicles",
+      "zhu"
+    ],
+    [
+      "sforna",
+      "gloves"
+    ],
+    [
+      "formate",
+      "lost",
+      "pores"
+    ],
+    [
+      "chinsecret",
+      "verdugo"
+    ],
+    [
+      "chinsecret",
+      "verdugo"
+    ],
+    [
+      "barzeev"
+    ],
+    [
+      "chin",
+      "verdugo"
+    ],
+    [
+      "alcolombri"
+    ],
+    [
+      "chin",
+      "chinsecret",
+      "barzeev"
+    ],
+    [
+      "chin",
+      "chinsecret",
+      "uvgel"
+    ],
+    [
+      "barzeev",
+      "micrograd"
+    ],
+    [
+      "chin",
+      "segre",
+      "vasas"
+    ],
+    [
+      "lincoln",
+      "verdugo",
+      "alcolombri"
+    ],
+    [
+      "uvgel",
+      "vesicles"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "omanarch",
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "asgard",
+      "kashyap",
+      "lomstein",
+      "morono"
+    ],
+    [
+      "barzeev",
+      "luef",
+      "vesicles"
+    ],
+    [
+      "uwins",
+      "uq",
+      "uwinsconf",
+      "boom"
+    ],
+    [
+      "obelisk",
+      "oceanrna"
+    ],
+    [
+      "borg",
+      "borgcore"
+    ],
+    [
+      "cisar",
+      "nanon",
+      "asgard"
+    ],
+    [
+      "nims"
+    ],
+    [
+      "nims"
+    ],
+    [
+      "brasier15",
+      "schopf18",
+      "papineau",
+      "aspidella"
+    ],
+    [
+      "coutant"
+    ],
+    [
+      "barzeev",
+      "chinsecret",
+      "kashyap"
+    ],
+    [
+      "prions",
+      "kurihara",
+      "obelisk",
+      "shadow"
+    ],
+    [
+      "chinsecret",
+      "obelisk",
+      "coutant",
+      "shadow"
+    ],
+    [
+      "passowform"
+    ],
+    [
+      "passowform",
+      "arcticgel"
+    ],
+    [
+      "taylorc"
+    ],
+    [
+      "passowform",
+      "barzeev",
+      "taylorc"
+    ],
+    [
+      "vesinherit",
+      "vesselect"
+    ],
+    [
+      "vesselect"
+    ],
+    [
+      "vesselect"
+    ],
+    [
+      "vesselect",
+      "segre",
+      "chin"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap"
+    ],
+    [
+      "kashyap",
+      "omanarch"
+    ],
+    [
+      "mink"
+    ],
+    [
+      "mink",
+      "coutant"
+    ],
+    [
+      "romanruins",
+      "wacey",
+      "epsnano"
+    ],
+    [
+      "vent2d",
+      "heatflow",
+      "formate",
+      "sforna"
+    ],
+    [
+      "uwins",
+      "uwinsconf",
+      "epsnano"
+    ],
+    [
+      "obelisk",
+      "borgcore",
+      "vesselect",
+      "mink"
+    ],
+    [
+      "springs"
+    ],
+    [
+      "springs"
+    ],
+    [
+      "jiadrops"
+    ],
+    [
+      "rockfission",
+      "crustwet"
+    ],
+    [
+      "crustwet"
+    ],
+    [
+      "crustwet"
+    ],
+    [
+      "crustwet",
+      "chinsecret"
+    ],
+    [
+      "kernerriver"
+    ],
+    [
+      "raincoac"
+    ],
+    [
+      "faresdry"
+    ],
+    [
+      "faresdry"
+    ],
+    [
+      "taylorc",
+      "faresdry"
+    ],
+    [
+      "faresdry",
+      "raincoac"
+    ],
+    [
+      "rockfission"
+    ],
+    [
+      "raincoac",
+      "faresdry",
+      "rockfission"
+    ],
+    [
+      "vesselect"
+    ],
+    [
+      "vesselect"
+    ],
+    [
+      "rockfission",
+      "raincoac",
+      "crustwet",
+      "obelisk"
+    ],
+    [
+      "dresserland",
+      "nims"
+    ],
+    [
+      "mink",
+      "gsc24380"
+    ],
+    [
+      "archivevol"
+    ],
+    [
+      "archivevol",
+      "mink",
+      "dresserland"
+    ],
+    [
+      "rockfission"
+    ],
+    [
+      "rockfission"
+    ],
+    [
+      "shiuestuary"
+    ],
+    [
+      "lakereche",
+      "springs",
+      "passowform"
+    ],
+    [
+      "crustwet",
+      "rockfission",
+      "vesselect",
+      "mink"
+    ],
+    [
+      "barzeev",
+      "chin",
+      "coutant"
+    ],
+    [
+      "aspidella",
+      "brasier15",
+      "schopf18",
+      "papineau",
+      "mcmahon"
+    ],
+    [
+      "formate",
+      "chin",
+      "verdugo",
+      "obelisk",
+      "kashyap"
+    ],
+    [
+      "kashyap",
+      "chin",
+      "barzeev",
+      "nims",
+      "coutant"
+    ],
+    [
+      "passowform",
+      "taylorc",
+      "vesselect"
+    ],
+    [
+      "faresdry",
+      "raincoac",
+      "rockfission"
+    ]
+  ],
+  "bibliography_keys": [
+    "shiuestuary",
+    "lakereche",
+    "kernerriver",
+    "faresdry",
+    "rockfission",
+    "raincoac",
+    "gsc24380",
+    "archivevol",
+    "crustwet",
+    "jiadrops",
+    "dresserland",
+    "chinsecret",
+    "barzeev",
+    "alcolombri",
+    "coutant",
+    "omanarch",
+    "uq",
+    "uwinsconf",
+    "martins",
+    "formate",
+    "diffusion",
+    "uwins",
+    "chin",
+    "obelisk",
+    "lost",
+    "borg",
+    "luef",
+    "vesicles",
+    "lomstein",
+    "papineau",
+    "sole",
+    "brasier02",
+    "brasier15",
+    "tep",
+    "csp",
+    "theobald",
+    "shadow",
+    "zhu",
+    "verdugo",
+    "sforna",
+    "nanon",
+    "garcia",
+    "huber",
+    "asgard",
+    "prions",
+    "morono",
+    "kashyap",
+    "dodd",
+    "mcmahon",
+    "schopf93",
+    "schopf18",
+    "gunflint",
+    "botryoid",
+    "aspidella",
+    "gloves",
+    "pores",
+    "springs",
+    "micrograd",
+    "uvgel",
+    "lincoln",
+    "kurihara",
+    "cisar",
+    "boom",
+    "oceanrna",
+    "borgcore",
+    "borgconvergence",
+    "tm7",
+    "carbonsulfur",
+    "nims",
+    "moody",
+    "jahn",
+    "muchowska",
+    "vasas",
+    "segre",
+    "passowform",
+    "arcticgel",
+    "taylorc",
+    "vesselect",
+    "vesinherit",
+    "mink",
+    "epsnano",
+    "romanruins",
+    "heatflow",
+    "vent2d",
+    "wacey"
+  ],
+  "questions": {
+    "plan-v0.3.0.md": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "plan-v0.5.0.md": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  }
+}
