@@ -6,6 +6,8 @@
 
 ## Kompilacja
 
+[Plan v0.5.0](iteracje/plan-v0.5.0.md) obejmuje 20 pytań o współczesne środowiska lądowe i ich zapis kopalny. Punktem odniesienia jest wydanie v0.4.0. Aby zbudować plan z bibliografią, uruchom w katalogu projektu `pandoc --defaults=pandoc.yaml iteracje/plan-v0.5.0.md -o iteracje/plan-v0.5.0.html`.
+
 Projekt używa Pandoca z wbudowanym procesorem cytowań. Do odtworzenia tego wydania wystarczy Pandoc 3.9. Po instalacji uruchom w katalogu projektu poniższe polecenie. Powstanie plik `life.html` do otwarcia w przeglądarce. Kompilacja korzysta z lokalnej bibliografii i działa bez sieci. [Instalacja Pandoca](https://pandoc.org/installing.html) · [Podręcznik](https://pandoc.org/MANUAL.html)
 
 ```sh
