@@ -1,0 +1,10 @@
+from: markdown
+standalone: true
+citeproc: true
+bibliography: literatura.bib
+metadata:
+  link-citations: true
+  toc-title: Spis treści
+table-of-contents: true
+toc-depth: 3
+fail-if-warnings: true
