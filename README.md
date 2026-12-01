@@ -1,5 +1,9 @@
 # Project LIFE
 
+**Research status:** working hypothesis and evidence audit; unpublished and not peer reviewed. No contemporary natural origin of an independent hereditary lineage has been established here.
+
+The [research programme](RESEARCH_PROGRAM.md) defines how case records, source audits, open questions, and decisions will be added to this manuscript. It also explains the relationship to the broader [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) compendium. For citation metadata, see [CITATION.cff](CITATION.cff) and cite the version tag you read.
+
 The [English manuscript, version 0.6.0](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).

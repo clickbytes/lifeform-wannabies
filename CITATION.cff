@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "This is an unpublished, non-peer-reviewed research manuscript. Cite the version tag you read."
+title: "Project LIFE: Is life still emerging on Earth?"
+type: software
+authors:
+  - given-names: "Paweł"
+    family-names: "Potępa"
+repository-code: "https://github.com/clickbytes/lifeform-wannabies"
+abstract: >-
+  A versioned hypothesis paper and evidence audit asking whether contemporary
+  natural environments can produce new systems with heritable organization,
+  and whether unrecognized natural objects or fossil structures could bear on
+  that question. No contemporary independent origin is established.
+keywords:
+  - abiogenesis
+  - origin of life
+  - marine microgels
+  - fossils
+  - detectability
