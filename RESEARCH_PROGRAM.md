@@ -1,5 +1,7 @@
 # Research programme and repository structure
 
+Implementation instructions are in the [full migration plan](docs/migration/README.md), including the exact section map, record schemas, 24 task packets, and acceptance checks. The plan describes future work; its proposed commands and records are not yet implemented.
+
 ## Purpose and relationship to the companion repository
 
 Project LIFE asks whether contemporary natural environments produce new systems with heritable organization, and whether such systems could be missed, transient, or recognized only through preserved structures. The current [manuscript](life.md) is a versioned synthesis and remains the citable account of what this repository actually supports.
