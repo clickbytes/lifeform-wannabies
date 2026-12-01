@@ -15,10 +15,10 @@ Commands below are the intended portable commands. In the current user's environ
 1. Record `git status --short`, current branch, `git rev-parse HEAD`, origin URL, and existing tags. Compare HEAD with the baseline in this plan. Explain intervening commits if it differs.
 2. Read current repository instructions and check for `.codegraph/`. Do not create an index. The inspected baseline had none.
 3. Inventory all tracked paths with Git. Record blob hashes, not credentials or machine-specific environment dumps.
-4. Record Python and Pandoc versions. Confirm a Pandoc executable by running its version command; do not assume the temporary path from an earlier conversation still exists.
-5. Build the unchanged manuscript with `pandoc --defaults=pandoc.yaml life.md -o build/baseline.html`. Create the ignored output directory first.
+4. Record Python and Pandoc versions. Check `PATH` first. If Pandoc is absent there, search the user-local tools/cache locations and the documented temporary build cache before declaring M00 blocked. Use the discovered executable by absolute path for this baseline run, but record that path only in the local handoff, never in tracked instructions. If no executable exists, identify the tested installation route and resume after installation; continue the inventory steps that do not depend on Pandoc.
+5. Build the unchanged manuscript with the discovered executable, for example `& "$env:LOCALAPPDATA\Temp\life-pandoc-1.17\pandoc.exe" --defaults=pandoc.yaml life.md -o build/baseline.html` on the current Windows checkout. Create the ignored output directory first. Record the portable equivalent `pandoc --defaults=pandoc.yaml life.md -o build/baseline.html` for a clean environment.
 6. Obtain a Pandoc JSON AST of `life.md` without citeproc and a CSL JSON export of `references.bib`. Save summary statistics and a baseline citation sequence. Retain the full raw baseline through the pinned Git commit.
-7. Record the 12 heading boundaries, figure paths, table and math counts, citation keys, explicit and generated anchors, and question numbers in both plans.
+7. Record the 12 heading boundaries, figure paths, table and math counts, citation keys, explicit and generated anchors, and question numbers in both plans. Use the discovered executable for Pandoc AST and bibliography exports.
 8. Reconcile any difference from the architecture's provisional counts before proceeding.
 
 **Accept when:** unchanged text builds; the complete original input set can be recovered; counts and their methods are recorded. **If blocked:** a missing Pandoc install prevents publication parity, but inventory work can continue. Do not report a successful baseline build without one.
