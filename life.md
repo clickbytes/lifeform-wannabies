@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.9"
+version: "0.6.10"
 ---
 
-**Project LIFE · version 0.6.9 · research review and detection analysis**
+**Project LIFE · version 0.6.10 · research review and detection analysis**
 
 ## Abstract
 
@@ -16,7 +16,7 @@ We identified 1,337 spectral records in public data from the BA3A borehole. In o
 
 On land, the evidence depends partly on what remained on a surface before the next rainfall. In two Yellowstone samples, the total dissolved organic carbon places upper bounds of 4.12 and 3.65 µmol/L on the initial lauric acid concentration. The experiment with this water added amphiphiles at 10 mmol/L. In a biological soil crust, four labeled structures can be identified on both sides of rewetting. Model coacervate droplets regained the capacity to concentrate a tracer after five dry–wet cycles. These observations concern material availability, object continuity, and restored function, respectively. Whether a natural residue passes a history-dependent trait to offspring remains unresolved. [@springs; @crustwet; @faresdry]
 
-A direct comparison of river and seawater showed spontaneous aggregation of native material into 3–4 µm microgels within 72 hours. In lake water, particle disassembly and reassembly depended on the availability of calcium and iron ions. This gives a testable explanation for the reappearance of a similar structure after conditions change. [@shiuestuary; @lakereche]
+A direct comparison of river and seawater showed spontaneous aggregation of native material into 3–4 µm microgels within 72 hours. In lake water, particle disassembly and reassembly depended on the availability of calcium and iron ions. This gives a testable explanation for the reappearance of a similar structure after conditions change. A separate audit of four study groups found no accessible record that follows an individual free gel before appearance, through its first visible boundary and into its later fate. [@shiuestuary; @lakereche; @chin; @chinsecret; @passowform; @barzeev]
 
 ## Research question and scope of inference
 
@@ -209,12 +209,12 @@ The numbers follow the [v0.3.0 plan](iterations/plan-v0.3.0.md). This chapter re
 
 **2. Substrate concentration in a pore.** Von Damm provides field fluid chemistry, Lost City images chimney architecture, and Baaske's pore model links concentration to geometry and temperature gradient. We found no paired field measurements of temperature and concentration inside and outside one identified pore in these studies. Measuring material bound to its wall would distinguish adsorption from fluid enrichment. [@formate; @lost; @pores]
 
-**3. Where is the history of one microgel visible?** The closest record of its birth comes from a marine *Phaeocystis globosa* culture. A film identifies the secreting cell and follows expansion of the released gel; the published film figure states 30 video fields per second. The observed gel can thus be linked to a biological source. The series ends while expansion is being documented; the gel's later fate is unknown. [@chinsecret; @verdugo, fig. 6]
+**3. Where is the history of one microgel visible?** A marine *Phaeocystis globosa* culture shows release and swelling of a gel from a known biological source. The published figure shows selected fields from a recording captured at 30 video fields per second. The figure documents expansion but not later fate. The [v0.6.10 audit](#natural-microgel-history) distinguishes those published fields from an original recording and a free gel forming in natural water. [@chinsecret; @verdugo, fig. 6]
 
 | Material | Identity retained in the record | Observation start or end |
 |---|---|---|
 | *P. globosa* secretion | A gel leaving a cell and swelling across frames | Visible exocytosis, then end of expansion footage. [@chinsecret; @verdugo] |
-| Coastal water in a flow chamber | TEP and their surface contacts | Particles already exist on entering the view. Fig. 2 and video S1 show transport. Attachment changes position and can initiate biofilm growth. [@barzeev] |
+| Coastal water in a flow chamber | Suspended TEP and separate images of attachment | Fig. 2 shows already-formed TEP. The paper describes transport in Movie S1. It does not link a particular suspended particle to its later fate on the surface. [@barzeev] |
 | Filtered seawater | Distribution of sizes or density across subsamples | Fixation ends a subsample's observation. A 144-hour incubation does not date any individual gel. [@chin; @verdugo] |
 | Model particle falling through a column | Tracked particle receiving attached biogels | Gel accumulation and falling speed are recorded; the falling particle is tracked. [@alcolombri] |
 
@@ -619,9 +619,23 @@ In frames **158–164**, separation increased by 0.88 pixels at cutoff 160, decr
 
 Subtracting the centroid positions cancels translation of the whole image. Changes in droplet shape can still shift the bright centroids within each footprint. The two sequences come from one film. Independent boundary ratings for the soil-crust images and the original ten optical sections remain outstanding. [@rockfission; @crustwet]
 
+### How much of one natural microgel's history is visible? {#natural-microgel-history}
+
+None of the accessible material in the four study groups followed the same free gel in natural water from before its first visible boundary through its later fate. The closest release record is a cultured *Phaeocystis* cell. Verdugo's Fig. 6 includes three published video fields and a plotted swelling interval ending at about 1.7 s. It documents release from a living cell and early swelling, not spontaneous assembly of a free gel or a later endpoint. We did not locate the original recording and did not measure a new trajectory from the printed fields. [@chinsecret; @verdugo, fig. 6]
+
+| Material and locator | Same place before appearance | First detectable boundary | Later history |
+|---|---|---|---|
+| Chin et al., seawater filtrate, Figs. 1–3 [@chin] | Fresh filtrate measured, but not the same viewed volume | Size and concentration change across the sample | Separate micrographs of formed gels, not a continuous record |
+| Chin et al., cultured *Phaeocystis*, Verdugo Fig. 6 [@chinsecret; @verdugo] | Cell visible, no continuous baseline in free water | Published frames show cell release | Swelling visible, later fate not shown |
+| Passow, seawater filtrate and dialysis, Figs. 1–3 [@passowform] | Initial sample or bottle assay, not a view of one location | Formation inferred from bulk TEP measurements | Endpoints and bloom samples, no gel identity |
+| Bar-Zeev et al., coastal chamber, Fig. 2 and Movie S1; Figs. 3–5 [@barzeev] | No pre-formation interval established in available material | Suspended gels already present in images; Movie S1 not independently inspected | Transport described in the paper. Surface sampling does not identify the later fate of one free gel |
+| Shiu and Lee, river to strait, Figs. 1–3 [@shiuestuary] | Initial filtered sample, not the same viewed volume | Flow-cytometry size series, no identified first boundary | Separate fixed SEM samples at 240 h, not repeat images of one gel |
+
+These are different missing intervals. Time courses quantify assembly in a sample without locating the moment an individual object appears. Single images describe objects after they exist. A surface can be observed before and after attachment without revealing when the arriving gel formed. The inaccessible Movie S1 remains an access gap, not a frame-level negative. The next decisive record would show a fixed, calibrated imaging volume and enough surrounding context to discriminate in-place appearance from entry through the image edge or focal plane, then follow that same boundary to an observed endpoint or an explicit loss of identity. [Detailed evidence with locators and access limits](iterations/v0.6.10/microgel-evidence.tsv) · [Audit protocol](iterations/plan-v0.6.10.md)
+
 ## Conclusions and material availability
 
-The closest test of one part of the “sprouting” hypothesis comes from coastal water where TEP signal rose again after filtration. In that material, new gels could have formed, previously subthreshold objects could have grown, or existing material could have bound more dye. The next measurement's unit should be a location in the field recorded before object appearance. That would bound initial size and distinguish local growth from arrival. Establishing identity after fragmentation would raise a further question about shared offspring traits. Its fossil analogue revisits the same coordinates of a specimen using another imaging method, as with WF4-1. In rock, this can establish the order of mineral changes; genealogy still needs trait-transmission evidence. [@barzeev; @chin; @coutant]
+The closest test of one part of the “sprouting” hypothesis comes from coastal water where TEP signal rose again after filtration. In that material, new gels could have formed, previously subthreshold objects could have grown, or existing material could have bound more dye. The four-group audit identified no accessible trajectory connecting such sample-level change to the onset and later fate of one free gel. The next measurement's unit should be a location in the field recorded before object appearance. With a calibrated detection limit and monitored field boundaries, that could constrain initial size and distinguish local growth from arrival. Establishing identity after fragmentation would raise a further question about shared offspring traits. Its fossil analogue revisits the same coordinates of a specimen using another imaging method, as with WF4-1. In rock, this can establish the order of mineral changes; genealogy still needs trait-transmission evidence. [@barzeev; @chin; @coutant]
 
 In the fossil record, the most defensible hypothesis is that renewed analysis can change **the assessment of a specimen's biological origin or structure**. *Aspidella* shows a change based on relationships among specimens; *Eosphaera* shows how far structural reconstruction can proceed while affinity remains uncertain. Apex and Nuvvuagittuq supply controls for interpreting filaments. None places an organism on a separate tree of life. [@aspidella; @brasier15; @schopf18; @papineau; @mcmahon]
 

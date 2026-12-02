@@ -6,7 +6,7 @@ The [research programme](RESEARCH_PROGRAM.md) defines how case records, source a
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
-The [English manuscript, version 0.6.9](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. The latest analysis [extends the earlier-donor test across four transfer conditions and shorter generation durations](life.md#transfer-conditions).
+The [English manuscript, version 0.6.10](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. The latest [microgel audit](life.md#natural-microgel-history) separates population time courses, cultured-cell release and already-formed gels in flowing seawater. The [earlier-donor test across transfer conditions](life.md#transfer-conditions) remains a separate analysis of well populations.
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
@@ -102,6 +102,12 @@ python analyses/transfer_conditions.py FR_FOLDER iterations/v0.6.9
 
 The [log inventory](iterations/v0.6.9/log-inventory.tsv) gives checksums, sheet names, used columns (asterisks indicate position-inferred headers), map checks and exclusions for both arms of each workbook. The [window table](iterations/v0.6.9/two-transfers.tsv) distinguishes new comparisons, the earlier FR references and the FR1 transitions. It flags windows using inferred headers or syntax-only map corrections. The [condition summary](iterations/v0.6.9/condition-summary.tsv) includes RMSE ranges and a check using only labelled reading columns. See the [protocol and amendment](iterations/plan-v0.6.9.md) for the source-based eligibility rules.
 
+## Verify the v0.6.10 microgel audit
+
+Follow the [prespecified criteria](iterations/plan-v0.6.10.md) and open the figures, methods and archive links in the [evidence table](iterations/v0.6.10/microgel-evidence.tsv). For each row, check whether the material preserves the same imaged volume before appearance, brackets first visibility, and follows that particular boundary afterward. Compare published video fields and bulk time series separately. No source met the criteria for a new free-gel track, so there is no tracking command or series of estimated coordinates.
+
+The table gives the checksum for the downloaded Verdugo Fig. 6 image. For Bar-Zeev Movie S1, the cited article and archive metadata identify the supplement, but the PNAS and PMC supplement routes did not provide the movie, and the Europe PMC supplementary endpoint did not return the file. The paper describes the acquisition interval. The audit does not claim movie playback or assign frame numbers. Article pages and title/DOI searches targeting Dryad, Figshare, Zenodo and PANGAEA did not locate a qualifying original recording. A DataCite search on the five primary papers' exact DOIs in `relatedIdentifiers.relatedIdentifier` returned no matching records. That search does not cover unregistered or unlinked deposits.
+
 ## Research records
 
 Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
@@ -112,6 +118,7 @@ The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map
 
 | Release | Date | Scope |
 |---|---|---|
+| `v0.6.10` | 2 December 2026 | Source and figure audit of the visible history of individual natural microgels. |
 | `v0.6.9` | 2 December 2026 | All 16 transfer logs inventoried, with two-transfer comparisons by protocol, nominal duration and arm. |
 | `v0.6.8` | 2 December 2026 | Late FR1 two-transfer prediction, G13 continuation checks and G0 founder dependence. |
 | `v0.6.7` | 2 December 2026 | Family-held-out prediction across two transfers, local donor shuffles and threshold sensitivity of relative droplet motion. |

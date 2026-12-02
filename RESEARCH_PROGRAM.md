@@ -81,6 +81,8 @@ The event definition, exposure, survival, and detection probability must be spec
 
 The [two-transfer analysis](life.md#transfer-conditions) does not close the descendant-step question. It measures predictive association for well populations, not the fate or material history of a natural object. Measuring the amount and composition transferred remains an open way to distinguish predictive carryover from other explanations.
 
+The [microgel evidence audit](life.md#natural-microgel-history) leaves the first question open. A record of free-gel appearance would need a calibrated pre-appearance volume and reliable identity through later frames before it could be used to address material replacement. The provenance and complete recording for Bar-Zeev Movie S1 remain worth recovering, but attachment or passage through the field is not an onset observation.
+
 ## Validation and release criteria
 
 The existing Pandoc build remains the publication path. Before each release, check that every citation key resolves, local links and figure paths exist, analysis inputs and outputs are documented, numerical claims match the cited data, and the manuscript's conclusion agrees with the current case records. Tag the release and cite the tag. A later structured build should generate case tables and question indexes from records rather than maintaining their counts by hand.
