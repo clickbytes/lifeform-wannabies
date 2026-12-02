@@ -1,0 +1,18 @@
+{
+  "goal": "preservation",
+  "models": {
+    "preservation-null": {
+      "spacing": {"value": 1, "unit": "um", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "mineral_radius": {"value": 4, "unit": "um", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "bio_radius": {"value": 2, "unit": "um", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "registered": {"value": 0.8, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "mineral_call": {"value": 0.1, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "bio_call": {"value": 0.9, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "preservation-null.false_positive", "unit": "1", "at_most": 0.05,
+    "question": "Is the false-call probability per intersected mineral inclusion at most 5%?",
+    "question_pl": "Czy prawdopodobieństwo błędnego rozpoznania przeciętej struktury mineralnej wynosi najwyżej 5%?"
+  }
+}

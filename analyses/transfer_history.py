@@ -8,6 +8,7 @@ import numpy as np
 from openpyxl import load_workbook
 
 from analysis_tables import write_table
+from family_prediction import family_rmse
 from transfer_controls import prediction_error
 from vesicles import WELLS, generation_header, measurements, transfer_map
 
@@ -44,17 +45,6 @@ def source_pair(sheet, arm, gen, column, *, repair=None):
 def source_parents(sheet, arm):
     """Independently read the first ten map pairs on the original sheet."""
     return [source_pair(sheet, arm, gen, 2 * gen + 1) for gen in range(10)]
-
-
-def family_rmse(design, outcome, families):
-    residuals = np.empty(len(outcome))
-    for family in np.unique(families):
-        held = families == family
-        fit, _, rank, _ = np.linalg.lstsq(design[~held], outcome[~held], rcond=None)
-        if rank != design.shape[1]:
-            raise ValueError(f"rank-deficient fit holding out family {family}")
-        residuals[held] = outcome[held] - design[held] @ fit
-    return np.sqrt(np.mean(residuals**2))
 
 
 def history_window(gen, maps, reads, source):

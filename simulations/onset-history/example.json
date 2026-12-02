@@ -1,0 +1,23 @@
+{
+  "goal": "timing",
+  "models": {
+    "source-attribution": {
+      "local_prior": {"value": 0.3, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "inflow_prior": {"value": 0.4, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "local_match": {"value": 0.7, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "inflow_match": {"value": 0.2, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "secretion_match": {"value": 0.3, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "onset-history": {
+      "local": {"from": "source-attribution.local"},
+      "prior_existing": {"value": 0.4, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "sensitivity": {"value": 0.75, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "interval": {"value": 1200, "unit": "s", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "onset-history.recent_local", "unit": "1", "at_least": 0.8,
+    "question": "Does a recent local transition retain at least 80% support after the earlier negative read?",
+    "question_pl": "Czy po wcześniejszym ujemnym odczycie prawdopodobieństwo lokalnej zmiany w obserwowanym przedziale sięga 80%?"
+  }
+}

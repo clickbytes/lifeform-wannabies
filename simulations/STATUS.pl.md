@@ -16,24 +16,24 @@ Dostępne · `path-transit`, `frame-capture`
 ## Czy po rozpadzie, zasłonięciu lub wyjściu z kadru nadal śledzimy ten sam obiekt?
 
 **Stan dowodów** — mamy część potrzebnych obserwacji.
-Mamy nagrania zjawisk o znanym przebiegu, w tym rozpadu agregatu. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.
+W publicznym filmie rozpoznaliśmy pięć paneli z agregatami okrzemkowymi i osobną sekwencję polistyrenową. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.
 
-Porównaj oceny niezależnych osób z filmami o znanym przebiegu, łącznie z odpowiedziami „nie da się rozstrzygnąć”. [LIFE](../TODO.md#2-test-what-a-shortened-film-reveals-about-a-known-breakup)
+Porównaj oceny niezależnych osób z filmami o znanym przebiegu, łącznie z odpowiedziami „nie da się rozstrzygnąć”. [LIFE](../simulations/tracking-recovery/README.md#what-the-public-film-contains)
 
 Metoda · Trajectory censoring and split–merge classification
 
-Planowane · `tracking-recovery`
+Dostępne · `tracking-recovery`
 
 ## Ile podobieństwa między studzienkami wyjaśnia samo przelanie materiału?
 
 **Stan dowodów** — mamy część potrzebnych obserwacji.
-Znamy powiązania między studzienkami i mamy odczyty sprzed zasilenia. Pozostaje sprawdzić, czy wcześniejszy dawca poprawia prognozę po uwzględnieniu tych odczytów.
+W serii FR2 po uwzględnieniu ilości przekazanego materiału wcześniejszy dawca poprawił prognozę w 6 z 16 dostępnych porównań. W uprzednio wskazanym oknie G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.
 
-Porównaj prognozy dla pominiętych rodzin studzienek przed uwzględnieniem ilości przeniesionego materiału i po jej uwzględnieniu. [LIFE](../TODO.md#1-test-the-earlier-donor-after-measuring-transferred-material)
+Oszacuj błąd pomiaru i zmienność transferu. Sprawdź prognozę na niezależnej serii z odczytem przed zasileniem i po inkubacji. [LIFE](../simulations/well-carryover/README.md#observed-result)
 
 Metoda · Carryover null with measurement error and whole-family holdout
 
-Planowane · `well-carryover`
+Dostępne · `well-carryover`
 
 ## Czy ten sam żel nadal się przyczepia po wymianie materiału, który dawał mu tę właściwość?
 
@@ -44,7 +44,7 @@ Na tej samej cząstce zmierz siłę przyczepności i ustal, jak dużą siłę m�
 
 Metoda · Material turnover and a residual-core upper bound on adhesion
 
-Planowane · `residual-core`
+Dostępne · `residual-core`
 
 ## Czy odrębni potomkowie odtwarzają cechę rodzica, kiedy dostaną nowy materiał?
 
@@ -55,7 +55,7 @@ Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału
 
 Metoda · Parent-specific trait transmission against dilution and common-environment nulls
 
-Planowane · `descendant-trait`
+Dostępne · `descendant-trait`
 
 ## Czy cecha wraca z przeniesionym materiałem, czy w tym samym miejscu po ponownym zwilżeniu?
 
@@ -66,7 +66,7 @@ Zamień między miejscami pozostałości materiału i sprawdź, za czym podąża
 
 Metoda · Reciprocal substrate–residue contrasts and registration uncertainty
 
-Planowane · `site-memory`
+Dostępne · `site-memory`
 
 ## Czy obiekt można wyjaśnić działaniem istniejącego organizmu lub dostarczonym przez niego materiałem?
 
@@ -77,7 +77,7 @@ Połącz śledzony obiekt z historią dopływu i źródeł materiału. Wskaż, k
 
 Metoda · Source attribution under competing provenance models
 
-Planowane · `source-attribution`
+Dostępne · `source-attribution`
 
 ## Czy zdolność przekazywania cechy powstała podczas obserwacji, czy wtedy po raz pierwszy ją zauważono?
 
@@ -88,7 +88,7 @@ Pokaż ten sam obiekt przed zmianą i po niej oraz oszacuj, jak łatwo wcześnie
 
 Metoda · Interval-censored onset against entry, activation and detection-threshold crossing
 
-Planowane · `onset-history`
+Dostępne · `onset-history`
 
 ## Jak częste mogłyby być zdarzenia, których nasza metoda nie zarejestrowała?
 
@@ -99,7 +99,7 @@ Określ, co liczymy, jak długo i gdzie szukano oraz jaki odsetek znanych zdarze
 
 Metoda · Effective volume–time exposure with survival, recovery and classification uncertainty
 
-Planowane · `effective-exposure`
+Dostępne · `effective-exposure`
 
 ## Czy minerał, sposób utrwalenia lub przekrój mogą dać obraz podobny do skamieniałości?
 
@@ -110,4 +110,4 @@ Porównaj znane próbki biologiczne i mineralne w tych samych miejscach i policz
 
 Metoda · Taphonomic and stereological nulls with same-specimen registration
 
-Planowane · `preservation-null`
+Dostępne · `preservation-null`

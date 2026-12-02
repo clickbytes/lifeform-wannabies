@@ -1,0 +1,5 @@
+# Effective exposure
+
+How often would a search detect at least one member of a defined event class? For distinct observed volume-time V × T, eligibility e and conditional identification efficiency q, effective exposure is E = VTeq in litre-hours. At a constant rate λ per litre-hour and independent Poisson arrivals, the probability of at least one correct detection is 1 − exp(−λE). The eligibility term describes losses preceding the camera stage. The upstream recovery term already includes frame opportunity. Counting it twice would shrink the exposure incorrectly.
+
+Run `python simulations/run.py --scenario simulations/effective-exposure/example.json`. This [example](example.json) concerns incoming particles. Conditional on **zero confirmed events**, a calibrated positive E gives a one-sided 95% rate limit of −ln(0.05)/E. If efficiency can be zero, a null count gives no finite upper limit. Treat correlated arrivals, repeat observations of a particle and shared episodes explicitly before applying a Poisson limit. An origination-rate calculation additionally requires calibrated classification of an origin.

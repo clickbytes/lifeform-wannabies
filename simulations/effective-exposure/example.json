@@ -1,0 +1,30 @@
+{
+  "goal": "frequency",
+  "models": {
+    "path-transit": {
+      "path_length": {"value": 1800, "unit": "um", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "speed": {"value": 1, "unit": "um/s", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "frame-capture": {
+      "duration": {"from": "path-transit.duration"},
+      "interval": {"value": 1200, "unit": "s", "basis": "nominal", "source": "GelCam nominal cadence, https://doi.org/10.1002/lom3.10724"}
+    },
+    "tracking-recovery": {
+      "opportunity": {"from": "frame-capture.two_frames"},
+      "visible": {"value": 0.8, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "correct": {"value": 0.9, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "effective-exposure": {
+      "volume": {"value": 2, "unit": "L", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "duration": {"value": 12, "unit": "h", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "eligible": {"value": 0.75, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "recovery": {"from": "tracking-recovery.recovered"},
+      "rate": {"value": 0.5, "unit": "1/(L*h)", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "effective-exposure.power", "unit": "1", "at_least": 0.95,
+    "question": "Does this search have at least a 95% chance to detect one arrival at the assumed rate?",
+    "question_pl": "Czy przy zadanej częstości napływu mamy co najmniej 95% szans na wykrycie choć jednego zdarzenia?"
+  }
+}

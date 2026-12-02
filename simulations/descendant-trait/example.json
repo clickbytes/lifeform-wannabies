@@ -1,0 +1,31 @@
+{
+  "goal": "heredity",
+  "models": {
+    "residual-core": {
+      "remaining": {"value": 0.2, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "shape": {"value": 0.25, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "initial": {"value": 9, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "background": {"value": 1, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "post_lower": {"value": 8, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "site-memory": {
+      "aa": {"value": 6, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "ab": {"value": 5, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "ba": {"value": 4, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "bb": {"value": 3.5, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "error": {"value": 0.25, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "descendant-trait": {
+      "core": {"from": "residual-core.core_upper"},
+      "site": {"from": "site-memory.site_upper"},
+      "contraction": {"value": 0.5, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "daughter": {"value": 9, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "granddaughter": {"value": 4, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "descendant-trait.joint_margin", "unit": "nN", "at_least": 1,
+    "question": "Do both descendant contrasts exceed the passive-material and site bounds by at least 1 nN?",
+    "question_pl": "Czy w obu pokoleniach różnica między rodzinami przewyższa wkład pozostałego materiału i miejsca o co najmniej 1 nN?"
+  }
+}

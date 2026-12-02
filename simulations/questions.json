@@ -27,11 +27,11 @@
     "method": "Trajectory censoring and split–merge classification",
     "models": ["tracking-recovery"],
     "field": "partial",
-    "known": "The heated-pore movie has tracked image features and the shear study supplies selected breakup examples. Reader recovery across windows remains unmeasured.",
-    "known_pl": "Mamy nagrania zjawisk o znanym przebiegu, w tym rozpadu agregatu. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.",
+    "known": "The public shear supplement shows five diatom panels and one polystyrene sequence across 1,632 frames. Its six display units supply candidate controls. Reader recovery across windows remains unmeasured.",
+    "known_pl": "W publicznym filmie rozpoznaliśmy pięć paneli z agregatami okrzemkowymi i osobną sekwencję polistyrenową. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.",
     "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length.",
     "next_pl": "Porównaj oceny niezależnych osób z filmami o znanym przebiegu, łącznie z odpowiedziami „nie da się rozstrzygnąć”.",
-    "source": "TODO.md#2-test-what-a-shortened-film-reveals-about-a-known-breakup"
+    "source": "simulations/tracking-recovery/README.md#what-the-public-film-contains"
   },
   {
     "id": "carryover",
@@ -40,11 +40,11 @@
     "method": "Carryover null with measurement error and whole-family holdout",
     "models": ["well-carryover"],
     "field": "partial",
-    "known": "LIFE has well genealogies and endpoint prediction errors. FR2 also has pre-feed readings. The adjusted two-transfer test remains open.",
-    "known_pl": "Znamy powiązania między studzienkami i mamy odczyty sprzed zasilenia. Pozostaje sprawdzić, czy wcześniejszy dawca poprawia prognozę po uwzględnieniu tych odczytów.",
-    "next": "Compare incremental held-out RMSE under simulated passive transfer with both FR2 arms using the same pre-feed covariate and eligible rows.",
-    "next_pl": "Porównaj prognozy dla pominiętych rodzin studzienek przed uwzględnieniem ilości przeniesionego materiału i po jej uwzględnieniu.",
-    "source": "TODO.md#1-test-the-earlier-donor-after-measuring-transferred-material"
+    "known": "In FR2 selection G5–G7, the held-out earlier-donor gain fell from 0.009918 to 0.000273 A400 after conditioning on pre-feed readings. Six of 16 eligible adjusted gains were positive. Two windows lacked G10 pre-feed measurements.",
+    "known_pl": "W serii FR2 po uwzględnieniu ilości przekazanego materiału wcześniejszy dawca poprawił prognozę w 6 z 16 dostępnych porównań. W uprzednio wskazanym oknie G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.",
+    "next": "Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings.",
+    "next_pl": "Oszacuj błąd pomiaru i zmienność transferu. Sprawdź prognozę na niezależnej serii z odczytem przed zasileniem i po inkubacji.",
+    "source": "simulations/well-carryover/README.md#observed-result"
   },
   {
     "id": "persistence",

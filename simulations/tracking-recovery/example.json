@@ -1,0 +1,23 @@
+{
+  "goal": "identity",
+  "models": {
+    "path-transit": {
+      "path_length": {"value": 1800, "unit": "um", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "speed": {"value": 1, "unit": "um/s", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    },
+    "frame-capture": {
+      "duration": {"from": "path-transit.duration"},
+      "interval": {"value": 1200, "unit": "s", "basis": "nominal", "source": "GelCam nominal cadence, https://doi.org/10.1002/lom3.10724"}
+    },
+    "tracking-recovery": {
+      "opportunity": {"from": "frame-capture.two_frames"},
+      "visible": {"value": 0.8, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "correct": {"value": 0.9, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "tracking-recovery.recovered", "unit": "1", "at_least": 0.5,
+    "question": "Can at least half the eligible events be followed and correctly identified?",
+    "question_pl": "Czy można prześledzić i poprawnie rozpoznać co najmniej połowę zdarzeń?"
+  }
+}

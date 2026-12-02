@@ -148,6 +148,11 @@ def run_scenario(path, goals, available, root=ROOT):
                 raise ValueError(f"{name}.{key}: probability outside [0, 1]")
             outputs[key] = {"value": value, "quantity": quantity, "unit": unit}
         runs[name] = {"model_sha256": hashes[name], "inputs": inputs, "outputs": outputs}
+        if model.get("DEPENDENCIES"):
+            runs[name]["dependency_sha256"] = {
+                file.relative_to(root.parent).as_posix(): hashlib.sha256(file.read_bytes()).hexdigest()
+                for file in model["DEPENDENCIES"]
+            }
 
     actual = runs[target_model]["outputs"][output]["value"]
     met = actual >= threshold if bound == "at_least" else actual <= threshold
@@ -182,7 +187,9 @@ def print_run(report, pl):
                 basis = item["basis"]
                 if pl:
                     basis = {"assumed": "założenie", "nominal": "nominalne", "measured": "pomiar"}[basis]
-                print(f"  {key} = {item['value']:g} [{item['unit']}] ({basis})")
+                value = item["value"]
+                display = str(value) if isinstance(value, int) else f"{value:g}"
+                print(f"  {key} = {display} [{item['unit']}] ({basis})")
         for key, output in model["outputs"].items():
             print(f"  {name}.{key} = {output['value']:g} [{output['unit']}]")
 
@@ -206,11 +213,49 @@ def print_coverage(report, pl):
                 print(f"\n{label} · {names}")
 
 
+def run_examples(goals, available):
+    examples = []
+    covered = set()
+    for path in [ROOT / "arrival-example.json", *sorted(ROOT.glob("*/example.json"))]:
+        run = run_scenario(path, goals, available)
+        run["file"] = path.relative_to(ROOT).as_posix()
+        examples.append(run)
+        covered.update(run["models"])
+    if covered != available:
+        raise ValueError(f"models without an example: {sorted(available - covered)}")
+    order = {goal: i for i, goal in enumerate(goals)}
+    return sorted(examples, key=lambda run: order[run["goal"]["id"]])
+
+
+def print_examples(report, pl):
+    print("# " + ("Wyniki scenariuszy LIFE" if pl else "LIFE scenario results") + "\n")
+    print(report["assessment"]["plain_pl" if pl else "plain"])
+    if pl:
+        print("\nFR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe wartości są prognozami dla założeń przykładowych. Progi dotyczą osobnych pytań.")
+        print("\n| Pytanie | Wynik | Próg | Spełniony w scenariuszu |")
+    else:
+        print("\nFR2 compares measured well readings with a passive null. The other results are predictions under illustrative assumptions. Each threshold addresses a separate question.")
+        print("\n| Question | Result | Threshold | Met in scenario |")
+    print("| --- | ---: | ---: | --- |")
+    for run in report["scenarios"]:
+        c = run["criterion"]
+        bound = "at_least" if "at_least" in c else "at_most"
+        sign = "≥" if bound == "at_least" else "≤"
+        if c["quantity"].endswith("_probability"):
+            value, limit = f"{c['actual']:.2%}", f"{c[bound]:.2%}"
+        else:
+            value, limit = f"{c['actual']:.6g} {c['unit']}", f"{c[bound]:g} {c['unit']}"
+        passed = ("tak" if pl else "yes") if c["met_in_model"] else ("nie" if pl else "no")
+        print(f"| [{c['question_pl' if pl else 'question']}]({run['file']}) | {value} | {sign} {limit} | {passed} |")
+    print("\n" + ("[Stan obserwacji i brakujące pomiary](STATUS.pl.md)" if pl else "[Evidence and outstanding measurements](questions.json)"))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--scenario", type=Path, help="scenario JSON (default: arrival-example.json)")
     mode.add_argument("--coverage", action="store_true", help="show current evidence and missing models")
+    mode.add_argument("--all", action="store_true", help="run every checked-in example scenario")
     parser.add_argument("--lang", choices=("en", "pl"), default="en")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
@@ -221,19 +266,24 @@ def main():
             coverage = [{**g, "implemented": [m for m in g["models"] if m in available],
                          "planned": [m for m in g["models"] if m not in available]} for g in goals.values()]
             report = {"assessment": assessment, "questions": coverage}
+        elif args.all:
+            report = {"assessment": assessment, "scenarios": run_examples(goals, available)}
         else:
             report = run_scenario(args.scenario or ROOT / "arrival-example.json", goals, available)
             report["assessment"] = assessment
-    except (OSError, ValueError, KeyError, TypeError, AttributeError, ArithmeticError) as error:
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, ArithmeticError, ImportError) as error:
         parser.exit(1, f"Simulation framework: {error}\n")
     if args.json:
         print(json.dumps(report, indent=2, allow_nan=False))
     elif args.coverage:
         print_coverage(report, pl)
+    elif args.all:
+        print_examples(report, pl)
     else:
         print_run(report, pl)
 
 
 if __name__ == "__main__":
+    sys.path.insert(0, str(ROOT.parent))
     sys.stdout.reconfigure(encoding="utf-8")
     main()

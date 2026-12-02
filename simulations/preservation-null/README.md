@@ -1,0 +1,5 @@
+# Preservation and sectioning
+
+How often could a reference mineral inclusion receive a biological call in two co-registered sections? Conditional on an infinitely thin first plane hitting a sphere of radius R, the normal offset of its center is uniform on [−R, R]. A parallel section at distance d intersects with probability max(0, 1 − d/(2R)). Multiply by the probability of registering both sections and the conditional probability of a positive **paired** classification. Apply the same geometry to a biological reference class of its own radius and report both class-conditional rates. Paired calls may be correlated across sections.
+
+Run `python simulations/run.py --scenario simulations/preservation-null/example.json`. The [example](example.json) uses assigned radii, registration and classifier performance. Far-apart sections can drive both false positives and sensitivity to zero. A low false-call rate alone can therefore be useless. Calibrate on known materials independently of the test set, select corresponding specimen coordinates, and re-evaluate for finite section thickness, orientation and non-spherical inclusions before interpreting a collection.

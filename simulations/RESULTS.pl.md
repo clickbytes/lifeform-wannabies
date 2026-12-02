@@ -1,0 +1,20 @@
+# Wyniki scenariuszy LIFE
+
+Widzimy pojedyncze etapy. Nadal brakuje zapisu jednego naturalnego obiektu, w którym powstaje niezależna zdolność dziedziczenia i który przekazuje ją potomkom.
+
+FR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe wartości są prognozami dla założeń przykładowych. Progi dotyczą osobnych pytań.
+
+| Pytanie | Wynik | Próg | Spełniony w scenariuszu |
+| --- | ---: | ---: | --- |
+| [Czy kamera zdąży zrobić co najmniej dwa zdjęcia podczas napływu cząstki w 80% symulowanych przypadków?](arrival-example.json) | 50.00% | ≥ 80.00% | nie |
+| [Czy można prześledzić i poprawnie rozpoznać co najmniej połowę zdarzeń?](tracking-recovery/example.json) | 36.00% | ≥ 50.00% | nie |
+| [Czy po uwzględnieniu odczytu sprzed zasilenia zysk z informacji o wcześniejszym dawcy w G5–G7 sięga progu biernego transferu? Wynik podaje różnicę względem 95. percentyla modelu.](well-carryover/example.json) | -0.00106658 A400 | ≥ 0 A400 | nie |
+| [Czy siła przyczepności przewyższa wkład starego rdzenia i otoczenia o co najmniej 1 nN?](residual-core/example.json) | 2 nN | ≥ 1 nN | tak |
+| [Czy w obu pokoleniach różnica między rodzinami przewyższa wkład pozostałego materiału i miejsca o co najmniej 1 nN?](descendant-trait/example.json) | 0 nN | ≥ 1 nN | nie |
+| [Czy wpływ zmiany miejsca na siłę mieści się w granicy 2 nN?](site-memory/example.json) | 1.5 nN | ≤ 2 nN | tak |
+| [Czy przy tych założeniach lokalne powstanie cząstki uzyskuje co najmniej 80% poparcia?](source-attribution/example.json) | 55.26% | ≥ 80.00% | nie |
+| [Czy po wcześniejszym ujemnym odczycie prawdopodobieństwo lokalnej zmiany w obserwowanym przedziale sięga 80%?](onset-history/example.json) | 39.75% | ≥ 80.00% | nie |
+| [Czy przy zadanej częstości napływu mamy co najmniej 95% szans na wykrycie choć jednego zdarzenia?](effective-exposure/example.json) | 96.08% | ≥ 95.00% | tak |
+| [Czy prawdopodobieństwo błędnego rozpoznania przeciętej struktury mineralnej wynosi najwyżej 5%?](preservation-null/example.json) | 7.00% | ≤ 5.00% | nie |
+
+[Stan obserwacji i brakujące pomiary](STATUS.pl.md)

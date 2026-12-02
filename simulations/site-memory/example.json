@@ -1,0 +1,17 @@
+{
+  "goal": "site",
+  "models": {
+    "site-memory": {
+      "aa": {"value": 6, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "ab": {"value": 5, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "ba": {"value": 4, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "bb": {"value": 3.5, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "error": {"value": 0.25, "unit": "nN", "basis": "assumed", "source": "Illustrative design input; see model README"}
+    }
+  },
+  "target": {
+    "from": "site-memory.site_upper", "unit": "nN", "at_most": 2,
+    "question": "Can the largest site-dependent force difference be bounded by 2 nN?",
+    "question_pl": "Czy wpływ zmiany miejsca na siłę mieści się w granicy 2 nN?"
+  }
+}

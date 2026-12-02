@@ -10,18 +10,24 @@ Run `python simulations/run.py --coverage --lang pl` from the repository root to
 
 The first runnable example asks how often a camera could see two positions along an incoming particle's path. Run `python simulations/run.py --lang pl`. An assumed 1,800 µm path and 1 µm/s speed give 1,800 s of visibility. For images spaced 1,200 s apart, 50% of random entry times yield two frames. The illustrative target is 80%. Keeping the path and speed fixed while shortening the interval to 600 s gives 100%. Calibration in natural water needs actual timestamps, visible path lengths, speeds and a count of identifiable arrivals. [Scenario](arrival-example.json) · [Transit model](path-transit/README.md) · [Camera model](frame-capture/README.md)
 
-## What to build next
+## Run the full suite
+
+Run `python simulations/run.py --all --lang pl` from the repository root. Add `--json` for full values, units, upstream inputs, hashes and decision thresholds. The two original models and nine follow-ups have ten example scenarios, one per question. [Polish result table](RESULTS.pl.md) · [Decisions recorded before the runs](../iterations/plan-simulation-suite.md)
+
+The full suite needs Python 3.10+ and NumPy 1.22+ for the FR2 null. The other models use the standard library. The FR2 scenario uses a small versioned extract of the real well maps and readings. The other examples use hypothetical parameters with their sources and assumptions recorded in each scenario. Run one case with `python simulations/run.py --scenario simulations/NAME/example.json`; the original arrival example is at `simulations/arrival-example.json`.
+
+## What to validate next
 
 | Priority | Model family | Information the next model or test needs |
 | --- | --- | --- |
-| First, for images | Tracking recovery | Feed the sampling model's frame opportunities into a model of occlusion, mergers, fragmentation and identity loss. Measure classification errors on known films, including unscorable windows. |
-| First, for the FR2 analysis | Well carryover | Simulate passive dilution and measurement error on the actual well genealogy. Compare the distribution of held-out errors with FR2. This supplies a passive-transfer comparison for later work on descendants. |
+| First, for images | Tracking recovery | Mark unique events in the inventoried film panels, account for repeated views, then measure independent readers' correct, mistaken and unscorable calls at each window length. |
+| First, for the FR2 analysis | Well carryover | Estimate optical error and transfer variability from independent measurements. Repeat the adjusted family holdout on a second series with matched pre-feed and endpoint readings. |
 | Next, for persistence and heredity | Residual core, site memory, descendant trait | Bound the force a residual core can supply. Use a material/site swap to estimate the contribution of the environment. Compare descendant traits across independent families with those bounds. |
 | Next, for timing and origin | Source attribution and onset history | Compare local formation, incoming particles and activation of material already present. Identify records that can separate these histories and cases where the same observations fit several histories. |
 | Once recovery is calibrated | Effective exposure | Combine event eligibility, duration, sampled volume and conditional detection efficiency. Test sensitivity to dependence and a detection efficiency approaching zero before interpreting a null count. |
 | Fossil collections | Preservation and sectioning | Use co-registered observations of known mineral and biological material to estimate how frequently the preparation and imaging procedure gives the wrong classification. |
 
-These are proposed connections. Only the transit-to-camera link runs today. Before adding a family, record which competing explanation it tests, an observation that could distinguish the alternatives, the observed unit and denominator, and what remains unknowable with those data. For quantities with uncertain values, rerun plausible ranges and limiting cases and record when the decision changes. Add newly uncovered questions to the register even when no feasible model or field dataset exists.
+Transit duration feeds camera sampling, then tracking recovery and effective exposure. Residual core and site memory both supply bounds to the descendant-trait model. Source attribution supplies weights for the onset-history calculation. The FR2 calculation compares a passive null on the fixed well genealogy with observed held-out prediction errors. The preservation model reports false-positive and true-positive rates for matched sections. Each package README gives equations, boundary cases and the field controls needed for calibration. Add newly uncovered questions to the register even when no feasible model or field dataset exists.
 
 ## Connect model parameters
 

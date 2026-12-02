@@ -1,0 +1,20 @@
+{
+  "goal": "carryover",
+  "models": {
+    "well-carryover": {
+      "arm": {"value": 1, "unit": "index", "basis": "assumed", "source": "Preselected FR2 selection arm (0 drift, 1 selection)"},
+      "first": {"value": 5, "unit": "index", "basis": "assumed", "source": "Previously identified G5–G7 window"},
+      "retention": {"value": 0.5, "unit": "1", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "founder_sd": {"value": 0.07, "unit": "A400", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "innovation_sd": {"value": 0.04, "unit": "A400", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "error_sd": {"value": 0.02, "unit": "A400", "basis": "assumed", "source": "Illustrative design input; see model README"},
+      "replicates": {"value": 100, "unit": "count", "basis": "assumed", "source": "Prespecified number of complete null histories"},
+      "seed": {"value": 20261202, "unit": "index", "basis": "assumed", "source": "Fixed PCG64 seed from the simulation protocol"}
+    }
+  },
+  "target": {
+    "from": "well-carryover.above_p95", "unit": "A400", "at_least": 0,
+    "question": "Does the observed PM-adjusted gain reach the 95th percentile of this passive-transfer null?",
+    "question_pl": "Czy po uwzględnieniu odczytu sprzed zasilenia zysk z informacji o wcześniejszym dawcy w G5–G7 sięga progu biernego transferu? Wynik podaje różnicę względem 95. percentyla modelu."
+  }
+}

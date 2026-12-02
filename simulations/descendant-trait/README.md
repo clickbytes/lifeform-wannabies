@@ -1,0 +1,5 @@
+# Descendant trait
+
+Do family differences with the parent's orientation persist for two physically separate descendant steps? Supply simultaneous lower bounds D₁ and D₂ on those signed force contrasts. They must be oriented by the parent before looking at the descendants. Under a passive explanation let C bound the nonnegative core contribution of either family in the first generation, S bound the between-site difference, and f bound retention of the old core's **force contribution** into the second generation. Then the two margins are D₁ − C − S and D₂ − fC − S. The smaller margin tests both steps together.
+
+Run `python simulations/run.py --scenario simulations/descendant-trait/example.json`. The [example](example.json) takes C and S from two upstream scenarios and uses assumed descendant contrasts. A calibrated force contraction requires its own control. Mass dilution need not dilute force in proportion. If a family reverses its contrast sign or either step fits the passive envelope, that step cannot exclude the specified explanation. Empirical interpretation also needs independent families, a shared environment, joint uncertainty and object identity.
