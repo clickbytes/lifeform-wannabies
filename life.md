@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.3"
+version: "0.6.4"
 ---
 
-**Project LIFE · version 0.6.3 · research review and detection analysis**
+**Project LIFE · version 0.6.4 · research review and detection analysis**
 
 ## Abstract
 
@@ -495,6 +495,27 @@ We repeated the comparison on the same JPEG using the original landmarks, transf
 | 230 | 6 | 3/3 | 3/3 | 3/3 |
 
 Increasing the search radius from four to six pixels recovered no additional match at any tested intensity. At a fixed four pixels, changing the intensity altered both the numerator and the denominator. The two settings yielding complete matching retained different numbers of wet patches (five and three). The conclusion that individual landmarks can be relocated survives these comparisons. Estimating the fraction of biological structures that reappear after wetting would require a definition of those structures independent of this brightness rule and a sample of fields with known coverage. All nine settings reuse the same selected area and manual registration.
+
+### Which patches account for the change in matching fraction?
+
+We traced the pixels of individual components across adjacent brightness cutoffs within each panel. Since only the minimum intensity changes, every high-cutoff component lies wholly inside one lower-cutoff component. Exact pixel containment therefore identifies which areas split or disappear without relying on the dry-to-wet coordinate transformation. Coordinates below are pixel centres in the original Figure 4 JPEG. The substrate, time point and field of view stay fixed within each comparison. [@crustwet, fig. 4P–Q]
+
+| Wet component at cutoff 190 (x, y) | Pixels at 190 | Eligible component sizes at 210 | Eligible component sizes at 230 |
+|---|---:|---|---|
+| (493.9, 790.0) | 92 | 88 | 82 |
+| (430.5, 795.1) | 109 | 105 | 96 |
+| (579.0, 802.5) | 21 | 7 | none |
+| (529.4, 822.2) | 120 | 10 and 11 | none |
+| (426.6, 859.9) | 112 | 110 | 101 |
+
+This accounts for all five wet patches at 190. The extra patch at 210 comes from a single 120-pixel region separating into two bright islands. The corresponding dry triangular feature near (150.3, 809.1) loses all 82 of its qualifying pixels at 210. At 230, all three wet islands that lacked matches at 210 lose every qualifying pixel. The three matched islands remain. Thus the change from 3/6 to 3/3 in the same image comes entirely from removal of unmatched patches. Two of the three survivors are also landmarks used to fit the transformation. A field in which a particle seems to appear or divide consequently needs a control for what segmentation alone can produce in a fixed frame. This deduction concerns the imaging method. Whether a natural gel transmits a parental difference remains open.
+
+Four questions would test how far the result travels:
+
+1. Would blinded readers trace one continuous boundary near (529, 822) on the original intensity image? Disagreement would limit the interpretation of that region as one physical structure even though its pixel sets are nested.
+2. How often do displaced dry coordinates produce equally many matches after excluding landmarks used for fitting? Comparable counts at displaced locations would weaken the case for using a unique neighbouring centroid as evidence of identity.
+3. Does the same splitting pattern occur in unannotated optical sections or in the underlying tomography? Agreement across slices would make a projection or publication overlay less plausible. The published panels each combine ten sections.
+4. In a gel movie with pre-appearance frames, do two apparent fragments remain distinguishable across a specified range of thresholds and later frames? The crust calculation supplies a static control for apparent division. An inheritance test would still require a parental difference measurable in the fragments.
 
 ## Conclusions and material availability
 
