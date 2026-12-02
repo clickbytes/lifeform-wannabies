@@ -13,7 +13,7 @@
 
 The companion checkout used in the investigation was `D:\Git\life`. The [reviewed revision](https://github.com/clickbytes/recurrent-abiogenesis/tree/4621a86e2fb3a9dd4c0e20fc80ba7355136f5b2b) and the [separate sampling and imaging branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/8807684d9550e469434dc9af8e24899b2783ed0a) are available from other machines. Both projects use some of the same primary data.
 
-All nine follow-up models are implemented. The [Polish results](simulations/RESULTS.pl.md) give the outcome for each example; the [evidence register](simulations/STATUS.pl.md) tracks outstanding observations. Use `python simulations/run.py --all --json` for reproducible handoff between agents.
+All nine follow-up models are implemented. The [Polish results](simulations/RESULTS.pl.md) give the outcome for each example. The [evidence register](simulations/STATUS.pl.md) tracks outstanding observations. Its [plain-language guide](simulations/JAK-CZYTAC.pl.md) uses a marine microgel and its fragments to explain what can be followed across measurements. Use concrete specimen names and searchable scientific terms when updating these reports. Use `python simulations/run.py --all --json` for reproducible handoff between agents.
 
 ## 1. Test the earlier donor after measuring transferred material
 

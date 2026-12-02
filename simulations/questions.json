@@ -3,7 +3,7 @@
     "revision": "v0.6.10",
     "status": "unresolved",
     "plain": "LIFE has evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission.",
-    "plain_pl": "Widzimy pojedyncze etapy. Nadal brakuje zapisu jednego naturalnego obiektu, w którym powstaje niezależna zdolność dziedziczenia i który przekazuje ją potomkom.",
+    "plain_pl": "Mamy zdjęcia drobin żelu w wodzie morskiej. W osobnym doświadczeniu nagrano podział kropli. Wciąż szukamy odpowiedzi na pytanie o konkretną drobinę w naturze i części, które z niej powstaną. Czy potrafią odtworzyć jej cechę? Jeśli tak, kiedy pojawiła się ta zdolność i czy mogła pochodzić od już żyjącego organizmu?",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
   "questions": [
@@ -23,7 +23,7 @@
   {
     "id": "identity",
     "question": "Are we following the same object when it splits or disappears?",
-    "question_pl": "Czy po rozpadzie, zasłonięciu lub wyjściu z kadru nadal śledzimy ten sam obiekt?",
+    "question_pl": "Czy po zasłonięciu rozpoznajemy tę samą drobinę? Jeśli się rozpadła, czy umiemy wskazać jej części?",
     "method": "Trajectory censoring and split–merge classification",
     "models": ["tracking-recovery"],
     "field": "partial",
@@ -41,7 +41,7 @@
     "models": ["well-carryover"],
     "field": "partial",
     "known": "In FR2 selection G5–G7, the held-out earlier-donor gain fell from 0.009918 to 0.000273 A400 after conditioning on pre-feed readings. Six of 16 eligible adjusted gains were positive. Two windows lacked G10 pre-feed measurements.",
-    "known_pl": "W serii FR2 po uwzględnieniu ilości przekazanego materiału wcześniejszy dawca poprawił prognozę w 6 z 16 dostępnych porównań. W uprzednio wskazanym oknie G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.",
+    "known_pl": "W serii FR2 mierzono, ile światła przechodzi przez zawartość całej studzienki z wieloma pęcherzykami. Po uwzględnieniu odczytu tuż po przelaniu materiału wiedza o tym, z której studzienki pochodził wcześniejszy transfer, poprawiła prognozę w 6 z 16 porównań. W rundach G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.",
     "next": "Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings.",
     "next_pl": "Oszacuj błąd pomiaru i zmienność transferu. Sprawdź prognozę na niezależnej serii z odczytem przed zasileniem i po inkubacji.",
     "source": "simulations/well-carryover/README.md#observed-result"
@@ -67,7 +67,7 @@
     "models": ["descendant-trait"],
     "field": "open",
     "known": "A filmed division and a genealogy of wells are available at different observational scales. The natural object-level transmission record is missing.",
-    "known_pl": "Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. Brakuje pomiaru cechy w kolejnych pokoleniach tego samego naturalnego obiektu.",
+    "known_pl": "Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. W badaniach naturalnego żelu brakuje pomiarów, które łączyłyby konkretną drobinę z jej częściami i pokazywały, czy po kolejnym podziale nadal odtwarzają jej cechę.",
     "next": "Test whether parent identity predicts a descendant trait after replacement through two descendant steps in a shared environment.",
     "next_pl": "Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału i porównaj rodziny w tych samych warunkach.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
@@ -88,14 +88,14 @@
   {
     "id": "independence",
     "question": "Could an existing organism or its products account for the object?",
-    "question_pl": "Czy obiekt można wyjaśnić działaniem istniejącego organizmu lub dostarczonym przez niego materiałem?",
+    "question_pl": "Czy żel mogła wytworzyć żywa komórka? Skąd pochodził materiał, z którego się uformował?",
     "method": "Source attribution under competing provenance models",
     "models": ["source-attribution"],
     "field": "open",
     "known": "Cell release and particle transport supply documented alternative histories. The origin of an independent hereditary mechanism is unresolved.",
     "known_pl": "Zaobserwowano wydzielanie żelu przez komórkę i transport gotowych cząstek. Pochodzenie niezależnego mechanizmu dziedziczenia pozostaje otwarte.",
     "next": "Link object, producer history and material provenance in the same record. Identify alternatives that remain observationally equivalent.",
-    "next_pl": "Połącz śledzony obiekt z historią dopływu i źródeł materiału. Wskaż, które pochodzenia nadal pasują do tych samych danych.",
+    "next_pl": "Prześledź, co dopływało z wodą i co wydzielały pobliskie komórki. Sprawdź, które z tych źródeł mogły dostarczyć gotową drobinę, jej budulec lub zdolność przekazywania cechy.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
   {
@@ -108,7 +108,7 @@
     "known": "The four-group microgel audit found no accessible free-gel trajectory spanning a calibrated pre-appearance field and subsequent fate.",
     "known_pl": "W materiałach czterech zespołów brakuje dostępnego nagrania tego samego swobodnego żelu od chwili przed jego pojawieniem się po jego dalszy los.",
     "next": "Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence.",
-    "next_pl": "Pokaż ten sam obiekt przed zmianą i po niej oraz oszacuj, jak łatwo wcześniejszy stan mógł umknąć.",
+    "next_pl": "Porównaj zachowanie tej samej drobiny przed zmianą i po niej. Sprawdź, czy metoda wykryłaby tę zdolność, gdyby drobina miała ją już wcześniej.",
     "source": "life.md#natural-microgel-history"
   },
   {

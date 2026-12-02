@@ -1,6 +1,8 @@
 # Czego szukamy i co już wiemy?
 
-Widzimy pojedyncze etapy. Nadal brakuje zapisu jednego naturalnego obiektu, w którym powstaje niezależna zdolność dziedziczenia i który przekazuje ją potomkom. [LIFE v0.6.10](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
+Mamy zdjęcia drobin żelu w wodzie morskiej. W osobnym doświadczeniu nagrano podział kropli. Wciąż szukamy odpowiedzi na pytanie o konkretną drobinę w naturze i części, które z niej powstaną. Czy potrafią odtworzyć jej cechę? Jeśli tak, kiedy pojawiła się ta zdolność i czy mogła pochodzić od już żyjącego organizmu? [LIFE v0.6.10](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
+
+[Co to znaczy śledzić jedną drobinę i jej potomków? Przykład i hasła do wyszukania](JAK-CZYTAC.pl.md)
 
 ## Czy widać drogę cząstki, zanim pojawi się w miejscu obserwacji?
 
@@ -13,7 +15,7 @@ Metoda · Residence time and phase-averaged sampling probability
 
 Dostępne · `path-transit`, `frame-capture`
 
-## Czy po rozpadzie, zasłonięciu lub wyjściu z kadru nadal śledzimy ten sam obiekt?
+## Czy po zasłonięciu rozpoznajemy tę samą drobinę? Jeśli się rozpadła, czy umiemy wskazać jej części?
 
 **Stan dowodów** — mamy część potrzebnych obserwacji.
 W publicznym filmie rozpoznaliśmy pięć paneli z agregatami okrzemkowymi i osobną sekwencję polistyrenową. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.
@@ -27,7 +29,7 @@ Dostępne · `tracking-recovery`
 ## Ile podobieństwa między studzienkami wyjaśnia samo przelanie materiału?
 
 **Stan dowodów** — mamy część potrzebnych obserwacji.
-W serii FR2 po uwzględnieniu ilości przekazanego materiału wcześniejszy dawca poprawił prognozę w 6 z 16 dostępnych porównań. W uprzednio wskazanym oknie G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.
+W serii FR2 mierzono, ile światła przechodzi przez zawartość całej studzienki z wieloma pęcherzykami. Po uwzględnieniu odczytu tuż po przelaniu materiału wiedza o tym, z której studzienki pochodził wcześniejszy transfer, poprawiła prognozę w 6 z 16 porównań. W rundach G5–G7 grupy selekcyjnej poprawa zmalała z 0,009918 do 0,000273 jednostki absorbancji.
 
 Oszacuj błąd pomiaru i zmienność transferu. Sprawdź prognozę na niezależnej serii z odczytem przed zasileniem i po inkubacji. [LIFE](../simulations/well-carryover/README.md#observed-result)
 
@@ -49,7 +51,7 @@ Dostępne · `residual-core`
 ## Czy odrębni potomkowie odtwarzają cechę rodzica, kiedy dostaną nowy materiał?
 
 **Stan dowodów** — brakuje rozstrzygającej obserwacji.
-Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. Brakuje pomiaru cechy w kolejnych pokoleniach tego samego naturalnego obiektu.
+Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. W badaniach naturalnego żelu brakuje pomiarów, które łączyłyby konkretną drobinę z jej częściami i pokazywały, czy po kolejnym podziale nadal odtwarzają jej cechę.
 
 Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału i porównaj rodziny w tych samych warunkach. [LIFE](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
 
@@ -68,12 +70,12 @@ Metoda · Reciprocal substrate–residue contrasts and registration uncertainty
 
 Dostępne · `site-memory`
 
-## Czy obiekt można wyjaśnić działaniem istniejącego organizmu lub dostarczonym przez niego materiałem?
+## Czy żel mogła wytworzyć żywa komórka? Skąd pochodził materiał, z którego się uformował?
 
 **Stan dowodów** — brakuje rozstrzygającej obserwacji.
 Zaobserwowano wydzielanie żelu przez komórkę i transport gotowych cząstek. Pochodzenie niezależnego mechanizmu dziedziczenia pozostaje otwarte.
 
-Połącz śledzony obiekt z historią dopływu i źródeł materiału. Wskaż, które pochodzenia nadal pasują do tych samych danych. [LIFE](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
+Prześledź, co dopływało z wodą i co wydzielały pobliskie komórki. Sprawdź, które z tych źródeł mogły dostarczyć gotową drobinę, jej budulec lub zdolność przekazywania cechy. [LIFE](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
 
 Metoda · Source attribution under competing provenance models
 
@@ -84,7 +86,7 @@ Dostępne · `source-attribution`
 **Stan dowodów** — brakuje rozstrzygającej obserwacji.
 W materiałach czterech zespołów brakuje dostępnego nagrania tego samego swobodnego żelu od chwili przed jego pojawieniem się po jego dalszy los.
 
-Pokaż ten sam obiekt przed zmianą i po niej oraz oszacuj, jak łatwo wcześniejszy stan mógł umknąć. [LIFE](../life.md#natural-microgel-history)
+Porównaj zachowanie tej samej drobiny przed zmianą i po niej. Sprawdź, czy metoda wykryłaby tę zdolność, gdyby drobina miała ją już wcześniej. [LIFE](../life.md#natural-microgel-history)
 
 Metoda · Interval-censored onset against entry, activation and detection-threshold crossing
 

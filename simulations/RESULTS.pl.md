@@ -1,6 +1,8 @@
 # Wyniki scenariuszy LIFE
 
-Widzimy pojedyncze etapy. Nadal brakuje zapisu jednego naturalnego obiektu, w którym powstaje niezależna zdolność dziedziczenia i który przekazuje ją potomkom.
+Mamy zdjęcia drobin żelu w wodzie morskiej. W osobnym doświadczeniu nagrano podział kropli. Wciąż szukamy odpowiedzi na pytanie o konkretną drobinę w naturze i części, które z niej powstaną. Czy potrafią odtworzyć jej cechę? Jeśli tak, kiedy pojawiła się ta zdolność i czy mogła pochodzić od już żyjącego organizmu?
+
+[Co nazywamy drobiną, podziałem i dziedziczeniem?](JAK-CZYTAC.pl.md)
 
 FR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe wartości są prognozami dla założeń przykładowych. Progi dotyczą osobnych pytań.
 

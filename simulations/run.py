@@ -199,6 +199,8 @@ def print_coverage(report, pl):
     print("# " + ("Czego szukamy i co już wiemy?" if pl else "What are we looking for and what do we know?"))
     print()
     print(assessment["plain_pl" if pl else "plain"], f"[LIFE {assessment['revision']}](../{assessment['source']})")
+    if pl:
+        print("\n[Co to znaczy śledzić jedną drobinę i jej potomków? Przykład i hasła do wyszukania](JAK-CZYTAC.pl.md)")
     for item in report["questions"]:
         print("\n## " + item["question_pl" if pl else "question"] + "\n")
         print(("**Stan dowodów** — " if pl else "**Evidence** — ") + FIELD[item["field"]][int(pl)] + ".")
@@ -231,6 +233,7 @@ def print_examples(report, pl):
     print("# " + ("Wyniki scenariuszy LIFE" if pl else "LIFE scenario results") + "\n")
     print(report["assessment"]["plain_pl" if pl else "plain"])
     if pl:
+        print("\n[Co nazywamy drobiną, podziałem i dziedziczeniem?](JAK-CZYTAC.pl.md)")
         print("\nFR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe wartości są prognozami dla założeń przykładowych. Progi dotyczą osobnych pytań.")
         print("\n| Pytanie | Wynik | Próg | Spełniony w scenariuszu |")
     else:
