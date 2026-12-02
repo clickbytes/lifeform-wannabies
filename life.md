@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.4"
+version: "0.6.5"
 ---
 
-**Project LIFE · version 0.6.4 · research review and detection analysis**
+**Project LIFE · version 0.6.5 · research review and detection analysis**
 
 ## Abstract
 
@@ -516,6 +516,28 @@ Four questions would test how far the result travels:
 2. How often do displaced dry coordinates produce equally many matches after excluding landmarks used for fitting? Comparable counts at displaced locations would weaken the case for using a unique neighbouring centroid as evidence of identity.
 3. Does the same splitting pattern occur in unannotated optical sections or in the underlying tomography? Agreement across slices would make a projection or publication overlay less plausible. The published panels each combine ten sections.
 4. In a gel movie with pre-appearance frames, do two apparent fragments remain distinguishable across a specified range of thresholds and later frames? The crust calculation supplies a static control for apparent division. An inheritance test would still require a parental difference measurable in the fragments.
+
+### Four tests from a visible boundary to a transmitted trait
+
+**1. Would independent readers draw the same boundary?** We prepared four unlabeled 33 × 33 pixel crops from wet panel Q, including the region centred at (529, 822). Each crop preserves the published colours and is enlarged eightfold by nearest-neighbour sampling. A coordinator keeps the randomized file-to-coordinate key and distributes only the images. Two readers independently outline the central feature, record one boundary, multiple boundaries or unreadable, and save their outlines before seeing the key or each other's scores. Compare their categories and report intersection over union of their masks for readable fields. The panel retains the original publication markings. Familiarity with the figure should be disclosed. The packet is ready; reader agreement remains unmeasured. [@crustwet, fig. 4Q]
+
+We also challenged the coordinate matches by shifting the projected dry centres 8 or 16 pixels in each of four cardinal directions. We excluded centres within four pixels of fitting landmarks in each panel and retained wet queries whose four-pixel search neighbourhood lay inside the field under every shift. At threshold 190 the correctly placed map matched the one eligible wet patch; each of the eight shifts missed it. At 210 both eligible wet patches lacked a match at every offset, including zero. At 230 the restricted area contained no eligible wet patch. These deterministic perturbations reuse one field. Estimating a chance-match rate will require more independent fields with searchable area and local feature density recorded.
+
+**2. Does the split persist through depth?** The archived Fig. 4 caption specifies a maximum-intensity projection over ten consecutive slices. The local article XML names two supplementary PDFs. We did not locate the corresponding voxel stack among the local inputs for this study. A bright connection visible in the projection can be assembled from pixels at different depths. The decisive comparison requires locating the same region in each original slice, inspecting connectivity at the three thresholds, then recreating the published projection. A bridge appearing only after projection would weaken an interpretation based on a single continuous boundary. The depth result remains open. [@crustwet, fig. 4P–Q]
+
+**3. Do both visible fragments persist across frames and thresholds?** As a laboratory comparison, we revisited the 192-frame heated-pore droplet film. In the original crop we required two interior bright bands of at least six columns at all three thresholds (160, 190, 220), a shared horizontal footprint for each left/right band across thresholds, and overlap of each footprint with the corresponding band in the next frame to continue a run. In zero-based frame numbering, 54 frames qualified. Frames 0–37 already showed two bands at the start. In the later part, frames 158–164 and 187–191 gave uninterrupted runs of seven and five frames, alongside four isolated qualifying frames. Thus the apparent pair can be followed for several consecutive frames under this rule. The measurement collapses image columns to their maximum brightness; the identity of two physical daughters and transfer to a free natural marine gel require additional trajectories. [@rockfission, supplementary video 2]
+
+**4. Does knowing the parent improve prediction?** We tested a narrower question using the final G9 to G10 transfer in three published vesicle plate series. For each of 48 donor wells in an arm we predicted mean absorbance of its two recipient wells. With that donor and its recipient pair held out, we compared the mean outcome of the other 47 pairs with a straight-line prediction fitted to their donor and recipient absorbances. Both predictors share plate, arm and transfer round. The table gives root mean squared prediction error in absorbance units; a smaller value indicates better prediction. [@vesselect]
+
+| Series | Drift, plate mean | Drift, donor model | Selection, plate mean | Selection, donor model |
+|---|---:|---:|---:|---:|
+| FR1 | 0.10842 | 0.07711 | 0.11365 | 0.11226 |
+| FR2 | 0.12544 | 0.12011 | 0.07843 | 0.08068 |
+| FR3 | 0.10189 | 0.09709 | 0.07927 | 0.07824 |
+
+Donor absorbance improved prediction in five of six plate-arm comparisons, with the largest improvement in FR1 drift. FR2 selection favoured the plate mean. This within-plate exercise holds out transfer pairs while earlier well ancestry can still be shared. Transferred material, concentration and well effects could explain the association. For natural gels, the stronger test needs multiple identifiable parents, matched size and surroundings, a measured offspring function, and a prediction evaluated on families excluded from fitting. Following that function after material replacement would further distinguish persistence of donor material from transmission of organization.
+
+In plain language, the same photograph can show one patch or two depending on how it is processed. A film can show two moving shapes long enough to track them. In a separate experiment, knowing what was in one well sometimes helped predict what happened in the next. Connecting these observations requires watching an identified parent pass a measurable difference to its descendants in the same natural system.
 
 ## Conclusions and material availability
 
