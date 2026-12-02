@@ -6,6 +6,9 @@ import numpy as np
 from droplet_film import image_frames
 
 
+CUTOFFS = (160, 190, 220)
+
+
 def spots(gray, threshold):
     height, width = gray.shape
     pool = set(zip(*np.where(gray >= threshold)))
@@ -30,19 +33,30 @@ def centre(spot):
     return np.mean(sorted(spot), axis=0)[::-1]
 
 
+def qualifying_masks(gray):
+    masks = [spots(gray[80:228, 119:204], cutoff) for cutoff in CUTOFFS]
+    if any(len(pair) != 2 for pair in masks):
+        return None
+    if any(not (high <= mid <= low) for low, mid, high in zip(*masks)):
+        return None
+    return masks
+
+
+def continues(previous, pair):
+    return (all(pair[i] & previous[i] for i in (0, 1))
+            and not (pair[0] & previous[1] or pair[1] & previous[0]))
+
+
 def track(path):
     runs = []
     previous = None
     for frame, gray in enumerate(image_frames(path)):
-        masks = [spots(gray[80:228,119:204], t) for t in (160,190,220)]
-        if any(len(pair) != 2 for pair in masks) or any(
-                not (high <= mid <= low) for low,mid,high in zip(*masks)):
+        masks = qualifying_masks(gray)
+        if masks is None:
             previous = None
             continue
         pair = masks[-1]
-        linked = previous is not None and all(pair[i] & previous[i] for i in (0,1))
-        if linked:
-            linked = not (pair[0] & previous[1] or pair[1] & previous[0])
+        linked = previous is not None and continues(previous, pair)
         centres = np.array([centre(spot) for spot in pair])
         if linked:
             runs[-1][1] = frame

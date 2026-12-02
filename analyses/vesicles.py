@@ -16,7 +16,7 @@ from openpyxl import load_workbook
 WELLS = {f'{letter}{number}' for letter in 'ABCDEFGH' for number in range(1, 13)}
 
 
-def measurements(sheet, arm):
+def measurements(sheet, arm, *, allow_missing=False):
     rows = iter(sheet.values)
     header = next(rows)
     columns = {}
@@ -32,7 +32,12 @@ def measurements(sheet, arm):
             for generation, index in columns.items():
                 if well in results[generation]:
                     raise ValueError(f'Duplicate well {well}')
-                results[generation][well] = float(row[index])
+                try:
+                    results[generation][well] = float(row[index])
+                except (TypeError, ValueError):
+                    if not allow_missing:
+                        raise
+                    results[generation][well] = float('nan')
     if set(results[0]) != WELLS:
         raise ValueError('Incomplete plate')
     return results

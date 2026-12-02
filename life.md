@@ -3,14 +3,14 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.6"
+version: "0.6.7"
 ---
 
-**Project LIFE · version 0.6.6 · research review and detection analysis**
+**Project LIFE · version 0.6.7 · research review and detection analysis**
 
 ## Abstract
 
-Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. [@passowform; @taylorc; @vesselect]
+Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. Once the absorbance and position of the intermediate well were known, adding the earlier donor improved prediction in 12 of 54 two-transfer windows. [@passowform; @taylorc; @vesselect]
 
 We identified 1,337 spectral records in public data from the BA3A borehole. In one treatment and time point, 36 filename labels disagreed with the condition column, limiting independent reconstruction of the fraction of active cells. In Mink Mountain chert, tomography of the same field revealed a filament segment invisible in optical images. These cases show how a method can reveal a missed object or change its interpretation. The reviewed material contains no natural case that documents, from the formation of a compartment, transmission of a variable trait, the origin of its transmission mechanism, and the time its lineage began. [@kashyap; @mink; @coutant]
 
@@ -557,9 +557,38 @@ In plain language, the same photograph can show one patch or two depending on ho
 
 Each entry reports two counts out of ten. Across all 60 comparisons, the recorded donor reduced prediction error relative to the round mean in 40 and relative to the median shuffled-donor error in 49. In 27 comparisons, fewer than 50 of the 999 shuffles equalled or improved on the observed error. These are descriptive counts from linked transfers within three experimental series. Earlier rounds temper the final-round result of five improvements in six comparisons. The advantage over the mean occurred in 24 of 30 drift comparisons and 16 of 30 selection comparisons. Differences in the range of donor absorbances and transfer layout could contribute. Individual vesicle parentage and the quantity of material carried forward remain unresolved.
 
-Three follow-up comparisons would narrow these interpretations. Does subtracting the motion of the nearby interface leave a measurable difference in the two centroid trajectories? Does the donor advantage survive shuffling only among wells with similar plate positions? Across two transfers, does the first donor add predictive information once the intermediate well's absorbance is known? Each can be attempted with the existing movie or transfer maps. The reader and slice questions require independent judgments and specimen data, respectively.
+### Does well history improve prediction across two transfers?
 
-In plain language, two bright spots stayed visible as they moved, and knowing which well supplied a sample often helped predict the next measurement. A shared current could move both spots, and transferred particles could make both wells cloudy. The next comparisons ask how much remains predictable once those simpler explanations are taken into account.
+Across 54 windows, adding the earlier donor's absorbance **increased held-out error by a median of 0.00136 A₄₀₀**. The simpler model used the intermediate well's absorbance, row and column. The extended model improved prediction in 12 windows and worsened it in 42. The largest improvement occurred in FR2 selection, G5–G7, where RMSE fell from 0.12044 to 0.11052. The largest deterioration occurred in FR1 selection, G1–G3, where RMSE rose from 0.11373 to 0.12389. The data give little support for a general two-transfer predictive benefit under these models. [@vesselect]
+
+Each prediction concerns the mean absorbance of the two final wells supplied by one intermediate donor. Both linear models were fitted anew with every branch of the earlier donor's family held out together. Each window contained 48 intermediate donors from 30–39 earlier families. Checking the 60 source maps against the workbook cells confirmed all 5,184 final-well paths counted across the overlapping windows. Positive values in the table indicate a reduction in root mean squared error (RMSE) when the earlier donor was included. Family counts and both errors are available for every window. [Window-level table](iterations/v0.6.7/two-transfers.tsv) · [Analysis protocol](iterations/plan-v0.6.7.md)
+
+| Series | Arm | Median RMSE reduction (A₄₀₀) | Range (A₄₀₀) | Improved / 9 |
+|---|---|---:|---:|---:|
+| FR1 | Drift | −0.00047 | −0.00386 to +0.00930 | 3 |
+| FR1 | Selection | −0.00117 | −0.01017 to −0.00084 | 0 |
+| FR2 | Drift | −0.00072 | −0.00245 to +0.00407 | 2 |
+| FR2 | Selection | −0.00222 | −0.00616 to +0.00992 | 3 |
+| FR3 | Drift | −0.00128 | −0.00405 to +0.00689 | 3 |
+| FR3 | Selection | −0.00210 | −0.00502 to +0.00102 | 1 |
+
+A benefit in an individual window could arise if two noisy absorbance readings together provide a better estimate of the material carried forward. The transferred amount was unmeasured in this analysis. These windows share ancestors and generations, so the 12 improvements cannot be treated as independent evidence of heredity. [@vesselect]
+
+### Can nearby wells account for the one-transfer advantage?
+
+The actual donor beat the held-out round mean in 40 of 60 rounds, reproducing the original comparison. It also beat the median error of 999 plate-wide shuffles in 49 rounds. **All 49 retained their advantage** when surrogate donors came from the same two-row by three-column block. In the other 11 rounds the actual donor failed to beat either shuffle median. In each round, 45–48 of the 48 donor wells shared a block with at least one other eligible donor. The recipient pairs stayed together in every shuffle. [Round-level errors, shuffle ranks and eligible donor counts](iterations/v0.6.7/spatial-shuffles.tsv)
+
+Proximity at this block size did not explain away the recorded pair's predictive advantage. Finer spatial effects, differences in transferred material and shared ancestry remain plausible. These comparisons describe a measured property of well populations. Individual vesicle parentage was unobserved. [@vesselect]
+
+### Do the two droplet spots move relative to one another?
+
+Only frames **187–191** showed a consistent net direction at brightness cutoffs 160, 190 and 220. The centroids finished **0.93–1.29 pixels closer together**. Their relative vector changed by 0.95–1.30 pixels, exceeding the largest same-frame difference between cutoffs (0.73 pixels) at each cutoff. The approach included small reversals between consecutive frames. [@rockfission, supplementary video 2]
+
+In frames **158–164**, separation increased by 0.88 pixels at cutoff 160, decreased by 0.27 at 190 and increased by 0.36 at 220. The three net relative displacements (0.28–0.88 pixels) all fell within the 1.00-pixel spread from changing the cutoff on a single frame. Even the direction of the endpoint change depended on where the bright footprint was drawn. [Frame measurements](iterations/v0.6.7/relative-frames.tsv) · [Endpoint comparisons](iterations/v0.6.7/relative-endpoints.tsv)
+
+![Distance and orientation from the left centroid to the right in each prespecified sequence. Angles increase clockwise from the rightward image axis. Each marker represents one movie frame at the indicated brightness cutoff.](figures/relative-droplet-motion.png)
+
+Subtracting the centroid positions cancels translation of the whole image. Changes in droplet shape can still shift the bright centroids within each footprint. The two sequences come from one film. Independent boundary ratings for the soil-crust images and the original ten optical sections remain outstanding. [@rockfission; @crustwet]
 
 ## Conclusions and material availability
 

@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "This is an unpublished, non-peer-reviewed research manuscript. Cite the version tag you read."
 title: "Project LIFE: Is life still emerging on Earth?"
 type: software
+version: "0.6.7"
+date-released: 2026-12-02
 authors:
   - given-names: "Paweł"
     family-names: "Potępa"

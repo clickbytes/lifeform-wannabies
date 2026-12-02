@@ -6,7 +6,7 @@ The [research programme](RESEARCH_PROGRAM.md) defines how case records, source a
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
-The [English manuscript, version 0.6.6](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
+The [English manuscript, version 0.6.7](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. The latest analyses test whether the measurement from two transfers earlier improves prediction, whether nearby donor wells explain the one-transfer association, and whether two droplet spots move relative to each other.
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
@@ -60,6 +60,28 @@ Run `python analyses/four_questions.py MODE INPUT`. Use `readers gr4.jpg build/r
 
 For the next iteration use `python analyses/film_tracks.py VIDEO.avi` for two-dimensional tracks, `python analyses/transfer_controls.py FR_FOLDER` for all ten rounds and the 999 within-round permutations (fixed seed 20261202), and `python analyses/boundary_controls.py projection gr4.jpg` for the two constructed stacks. To score independently returned masks, run `python analyses/boundary_controls.py score PACKET FIRST.json SECOND.json`. Each response maps the four displayed filenames to objects containing `image_sha256`, `category` (one, multiple, unreadable) and, for readable fields, `mask` (a relative path to a black-and-white 264 × 264 PNG with the region of interest in white).
 
+## Reproduce the v0.6.7 calculations
+
+The [protocol](iterations/plan-v0.6.7.md) was committed before the calculations. Use the three FR workbooks from Dryad version 422652 and the original Supplementary Video 2 linked above. The transfer script requires Python 3.10 or later, NumPy and openpyxl. The film script uses NumPy and Pillow. Generating the optional figure also requires Matplotlib 3.7 or later.
+
+```sh
+python analyses/transfer_controls.py FR_FOLDER
+python analyses/transfer_history.py FR_FOLDER iterations/v0.6.7
+python analyses/relative_motion.py VIDEO.avi iterations/v0.6.7 --figure figures/relative-droplet-motion.png
+pandoc --defaults=pandoc.yaml life.md -o life.html
+```
+
+The first command reproduces the v0.6.6 one-transfer benchmark. The second joins generations by well ID, checks both links against the source map cells, and writes the [54 family-held-out comparisons](iterations/v0.6.7/two-transfers.tsv) and [60 spatial controls](iterations/v0.6.7/spatial-shuffles.tsv). D denotes drift and S denotes selection. RMSE is in absorbance units at 400 nm. In the two-transfer table a positive reduction favours adding the earlier donor. In the shuffle table, each rank counts draws whose error was at or below the recorded donor's error.
+
+The third command writes [36 frame measurements](iterations/v0.6.7/relative-frames.tsv) and [six endpoint comparisons](iterations/v0.6.7/relative-endpoints.tsv). Frame numbers start at zero. Displacements are in original pixels and angles are clockwise from the rightward image axis. The [manuscript](life.md#does-well-history-improve-prediction-across-two-transfers) reports the answers and their limitations.
+
+| Source file | SHA-256 |
+|---|---|
+| `FR1_log.xlsx` | `40abcad0cf41b02c7fa2ea1d0ba36a8666fb0e5942b7edd62abbc2e59d706610` |
+| `FR2_log.xlsx` | `fddf328c71d8b8f5afd3f4836c6923c6fcce3693ae2a6efeeb63cf8be870666b` |
+| `FR3_log.xlsx` | `8263937ca6f465b0e0d859316d2aa4be6cb7105b79ee38c24c44f2ab97e3599a` |
+| `41557_2021_830_MOESM3_ESM.avi` | `a63bead5319dcb3148aab72a5ce080fa7b16bfb314c73e64d0cf0793e9065dac` |
+
 ## Research records
 
 Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
@@ -68,6 +90,7 @@ Install the metadata reader dependencies with `python -m pip install -r requirem
 
 | Release | Date | Scope |
 |---|---|---|
+| `v0.6.7` | 2 December 2026 | Family-held-out prediction across two transfers, local donor shuffles and threshold sensitivity of relative droplet motion. |
 | `v0.6.6` | 2 December 2026 | Spatial tracks, depth ambiguity, reader-mask scoring and donor-label controls across ten transfers. |
 | `v0.6.5` | 2 December 2026 | Local reader packet, displaced-coordinate control, slice inventory, droplet trajectories and donor-well prediction. |
 | `v0.6.4` | 2 December 2026 | Traced individual patches across cutoffs and identified which objects account for complete matching. |
