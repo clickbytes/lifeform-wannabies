@@ -17,7 +17,6 @@
   },
   "target": {
     "from": "onset-history.recent_local", "unit": "1", "at_least": 0.8,
-    "question": "Does a recent local transition retain at least 80% support after the earlier negative read?",
-    "question_pl": "Czy po wcześniejszym ujemnym odczycie prawdopodobieństwo lokalnej zmiany w obserwowanym przedziale sięga 80%?"
+    "question": "Does a recent local transition retain at least 80% support after the earlier negative read?"
   }
 }

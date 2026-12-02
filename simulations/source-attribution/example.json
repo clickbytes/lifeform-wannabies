@@ -11,7 +11,6 @@
   },
   "target": {
     "from": "source-attribution.local", "unit": "1", "at_least": 0.8,
-    "question": "Do these priors and observation likelihoods give local assembly at least 80% support?",
-    "question_pl": "Czy przy tych założeniach lokalne powstanie cząstki uzyskuje co najmniej 80% poparcia?"
+    "question": "Do these priors and observation likelihoods give local assembly at least 80% support?"
   }
 }

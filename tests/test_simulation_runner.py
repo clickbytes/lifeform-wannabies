@@ -91,14 +91,14 @@ class SimulationRunnerTests(unittest.TestCase):
             self.assertEqual(set(item["implemented"]), self.available.intersection(item["models"]))
         self.assertEqual(report["assessment"], expected_assessment)
 
-    def test_polish_report_names_the_model_threshold_and_field_gap(self):
-        args = [sys.executable, str(ROOT / "run.py"), "--lang", "pl"]
+    def test_report_names_the_model_threshold_and_field_gap(self):
+        args = [sys.executable, str(ROOT / "run.py")]
         output = subprocess.check_output(args).decode("utf-8")
         self.assertIn("50.00%", output)
-        self.assertIn("NIEOSIĄGNIĘTY", output)
-        self.assertIn("Dowody w badaniu", output)
+        self.assertIn("Simulation threshold: MISSED", output)
+        self.assertIn("Empirical evidence: some observations available", output)
 
-    def test_published_polish_status_matches_current_checkout(self):
-        args = [sys.executable, str(ROOT / "run.py"), "--coverage", "--lang", "pl"]
+    def test_published_status_matches_current_checkout(self):
+        args = [sys.executable, str(ROOT / "run.py"), "--coverage"]
         report = subprocess.check_output(args, encoding="utf-8")
-        self.assertEqual(report, (ROOT / "STATUS.pl.md").read_text(encoding="utf-8"))
+        self.assertEqual(report, (ROOT / "STATUS.md").read_text(encoding="utf-8"))

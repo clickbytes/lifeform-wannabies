@@ -13,7 +13,6 @@
   },
   "target": {
     "from": "microgel-chamber.qualified_excess", "unit": "1", "at_least": 0.2,
-    "question": "After exchange and two splits, does the simulated family packing contrast exceed passive replacement by at least 0.20?",
-    "question_pl": "Czy po wymianie materiału i co najmniej dwóch podziałach różnica upakowania między rodzinami przekracza wynik biernej wymiany o co najmniej 0,20?"
+    "question": "After exchange and two splits, does the simulated family packing contrast exceed passive replacement by at least 0.20?"
   }
 }

@@ -11,7 +11,6 @@
   },
   "target": {
     "from": "site-memory.site_upper", "unit": "nN", "at_most": 2,
-    "question": "Can the largest site-dependent force difference be bounded by 2 nN?",
-    "question_pl": "Czy wpływ zmiany miejsca na siłę mieści się w granicy 2 nN?"
+    "question": "Can the largest site-dependent force difference be bounded by 2 nN?"
   }
 }

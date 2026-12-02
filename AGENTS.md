@@ -14,7 +14,7 @@
 - Use [TODO.md](TODO.md) for live work, `iterations/` for protocols and results, and `migration/handoffs/` for completed or partial migration packets. Use the existing [record templates](templates/) and [ID map](migration/id-map.json) when a packet calls for structured records.
 - For a simulation task, run `python simulations/catalog.py --json` from the root and inspect the matching branch and model path before starting a variant. Follow the [simulation workflow](simulations/README.md). In handoffs, cite the branch, full commit, model path, run command and check outcome.
 - Use `python simulations/run.py --coverage --json` to find missing models and observations in this checkout. Connect ports by quantity and unit. Report the model criterion and its sensitivity separately from empirical support, and tie changes in empirical status to a primary observation.
-- Run `python simulations/run.py --all --json` to reproduce the scenarios with their inputs, outputs and source hashes. When a result or its evidence changes, refresh the Polish reports with the commands in [simulations/README.md](simulations/README.md).
+- Run `python simulations/run.py --all --json` to reproduce the scenarios with their inputs, outputs and source hashes. When a result or its evidence changes, refresh the saved reports with the commands in [simulations/README.md](simulations/README.md).
 - Work on the scoped task through its acceptance checks. When several agents are explicitly assigned, name the output each owns and the shared files the coordinator will integrate. Each worker returns paths, commands, results and open issues. The coordinator reconciles the shared checkpoint after reviewing the diff.
 
 ## Verify and hand off
