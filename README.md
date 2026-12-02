@@ -8,6 +8,8 @@ To resume interrupted work, open the [current checkpoint and research queue](TOD
 
 Models live under [simulations/](simulations/README.md). Run `python simulations/catalog.py` from the repository root to see which simulations are committed on each local or remote-tracking branch. You can inspect another branch while staying on `main`.
 
+Open the [Polish research status](simulations/STATUS.pl.md) to see which questions have evidence, what is missing and which models are planned. Run `python simulations/run.py --lang pl` for the first connected simulation and its decision criterion. The [simulation guide](simulations/README.md#what-have-we-found) includes English and JSON commands.
+
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
 The [English manuscript, version 0.6.10](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. The latest [microgel audit](life.md#natural-microgel-history) separates population time courses, cultured-cell release and already-formed gels in flowing seawater. The [earlier-donor test across transfer conditions](life.md#transfer-conditions) remains a separate analysis of well populations.

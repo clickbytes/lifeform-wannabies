@@ -2,6 +2,35 @@
 
 Each direct subdirectory of `simulations/` holds one model. Keep its folder name stable across branches so readers can compare variants. A branch may add a new model, change an existing one or omit it. The catalog on `main` reads each branch’s committed directory tree on demand.
 
+## What have we found?
+
+Open the [Polish research status](STATUS.pl.md) for a plain-language answer, scientific terms, available and missing models, and the next observation for each question. The four central claims are persistence, heredity, independent origin and contemporary origin. Each needs its own observation and all four must be linked to the same history to support the project's main claim. The [coverage register](questions.json) records the current reading and the manuscript revision assessed.
+
+Run `python simulations/run.py --coverage --lang pl` from the repository root to regenerate the Polish report. Save its UTF-8 output to `simulations/STATUS.pl.md` when the register or the set of implemented models changes. Omit `--lang pl` for English. Add `--json` for agent consumption. The register covers the current programme and can grow as new alternative explanations are identified.
+
+The first runnable example asks how often a camera could see two positions along an incoming particle's path. Run `python simulations/run.py --lang pl`. An assumed 1,800 µm path and 1 µm/s speed give 1,800 s of visibility. For images spaced 1,200 s apart, 50% of random entry times yield two frames. The illustrative target is 80%. Keeping the path and speed fixed while shortening the interval to 600 s gives 100%. Calibration in natural water needs actual timestamps, visible path lengths, speeds and a count of identifiable arrivals. [Scenario](arrival-example.json) · [Transit model](path-transit/README.md) · [Camera model](frame-capture/README.md)
+
+## What to build next
+
+| Priority | Model family | Information the next model or test needs |
+| --- | --- | --- |
+| First, for images | Tracking recovery | Feed the sampling model's frame opportunities into a model of occlusion, mergers, fragmentation and identity loss. Measure classification errors on known films, including unscorable windows. |
+| First, for the FR2 analysis | Well carryover | Simulate passive dilution and measurement error on the actual well genealogy. Compare the distribution of held-out errors with FR2. This supplies a passive-transfer comparison for later work on descendants. |
+| Next, for persistence and heredity | Residual core, site memory, descendant trait | Bound the force a residual core can supply. Use a material/site swap to estimate the contribution of the environment. Compare descendant traits across independent families with those bounds. |
+| Next, for timing and origin | Source attribution and onset history | Compare local formation, incoming particles and activation of material already present. Identify records that can separate these histories and cases where the same observations fit several histories. |
+| Once recovery is calibrated | Effective exposure | Combine event eligibility, duration, sampled volume and conditional detection efficiency. Test sensitivity to dependence and a detection efficiency approaching zero before interpreting a null count. |
+| Fossil collections | Preservation and sectioning | Use co-registered observations of known mineral and biological material to estimate how frequently the preparation and imaging procedure gives the wrong classification. |
+
+These are proposed connections. Only the transit-to-camera link runs today. Before adding a family, record which competing explanation it tests, an observation that could distinguish the alternatives, the observed unit and denominator, and what remains unknowable with those data. For quantities with uncertain values, rerun plausible ranges and limiting cases and record when the decision changes. Add newly uncovered questions to the register even when no feasible model or field dataset exists.
+
+## Connect model parameters
+
+The runner works on the current checkout. Each participating folder contains a trusted Python `model.py` with `INPUTS` and `OUTPUTS` dictionaries mapping port names to `(scientific_quantity, unit)` pairs, and a `simulate(**inputs)` function returning a dictionary of finite scalar outputs. Keep observational units in the quantity name when they affect interpretation. Register the model folder under the relevant question in [questions.json](questions.json). One model can contribute to several questions.
+
+Copy [arrival-example.json](arrival-example.json) to try a scenario. For a literal input, give its value, unit, source and basis (`assumed`, `nominal` or `measured`). For a connection, use an object such as `{"from": "path-transit.duration"}`. The runner resolves dependencies independent of file order and checks both quantity and unit. A camera interval and a transit duration are both in seconds but have different meanings. Model any required conversion explicitly.
+
+Set the scenario question and one inclusive bound (`at_least` or `at_most`) before the run. Execute `python simulations/run.py --scenario PATH --json` to capture inputs, upstream references, output values, the choice of threshold, hashes of the scenario and model files, and the empirical assessment. Record the branch and full commit with the report. The human report answers whether the model meets the criterion. Updating the empirical verdict requires a source review of the relevant observation. The branch catalog remains available for locating variants before choosing a checkout.
+
 ## Find a simulation
 
 Run these commands from the repository root with Python 3 and Git. The default listing covers local branches and locally available remote-tracking branches. It does not change the checkout or contact a remote.
@@ -28,4 +57,4 @@ git diff <commit-A> <commit-B> -- simulations/<model>/
 3. Give one command runnable from the repository root, its dependencies and a check with an expected outcome. Put disposable outputs in the ignored `build/simulations/<model>/`. Keep small reference results with the model when they are needed to verify a run.
 4. On handoff, record the branch, commit, model path, command, check outcome and next step. Link the entry in [TODO.md](../TODO.md) when it advances an open task. A result cited from `main` should point to a revision retained by a merged commit or tag so it can still be found after a working branch is deleted.
 
-For LIFE, distinguish an observation from a model prediction by stating what the simulation assumed, what it generated and what empirical measurement could test it. A possible first model would vary the interval between images of a particle entering a field of view. The output would be the fraction of simulated arrivals whose incoming path remains visible, for comparison with the [GelCam task](../TODO.md#3-use-gelcam-to-test-how-arrival-looks-in-a-field-record).
+The [GelCam task](../TODO.md#3-use-gelcam-to-test-how-arrival-looks-in-a-field-record) describes the empirical comparison for the first simulation chain.

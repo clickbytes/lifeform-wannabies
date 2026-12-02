@@ -1,0 +1,141 @@
+{
+  "assessment": {
+    "revision": "v0.6.10",
+    "status": "unresolved",
+    "plain": "LIFE has evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission.",
+    "plain_pl": "Widzimy pojedyncze etapy. Nadal brakuje zapisu jednego naturalnego obiektu, w którym powstaje niezależna zdolność dziedziczenia i który przekazuje ją potomkom.",
+    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
+  },
+  "questions": [
+  {
+    "id": "arrival",
+    "question": "Can the camera see a particle on its way into view?",
+    "question_pl": "Czy widać drogę cząstki, zanim pojawi się w miejscu obserwacji?",
+    "method": "Residence time and phase-averaged sampling probability",
+    "models": ["path-transit", "frame-capture"],
+    "field": "partial",
+    "known": "A sediment trap provides a known route of arrival and a nominal cadence. Recovery of incoming paths has not been scored in LIFE.",
+    "known_pl": "Wiemy, że cząstki osiadają w pułapce. Jeszcze nie policzyliśmy, przy ilu z nich widać wcześniejszą drogę.",
+    "next": "Count known arrivals with a visible path in one timestamped sequence. Retain the eligible denominator and unscorable events.",
+    "next_pl": "W jednym nagraniu policz wszystkie rozpoznane napływy oraz te, w których widać drogę cząstki.",
+    "source": "TODO.md#3-use-gelcam-to-test-how-arrival-looks-in-a-field-record"
+  },
+  {
+    "id": "identity",
+    "question": "Are we following the same object when it splits or disappears?",
+    "question_pl": "Czy po rozpadzie, zasłonięciu lub wyjściu z kadru nadal śledzimy ten sam obiekt?",
+    "method": "Trajectory censoring and split–merge classification",
+    "models": ["tracking-recovery"],
+    "field": "partial",
+    "known": "The heated-pore movie has tracked image features and the shear study supplies selected breakup examples. Reader recovery across windows remains unmeasured.",
+    "known_pl": "Mamy nagrania zjawisk o znanym przebiegu, w tym rozpadu agregatu. Brakuje niezależnych ocen tego, co można rozpoznać w krótszym fragmencie.",
+    "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length.",
+    "next_pl": "Porównaj oceny niezależnych osób z filmami o znanym przebiegu, łącznie z odpowiedziami „nie da się rozstrzygnąć”.",
+    "source": "TODO.md#2-test-what-a-shortened-film-reveals-about-a-known-breakup"
+  },
+  {
+    "id": "carryover",
+    "question": "Can transferred material alone explain resemblance between wells?",
+    "question_pl": "Ile podobieństwa między studzienkami wyjaśnia samo przelanie materiału?",
+    "method": "Carryover null with measurement error and whole-family holdout",
+    "models": ["well-carryover"],
+    "field": "partial",
+    "known": "LIFE has well genealogies and endpoint prediction errors. FR2 also has pre-feed readings. The adjusted two-transfer test remains open.",
+    "known_pl": "Znamy powiązania między studzienkami i mamy odczyty sprzed zasilenia. Pozostaje sprawdzić, czy wcześniejszy dawca poprawia prognozę po uwzględnieniu tych odczytów.",
+    "next": "Compare incremental held-out RMSE under simulated passive transfer with both FR2 arms using the same pre-feed covariate and eligible rows.",
+    "next_pl": "Porównaj prognozy dla pominiętych rodzin studzienek przed uwzględnieniem ilości przeniesionego materiału i po jej uwzględnieniu.",
+    "source": "TODO.md#1-test-the-earlier-donor-after-measuring-transferred-material"
+  },
+  {
+    "id": "persistence",
+    "question": "Does one gel still work after its active material is replaced?",
+    "question_pl": "Czy ten sam żel nadal się przyczepia po wymianie materiału, który dawał mu tę właściwość?",
+    "method": "Material turnover and a residual-core upper bound on adhesion",
+    "models": ["residual-core"],
+    "field": "open",
+    "known": "The reviewed natural-gel records lack a joined record of force, exchange and particle identity.",
+    "known_pl": "W przejrzanych danych brakuje pomiarów siły i wymiany materiału powiązanych z jedną cząstką naturalnego żelu.",
+    "next": "Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle.",
+    "next_pl": "Na tej samej cząstce zmierz siłę przyczepności i ustal, jak dużą siłę mógł zapewnić pozostały stary materiał.",
+    "source": "TODO.md#5-find-a-natural-gel-with-measured-function-across-material-exchange"
+  },
+  {
+    "id": "heredity",
+    "question": "Do physically separate descendants rebuild a parent's distinctive property?",
+    "question_pl": "Czy odrębni potomkowie odtwarzają cechę rodzica, kiedy dostaną nowy materiał?",
+    "method": "Parent-specific trait transmission against dilution and common-environment nulls",
+    "models": ["descendant-trait"],
+    "field": "open",
+    "known": "A filmed division and a genealogy of wells are available at different observational scales. The natural object-level transmission record is missing.",
+    "known_pl": "Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. Brakuje pomiaru cechy w kolejnych pokoleniach tego samego naturalnego obiektu.",
+    "next": "Test whether parent identity predicts a descendant trait after replacement through two descendant steps in a shared environment.",
+    "next_pl": "Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału i porównaj rodziny w tych samych warunkach.",
+    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
+  },
+  {
+    "id": "site",
+    "question": "Does a recurring property follow the material or the place?",
+    "question_pl": "Czy cecha wraca z przeniesionym materiałem, czy w tym samym miejscu po ponownym zwilżeniu?",
+    "method": "Reciprocal substrate–residue contrasts and registration uncertainty",
+    "models": ["site-memory"],
+    "field": "partial",
+    "known": "Wet and dry images retain some identifiable features in fixed crust. Their recurrence alone cannot locate memory.",
+    "known_pl": "Na zdjęciach utrwalonej skorupy glebowej widać część tych samych struktur przed zwilżeniem i po nim. Nadal otwarte jest pytanie, co zachowało ich cechę.",
+    "next": "Compare crossed residue and substrate histories against fresh controls, with independent landmarks for registration.",
+    "next_pl": "Zamień między miejscami pozostałości materiału i sprawdź, za czym podąża cecha.",
+    "source": "life.md#between-rainfall-events"
+  },
+  {
+    "id": "independence",
+    "question": "Could an existing organism or its products account for the object?",
+    "question_pl": "Czy obiekt można wyjaśnić działaniem istniejącego organizmu lub dostarczonym przez niego materiałem?",
+    "method": "Source attribution under competing provenance models",
+    "models": ["source-attribution"],
+    "field": "open",
+    "known": "Cell release and particle transport supply documented alternative histories. The origin of an independent hereditary mechanism is unresolved.",
+    "known_pl": "Zaobserwowano wydzielanie żelu przez komórkę i transport gotowych cząstek. Pochodzenie niezależnego mechanizmu dziedziczenia pozostaje otwarte.",
+    "next": "Link object, producer history and material provenance in the same record. Identify alternatives that remain observationally equivalent.",
+    "next_pl": "Połącz śledzony obiekt z historią dopływu i źródeł materiału. Wskaż, które pochodzenia nadal pasują do tych samych danych.",
+    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
+  },
+  {
+    "id": "timing",
+    "question": "Did the capacity arise during observation or become visible then?",
+    "question_pl": "Czy zdolność przekazywania cechy powstała podczas obserwacji, czy wtedy po raz pierwszy ją zauważono?",
+    "method": "Interval-censored onset against entry, activation and detection-threshold crossing",
+    "models": ["onset-history"],
+    "field": "open",
+    "known": "The four-group microgel audit found no accessible free-gel trajectory spanning a calibrated pre-appearance field and subsequent fate.",
+    "known_pl": "W materiałach czterech zespołów brakuje dostępnego nagrania tego samego swobodnego żelu od chwili przed jego pojawieniem się po jego dalszy los.",
+    "next": "Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence.",
+    "next_pl": "Pokaż ten sam obiekt przed zmianą i po niej oraz oszacuj, jak łatwo wcześniejszy stan mógł umknąć.",
+    "source": "life.md#natural-microgel-history"
+  },
+  {
+    "id": "frequency",
+    "question": "What event frequency could our search have missed?",
+    "question_pl": "Jak częste mogłyby być zdarzenia, których nasza metoda nie zarejestrowała?",
+    "method": "Effective volume–time exposure with survival, recovery and classification uncertainty",
+    "models": ["effective-exposure"],
+    "field": "open",
+    "known": "The manuscript has conditional detection calculations. Field exposure and end-to-end classification efficiency for a qualifying origin remain uncalibrated.",
+    "known_pl": "Potrafimy policzyć wykrywalność przy zadanych założeniach. Brakuje terenowego pomiaru szansy wykrycia i poprawnego rozpoznania całego zdarzenia.",
+    "next": "Define the event and independent opportunities. Bound detection efficiency on known controls before deriving an upper rate limit.",
+    "next_pl": "Określ, co liczymy, jak długo i gdzie szukano oraz jaki odsetek znanych zdarzeń metoda wykrywa.",
+    "source": "RESEARCH_PROGRAM.md#questions-that-should-drive-the-next-iteration"
+  },
+  {
+    "id": "preservation",
+    "question": "Could preparation, sectioning or minerals produce a fossil-like image?",
+    "question_pl": "Czy minerał, sposób utrwalenia lub przekrój mogą dać obraz podobny do skamieniałości?",
+    "method": "Taphonomic and stereological nulls with same-specimen registration",
+    "models": ["preservation-null"],
+    "field": "partial",
+    "known": "LIFE has compared selected microscopy panels and specimen locators. A calibrated false-positive rate for a defined collection remains missing.",
+    "known_pl": "Porównano wybrane obrazy i miejsca na okazach. Nie znamy częstości błędnych rozpoznań w określonej kolekcji.",
+    "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.",
+    "next_pl": "Porównaj znane próbki biologiczne i mineralne w tych samych miejscach i policz pomyłki przy ocenie bez podpowiedzi.",
+    "source": "life.md#could-unrecognized-forms-already-be-in-collections"
+  }
+  ]
+}

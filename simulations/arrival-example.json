@@ -1,0 +1,18 @@
+{
+  "goal": "arrival",
+  "models": {
+    "path-transit": {
+      "path_length": {"value": 1800, "unit": "um", "basis": "assumed", "source": "Illustrative visible path length"},
+      "speed": {"value": 1, "unit": "um/s", "basis": "assumed", "source": "Illustrative constant projected speed"}
+    },
+    "frame-capture": {
+      "duration": {"from": "path-transit.duration"},
+      "interval": {"value": 1200, "unit": "s", "basis": "nominal", "source": "GelCam nominal 20-minute cadence, https://doi.org/10.1002/lom3.10724"}
+    }
+  },
+  "target": {
+    "from": "frame-capture.two_frames", "unit": "1", "at_least": 0.8,
+    "question": "Can the camera take at least two pictures on the incoming path for 80% of these simulated arrivals?",
+    "question_pl": "Czy kamera zdąży zrobić co najmniej dwa zdjęcia podczas napływu cząstki w 80% symulowanych przypadków?"
+  }
+}

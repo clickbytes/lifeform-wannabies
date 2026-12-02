@@ -12,6 +12,7 @@
 - Follow data at the unit actually observed. A well may contain many vesicles, a particle may enter the field already formed, and two papers may describe the same experiment. Record access limits and distinguish a measured negative from a missing observation. Preserve disagreements with the companion at their source locators.
 - Use [TODO.md](TODO.md) for live work, `iterations/` for protocols and results, and `migration/handoffs/` for completed or partial migration packets. Use the existing [record templates](templates/) and [ID map](migration/id-map.json) when a packet calls for structured records.
 - For a simulation task, run `python simulations/catalog.py --json` from the root and inspect the matching branch and model path before starting a variant. Follow the [simulation workflow](simulations/README.md). In handoffs, cite the branch, full commit, model path, run command and check outcome.
+- Use `python simulations/run.py --coverage --json` to find missing models and observations in this checkout. Connect ports by quantity and unit. Report the model criterion and its sensitivity separately from empirical support, and tie changes in empirical status to a primary observation.
 - Work on the scoped task through its acceptance checks. When several agents are explicitly assigned, name the output each owns and the shared files the coordinator will integrate. Each worker returns paths, commands, results and open issues. The coordinator reconciles the shared checkpoint after reviewing the diff.
 
 ## Verify and hand off

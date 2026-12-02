@@ -13,7 +13,7 @@
 
 The companion checkout used in the investigation was `D:\Git\life`. The [reviewed revision](https://github.com/clickbytes/recurrent-abiogenesis/tree/4621a86e2fb3a9dd4c0e20fc80ba7355136f5b2b) and the [separate sampling and imaging branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/8807684d9550e469434dc9af8e24899b2783ed0a) are available from other machines. Both projects use some of the same primary data.
 
-For work on a simulation, consult the [branch catalog and model template](simulations/README.md). A possible pilot for Task 3 would simulate incoming particles and measure how frame spacing changes the fraction with a visible path. This is a proposed model. The empirical FR2 protocol remains the first research task.
+For simulation work, the [coverage register and runner](simulations/README.md#what-have-we-found) track missing models and field observations. The first pair computes transit duration and the probability of one or two camera frames during transit. Next for images is recovery of identity in known films (Task 2), followed by comparison with real timestamps and known arrivals (Task 3). The passive-carryover model is the next simulation for FR2. The empirical FR2 protocol remains the first research task.
 
 ## 1. Test the earlier donor after measuring transferred material
 
@@ -56,5 +56,7 @@ Start by checking whether specimen IDs join these measurements across time. Save
 **2 December, documentation handoff.** The session guide, Claude entry point, this queue and the README link were prepared on `main` at `390c018` as local documentation changes. The relative links, heading anchors and both Claude imports resolved. `python tools/records.py`, `python tools/inventory.py --check` and `python -m unittest discover -s tests -v` passed (350 mapped baseline units and 12 tests). The research frontier is the unwritten FR2 protocol in Task 1.
 
 **Simulation workspace handoff.** Built from `e883ffe` on `main`. Run `python simulations/catalog.py --json` to discover current branch variants. The workspace began with a catalog and a template. The branch-discovery test used a temporary repository with a shared model, a branch-specific model, a tag and uncommitted edits. All 13 tests passed. The proposed arrival-window pilot above is available for a future simulation task.
+
+**Connected models handoff.** Built from `ff550d9`. The arrival pilot now runs. Use `python simulations/run.py --lang pl` and the [research status](simulations/STATUS.pl.md). At the assumed 30-minute transit and nominal 20-minute cadence, the two-frame probability is 0.5 against an illustrative minimum of 0.8. The next image-model task is to specify how occlusion, field exit and mistaken identity affect recovery on clips with known histories. The next empirical action is still the FR2 protocol in Task 1. Maintain the [coverage register](simulations/questions.json) when a new alternative, model or primary observation changes the assessment.
 
 Update the checkpoint at the top and the affected task when work resumes. Leave the starting revision, files or outputs, command and observed result, outstanding dependency, and the next executable step. Link detailed protocols or migration handoffs here. The [agent instructions](AGENTS.md) describe how to choose checks and hand work on.
