@@ -15,12 +15,12 @@ from openpyxl import load_workbook
 
 
 WELLS = {f'{letter}{number}' for letter in 'ABCDEFGH' for number in range(1, 13)}
-GENERATION_HEADER = re.compile(r"(?:[0-9]+|G1)?G([0-9]+)([DS])")
+GENERATION_HEADER = re.compile(r"(?:[0-9]+|G1)?G([0-9]+)([DS])", re.IGNORECASE)
 
 
 def generation_header(label):
     match = GENERATION_HEADER.fullmatch(str(label))
-    return (int(match[1]), match[2]) if match else None
+    return (int(match[1]), match[2].upper()) if match else None
 
 
 def measurements(sheet, arm, *, allow_missing=False, generations=range(11)):
@@ -52,18 +52,21 @@ def measurements(sheet, arm, *, allow_missing=False, generations=range(11)):
     return results
 
 
-def transfer_map(sheet, generation, arm):
+def transfer_map(sheet, generation, arm, *, repair=None):
     rows = iter(sheet.values)
     header = next(rows)
     donor_column, = [i for i in range(len(header) - 1)
                      if generation_header(header[i]) == (generation, arm)
                      and generation_header(header[i + 1]) == (generation + 1, arm)]
     parents, children = {}, set()
-    for row in rows:
+    for row_number, row in enumerate(rows, 2):
         if len(row) <= donor_column or not row[donor_column]:
             continue
-        donor = row[donor_column].strip("' ")
-        a, b = literal_eval(row[donor_column + 1])
+        donor, recipients = row[donor_column:donor_column + 2]
+        if repair is not None:
+            donor, recipients = repair(row_number, donor, recipients)
+        donor = donor.strip("' ")
+        a, b = literal_eval(recipients)
         if donor not in WELLS or donor in parents or a == b or a in children or b in children:
             raise ValueError('Invalid assignment in transfer map')
         parents[donor] = (a, b)

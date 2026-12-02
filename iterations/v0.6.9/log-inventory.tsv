@@ -1,0 +1,33 @@
+series	condition	nominal_minutes	arm	file	sha256	readings_sheet	used_columns	map_sheets	syntax_repairs	checked_maps	expected_windows	unavailable_reasons	evaluated_windows
+FR-30min	FR	30	D	FR-30min_log.xlsx	db313b15d62786f97843c6335c27f2177435931ea669a2b8294b1f6528a2c8d7	drdata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G*	drcode		5	4		4
+FR-30min	FR	30	S	FR-30min_log.xlsx	db313b15d62786f97843c6335c27f2177435931ea669a2b8294b1f6528a2c8d7	seldata	G0=B G1=C* G2=D* G3=E* G4=F* G5=G*	selcode		5	4		4
+FR-5hr	FR	300	D	FR-5hr_log.xlsx	c6fb7bbf4377148a5c3aca9ffa9246acdaa9798ff5f98b834b63a5e78ace81d4	drdata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G*	drcode		5	4		4
+FR-5hr	FR	300	S	FR-5hr_log.xlsx	c6fb7bbf4377148a5c3aca9ffa9246acdaa9798ff5f98b834b63a5e78ace81d4	seldata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G*	selcode		5	4		4
+FR-90min	FR	90	D	FR-90min_log.xlsx	3492a958f368c8166f3472760ce7a97b4b3bbd44c7e3b992684d397c70ef7912	drdata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G*	drcode		5	4		4
+FR-90min	FR	90	S	FR-90min_log.xlsx	3492a958f368c8166f3472760ce7a97b4b3bbd44c7e3b992684d397c70ef7912	seldata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G*	selcode		5	4		4
+FR1	FR	1440	D	FR1_log.xlsx	40abcad0cf41b02c7fa2ea1d0ba36a8666fb0e5942b7edd62abbc2e59d706610	drdata	G0=B G1=C G2=D G3=E G4=F G5=G G6=H G7=I G8=J G9=K G10=L G11=M G12=N G13=O G14=P G15=Q G16=R G17=S G18=T G19=U G20=V	drcode / drcode cont		20	19		19
+FR1	FR	1440	S	FR1_log.xlsx	40abcad0cf41b02c7fa2ea1d0ba36a8666fb0e5942b7edd62abbc2e59d706610	seldata	G0=B G1=C G2=D G3=E G4=F G5=G G6=H G7=I G8=J G9=K G10=L G11=M G12=N G13=O G14=P G15=Q G16=R G17=S G18=T G19=U G20=V	selcode / selcode cont		20	19		19
+FR2	FR	1440	D	FR2_log.xlsx	fddf328c71d8b8f5afd3f4836c6923c6fcce3693ae2a6efeeb63cf8be870666b	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+FR2	FR	1440	S	FR2_log.xlsx	fddf328c71d8b8f5afd3f4836c6923c6fcce3693ae2a6efeeb63cf8be870666b	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9
+FR3	FR	1440	D	FR3_log.xlsx	8263937ca6f465b0e0d859316d2aa4be6cb7105b79ee38c24c44f2ab97e3599a	drdata	G0=B G1=D G2=F G3=G G4=H G5=I G6=J G7=K G8=L G9=M G10=N	drcode		10	9		9
+FR3	FR	1440	S	FR3_log.xlsx	8263937ca6f465b0e0d859316d2aa4be6cb7105b79ee38c24c44f2ab97e3599a	seldata	G0=B G1=D G2=F G3=G G4=H G5=I G6=J G7=K G8=L G9=M G10=N	selcode		10	9		9
+FU1	FU	1440	D	FU1_log.xlsx	f3a4f3a86c4c230804d60a9768159feb504a2fa7d6aab07985fea147dd2e3215	drdata	G0=B G1=C G2=D G3=E G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	drcode		10	9		9
+FU1	FU	1440	S	FU1_log.xlsx	f3a4f3a86c4c230804d60a9768159feb504a2fa7d6aab07985fea147dd2e3215	seldata	G0=B G1=C G2=D G3=E* G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	selcode		10	9		9
+FU2	FU	1440	D	FU2_log.xlsx	c170c3f0cbb8c0caea0c3b63201fbed2614e3971234b2817f9e97522620065f4	drdata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	drcode		10	9		9
+FU2	FU	1440	S	FU2_log.xlsx	c170c3f0cbb8c0caea0c3b63201fbed2614e3971234b2817f9e97522620065f4	seldata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	selcode		10	9		9
+FU3	FU	1440	D	FU3_log.xlsx	dc2871350002bcefb1685327f9dfa827eee0e0df7f120932da56be33f953ee31	drdata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	drcode	drcode!H2	10	9		9
+FU3	FU	1440	S	FU3_log.xlsx	dc2871350002bcefb1685327f9dfa827eee0e0df7f120932da56be33f953ee31	seldata	G0=B* G1=C* G2=D* G3=E* G4=F* G5=G* G6=H* G7=I* G8=J* G9=K* G10=L*	selcode		10	9		9
+UR1	UR	1440	D	UR1_log.xlsx	b9d92cd4e88dc426d835284b9cc605b5ad39580ea9e2f5c96d7f3d9d5e2a7fdb	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+UR1	UR	1440	S	UR1_log.xlsx	b9d92cd4e88dc426d835284b9cc605b5ad39580ea9e2f5c96d7f3d9d5e2a7fdb	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9
+UR2	UR	1440	D	UR2_log.xlsx	6fb6164505e34f21dbeebe9998a67f7aeea30a0700423386f7fd63606aba9da5	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode	drcode!M49	10	9		9
+UR2	UR	1440	S	UR2_log.xlsx	6fb6164505e34f21dbeebe9998a67f7aeea30a0700423386f7fd63606aba9da5	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9
+UR3	UR	1440	D	UR3_log.xlsx	db23a66e1307bbf211b6fb84acb894fcaabaa4d3edbc7f40acf91bf749fed372	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+UR3	UR	1440	S	UR3_log.xlsx	db23a66e1307bbf211b6fb84acb894fcaabaa4d3edbc7f40acf91bf749fed372	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G9=T G10=V	selcode		10	9	3 × seldata: expected one G8S header, found 0	6
+UU-30min	UU	30	D	UU-30min_log.xlsx	8c165557051027d052a09d7fab2378a88d27e66be6064af4bb66de2be40626f5	drdata	G0=B G1=C G2=D G3=E G4=F G5=G	drcode		5	4		4
+UU-30min	UU	30	S	UU-30min_log.xlsx	8c165557051027d052a09d7fab2378a88d27e66be6064af4bb66de2be40626f5	seldata	G0=B G1=C G2=D G3=E G4=F G5=G	selcode		5	4		4
+UU1	UU	1440	D	UU1_log.xlsx	97d77eea9ae541baf273d07d329a76e460b6600df220ce109495c24ee4c7f7b3	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+UU1	UU	1440	S	UU1_log.xlsx	97d77eea9ae541baf273d07d329a76e460b6600df220ce109495c24ee4c7f7b3	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9
+UU2	UU	1440	D	UU2_log.xlsx	5303fc2ec96035fd6a6f12926a807a737f4d91836a0a2a11378580159c0cfff5	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+UU2	UU	1440	S	UU2_log.xlsx	5303fc2ec96035fd6a6f12926a807a737f4d91836a0a2a11378580159c0cfff5	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9
+UU3	UU	1440	D	UU3_log.xlsx	cab3f313517a1bdaa2736a40d654c04016f11d4462f178f6f131fad500e97d76	drdata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	drcode		10	9		9
+UU3	UU	1440	S	UU3_log.xlsx	cab3f313517a1bdaa2736a40d654c04016f11d4462f178f6f131fad500e97d76	seldata	G0=B G1=D G2=F G3=H G4=J G5=L G6=N G7=P G8=R G9=T G10=V	selcode		10	9		9

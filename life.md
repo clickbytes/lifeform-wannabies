@@ -3,14 +3,14 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.8"
+version: "0.6.9"
 ---
 
-**Project LIFE · version 0.6.8 · research review and detection analysis**
+**Project LIFE · version 0.6.9 · research review and detection analysis**
 
 ## Abstract
 
-Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. Once the absorbance and position of the intermediate well were known, adding the earlier donor improved prediction in 12 of 54 two-transfer windows. It improved prediction in only one of 18 later FR1 comparisons. [@passowform; @taylorc; @vesselect]
+Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. Once the absorbance and position of the intermediate well were known, adding the earlier donor improved prediction in 12 of 54 two-transfer windows. It improved prediction in only one of 18 later FR1 comparisons. Across other conditions and shorter rounds it improved 36 of 191 evaluable comparisons, with no positive group median. [@passowform; @taylorc; @vesselect]
 
 We identified 1,337 spectral records in public data from the BA3A borehole. In one treatment and time point, 36 filename labels disagreed with the condition column, limiting independent reconstruction of the fraction of active cells. In Mink Mountain chert, tomography of the same field revealed a filament segment invisible in optical images. These cases show how a method can reveal a missed object or change its interpretation. The reviewed material contains no natural case that documents, from the formation of a compartment, transmission of a variable trait, the origin of its transmission mechanism, and the time its lineage began. [@kashyap; @mink; @coutant]
 
@@ -584,6 +584,24 @@ In the late FR1 windows, the earlier donor improved prediction in **one of 18** 
 | Selection | 0 | −0.00165 | −0.00479 to −0.00086 | 8–11 |
 
 At G12–G14, the first map ends on the main worksheet and the second begins on the continuation. Joining by the G13 well label agreed with independent back-tracing of all 96 final wells in each arm. Every window had 48 intermediate branches and 32–38 earlier-donor families. Both models withheld all branches of each earlier donor together. The smaller G0 founder counts show that different folds can still share deeper ancestry. Along with overlapping windows and the single FR1 series, this rules out treating 18 comparisons as 18 independent experiments. Whether the result carries to other transfer conditions remains open. [Protocol](iterations/plan-v0.6.8.md) · [Errors, map checks and family counts for all 20 comparisons](iterations/v0.6.8/two-transfers.tsv)
+
+### Does the result hold under other transfer conditions? {#transfer-conditions}
+
+Adding earlier-donor absorbance did not consistently improve prediction in the other conditions. It improved **36 of 191** evaluable new arm-windows. Median RMSE reductions were negative in both arms of every condition and nominal duration. The largest new improvement was +0.00712 A₄₀₀ in UR drift. Some FU and UU groups had smaller changes in absolute absorbance units than standard FR, but a smaller absolute change does not by itself establish weaker carryover. Group sizes, outcome variability and available generations differ. [@vesselect; @vesdryad]
+
+| Condition | Nominal round length | Drift improved / evaluated | Drift median reduction | Selection improved / evaluated | Selection median reduction |
+|---|---|---:|---:|---:|---:|
+| FR | 30 min | 0 / 4 | −0.00053 | 1 / 4 | −0.00075 |
+| FR | 90 min | 0 / 4 | −0.00235 | 0 / 4 | −0.00198 |
+| FR | 5 h | 1 / 4 | −0.00217 | 0 / 4 | −0.00114 |
+| FU | 24 h | 5 / 27 | −0.00017 | 6 / 27 | −0.00015 |
+| UR | 24 h | 9 / 27 | −0.00113 | 6 / 24 | −0.00073 |
+| UU | 24 h | 5 / 27 | −0.00018 | 3 / 27 | −0.00027 |
+| UU | 30 min | 0 / 4 | −0.00042 | 0 / 4 | −0.00033 |
+
+The same model and family folds were used throughout. The condition labels distinguish fed and resuspended (FR), fed and unresuspended (FU), unfed and resuspended (UR), and unfed and unresuspended (UU) transfers. Durations are the deposit's nominal labels. We inventoried all 16 logs. The three standard FR logs remain references, not new results. For FU and short FR, missing generation headers were inferred only in whole chronological plate blocks whose shape and surviving headers agreed with the Methods and source maps. Three UR3-selection windows were left unevaluated because the likely G8 reading column has no generation header among interleaved food measurements. Two explicit punctuation corrections recovered four other windows without changing any well labels. [@vesselect; @vesdryad]
+
+Where enough labelled columns were available to calculate comparisons, restricting the analysis to those columns did not reverse any median (23 improvements in 116 new comparisons, or 23 in 114 after also excluding repaired maps). That check cannot independently validate the entirely position-inferred short FR windows and covers only three FU comparisons. The results extend the lack of a consistent benefit beyond FR1 under this specific model. They do not measure carried-over material or distinguish any mechanism of transmission. [Eligibility and file hashes](iterations/v0.6.9/log-inventory.tsv) · [Window-level errors](iterations/v0.6.9/two-transfers.tsv) · [Group ranges and labelled-only summary](iterations/v0.6.9/condition-summary.tsv) · [Protocol](iterations/plan-v0.6.9.md)
 
 ### Can nearby wells account for the one-transfer advantage?
 

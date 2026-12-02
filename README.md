@@ -6,7 +6,7 @@ The [research programme](RESEARCH_PROGRAM.md) defines how case records, source a
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
-The [English manuscript, version 0.6.8](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. In [late FR1](life.md#late-fr1-transfer-history), adding earlier-donor absorbance improved one of 18 main comparisons. The earlier edition also tested nearby donor wells and relative motion of two droplet spots.
+The [English manuscript, version 0.6.9](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. The latest analysis [extends the earlier-donor test across four transfer conditions and shorter generation durations](life.md#transfer-conditions).
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
@@ -92,6 +92,16 @@ python analyses/late_fr1.py FR_FOLDER/FR1_log.xlsx iterations/v0.6.8/two-transfe
 
 The [protocol](iterations/plan-v0.6.8.md) was committed before fitting. The [table](iterations/v0.6.8/two-transfers.tsv) separates the 18 main comparisons from the two G9–G11 transition comparisons. A positive RMSE reduction favours adding the earlier donor. The `g0_founders` column counts the founders represented among intermediate branches, not the families withheld during fitting. To run the worksheet-boundary, auxiliary-column and family-fold tests, install the record-reader dependencies below and run `python -m unittest discover -s tests -v` with NumPy and openpyxl available.
 
+## Reproduce the v0.6.9 calculations
+
+Download and unpack all 16 transfer logs from [Dryad version 422652](https://datadryad.org/api/v2/versions/422652/download). With Python 3.10 or later, NumPy and openpyxl, run:
+
+```sh
+python analyses/transfer_conditions.py FR_FOLDER iterations/v0.6.9
+```
+
+The [log inventory](iterations/v0.6.9/log-inventory.tsv) gives checksums, sheet names, used columns (asterisks indicate position-inferred headers), map checks and exclusions for both arms of each workbook. The [window table](iterations/v0.6.9/two-transfers.tsv) distinguishes new comparisons, the earlier FR references and the FR1 transitions. It flags windows using inferred headers or syntax-only map corrections. The [condition summary](iterations/v0.6.9/condition-summary.tsv) includes RMSE ranges and a check using only labelled reading columns. See the [protocol and amendment](iterations/plan-v0.6.9.md) for the source-based eligibility rules.
+
 ## Research records
 
 Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
@@ -102,6 +112,7 @@ The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map
 
 | Release | Date | Scope |
 |---|---|---|
+| `v0.6.9` | 2 December 2026 | All 16 transfer logs inventoried, with two-transfer comparisons by protocol, nominal duration and arm. |
 | `v0.6.8` | 2 December 2026 | Late FR1 two-transfer prediction, G13 continuation checks and G0 founder dependence. |
 | `v0.6.7` | 2 December 2026 | Family-held-out prediction across two transfers, local donor shuffles and threshold sensitivity of relative droplet motion. |
 | `v0.6.6` | 2 December 2026 | Spatial tracks, depth ambiguity, reader-mask scoring and donor-label controls across ten transfers. |

@@ -79,6 +79,8 @@ Prioritize questions whose answers change what the project can infer:
 
 The event definition, exposure, survival, and detection probability must be specified before a null result can bound an origination rate. An upper bound from first detection alone includes immigration, activation, and detection-floor effects unless those mechanisms are measured separately.
 
+The [two-transfer analysis](life.md#transfer-conditions) does not close the descendant-step question. It measures predictive association for well populations, not the fate or material history of a natural object. Measuring the amount and composition transferred remains an open way to distinguish predictive carryover from other explanations.
+
 ## Validation and release criteria
 
 The existing Pandoc build remains the publication path. Before each release, check that every citation key resolves, local links and figure paths exist, analysis inputs and outputs are documented, numerical claims match the cited data, and the manuscript's conclusion agrees with the current case records. Tag the release and cite the tag. A later structured build should generate case tables and question indexes from records rather than maintaining their counts by hand.

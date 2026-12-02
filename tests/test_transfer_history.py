@@ -11,11 +11,37 @@ except ImportError as exc:
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analyses"))
 from late_fr1 import map_location
+from transfer_conditions import REPAIRS, readings, repair_cell
 from transfer_history import family_rmse, history_window, source_pair
 from vesicles import WELLS, measurements, transfer_map
 
 
 class TransferHistoryTests(unittest.TestCase):
+    def test_map_repairs_are_limited_to_exact_cells(self):
+        fix = repair_cell(REPAIRS[("FU3", "D", 3)])
+        self.assertEqual(fix(2, "G5'", "C7', 'F6')"), ("G5'", "('C7', 'F6')"))
+        self.assertEqual(fix(3, "G5'", "C7', 'F6')"), ("G5'", "C7', 'F6')"))
+        with self.assertRaisesRegex(ValueError, "drcode!H2"):
+            fix(2, "G5'", "C8', 'F6')")
+
+    def test_position_inference_requires_exact_plate_shape_and_matching_headers(self):
+        sheet = Workbook().active
+        sheet.append([None, "g0d", None, "g2d"])
+        for well in sorted(WELLS):
+            sheet.append([well, 0.1, 0.2, 0.3])
+        values, columns, inferred, errors = readings(sheet, "D", 2, positional=True)
+        self.assertEqual((columns, inferred, errors), ({0: 1, 1: 2, 2: 3}, {1}, {}))
+        self.assertEqual(values[1]["A1"], 0.2)
+        _, _, inferred, errors = readings(sheet, "D", 2, positional=False)
+        self.assertEqual(inferred, set())
+        self.assertIn("G1D header", errors[1])
+        sheet["C1"] = "G1D-F"
+        with self.assertRaisesRegex(ValueError, "conflicting header"):
+            readings(sheet, "D", 2, positional=True)
+        sheet["E2"] = 0.4
+        with self.assertRaisesRegex(ValueError, "documented plate width"):
+            readings(sheet, "D", 2, positional=True)
+
     def test_measurements_skip_auxiliary_columns(self):
         sheet = Workbook().active
         sheet.append([None, "21G10D-PM", "21G10D", "21G10D-F", "aux21G10D", "21G10S"])

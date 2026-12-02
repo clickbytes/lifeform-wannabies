@@ -16,7 +16,7 @@ def position(well):
     return ord(well[0]) - ord("A") + 1, int(well[1:])
 
 
-def source_pair(sheet, arm, gen, column):
+def source_pair(sheet, arm, gen, column, *, repair=None):
     """Read a specified pair directly, independently of header-based discovery."""
     rows = sheet.iter_rows(min_col=column, max_col=column + 1, values_only=True)
     headers = next(rows)
@@ -24,7 +24,9 @@ def source_pair(sheet, arm, gen, column):
         if generation_header(label) != (gen + offset, arm):
             raise ValueError(f"{sheet.title}: unexpected header in column {column + offset}")
     lookup = {}
-    for donor, recipients in rows:
+    for row_number, (donor, recipients) in enumerate(rows, 2):
+        if repair is not None:
+            donor, recipients = repair(row_number, donor, recipients)
         if donor is None and recipients is None:
             continue
         if not isinstance(donor, str) or not isinstance(recipients, str):
