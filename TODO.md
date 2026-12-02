@@ -2,7 +2,7 @@
 
 ## Resume here
 
-**Microgel materials and data, 2 December 2026.** On `main` at `3241878`, the [source review and matched controls](simulations/microgel-chamber/ACCURACY.md#which-materials-and-data-could-distinguish-the-explanations) identify what the available viscosity, adhesion and fibre measurements cover. The same-particle force and material-age record is still missing in those sources. The next model task is to specify a precision test for the old-core comparison in [Task 5](#5-find-a-natural-gel-with-measured-function-across-material-exchange). The [manuscript](life.md#adhesion-after-exchange) explains what would distinguish a persistent sticky patch from a trait in the new material.
+**Microgel materials and data, 2 December 2026.** Commit `3241878` added the chamber accuracy tests. Commit `12129d0` on `main` added the [source review and matched controls](simulations/microgel-chamber/ACCURACY.md#which-materials-and-data-could-distinguish-the-explanations). The reviewed studies leave open how force and the age of the material carrying that force change together in one particle. The next step is to write the precision-study protocol under `iterations/` using the decision rule in [Task 5](#5-find-a-natural-gel-with-measured-function-across-material-exchange). The [manuscript](life.md#adhesion-after-exchange) explains what would distinguish a persistent sticky patch from a trait in the new material.
 
 Verification for this handoff passed: `python simulations/microgel-chamber/accuracy.py --check`, all 36 tests in `python -m unittest discover -s tests -v`, and the Pandoc 3.9 manuscript build. The five new project links and their anchors resolve, and all three new citations appear in the rendered bibliography.
 
