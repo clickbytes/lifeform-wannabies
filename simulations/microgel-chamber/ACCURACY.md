@@ -26,6 +26,24 @@ For the optical comparison, a particle with eight model mass units takes the ref
 
 For seed 2 at 30 °C and pH 7.7 with a 1 µm floor, **3 of 22** known splits were bracketed with an exposure every step, **1 of 22** every four steps and **2 of 22** every ten. Fragments can separate enough to become resolvable between exposures. These counts give observation opportunities in one geometry. They do not estimate a field breakup rate or the accuracy of a reader.
 
+## Which materials and data could distinguish the explanations?
+
+Imagine that most of a gel has been replaced, but a small patch of its original sticky polymer remains exactly where the gel touches the measuring surface. The gel could still stick strongly even if every bit of fresh polymer behaved like ordinary material. A 2D track can show where a visible patch went. Estimating how much force that patch can sustain requires its own measurement.
+
+| Source and observation unit | What we can learn | What is missing for the chamber |
+| --- | --- | --- |
+| Inman, Humphries and Azam measured **relative microviscosity**, the local resistance a molecule encounters inside mucus. The Dryad file description identifies 13 coastal aggregates (`rc.p`), 32 culture aggregates observed once (`rc.d`) and seven culture aggregates each observed three times over about seven hours (`rc.t`). [Dryad README, file `rcd.mat`](https://doi.org/10.5061/dryad.x0k6djj26) | The repeated culture records can test how much the interior of a particular aggregate changes over hours. The coastal records provide a separate field comparison. | The reported variables contain neither the age of the polymer responsible for adhesion nor a paired force reading. |
+| Yamada and colleagues measured **adhesiveness by atomic force microscopy** (AFM) in retained marine particles of varied composition. Their recorded range was 331–2,802 piconewtons (pN). [Section 3.2 and Fig. 2](https://doi.org/10.1029/2026GL122474) | A physical force reference for comparable particles that survived preparation. The authors attribute the lower observed value to selection during washing. | Weakly attached particles could have been lost. The range gives no environmental minimum and does not tell how much force old polymer in a tracked gel supplies. |
+| Pletikapić and colleagues compared natural marine gel with material reconstituted from isolated polysaccharides, including polymers from the diatom *Cylindrotheca closterium*. [Force–extension measurements](https://doi.org/10.1016/j.bpj.2014.04.065) | The reconstituted material is a reference for how polymer strands and bundles respond to stretching. | Stretching fibres and detaching a contact impose different loads. Converting either reading into adhesion for a renewing gel would require measurements on a common specimen. |
+
+Across these three sources, none of the reported specimen records links the age and location of adhesion-carrying material to force across replacement. The chamber's measured size reference helps set the scale of its image. A conversion from simulated packing to piconewtons remains unmeasured.
+
+**The first comparison.** Follow one identified gel before and after exchange. At each time record how strongly it sticks to a specified surface, the amount and position of old active polymer at the contact, the amount of fresh polymer incorporated there, and the uncertainties. An age label needs checking against the material that actually bears the load. Compare the gel in the same water and contact geometry with (1) a fresh gel and (2) a fresh gel given the measured amount of old active polymer in the same position. The second control estimates how much adhesion retained material alone could explain, including the fresh gel's baseline adhesion.
+
+**How to decide.** If the observed force falls within the matched controls' range, the residual patch remains a sufficient explanation at that precision. If the lower uncertainty bound on force exceeds the upper bound for the matched control, the specified residual-core explanation falls short. The next simulation can vary the uncertainty in core amount, location and signal to find where the predicted readings overlap. This would give a precision target in model units. Its translation into pN depends on an empirical calibration.
+
+**What a split adds.** Following one gel through exchange tests persistence. To test inheritance, follow both fragments from each of several independent parent gels in a common environment. Record how much old active material each received, whether its measured trait still resembles its own parent's after further exchange, and which tracks were lost. A fragment that received very little old material is particularly informative. Count independent parent families when reporting how often the comparison succeeds.
+
 ## Ranked next work for physical accuracy
 
 | Priority | Measurement or model extension | Decision it would enable |

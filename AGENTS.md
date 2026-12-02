@@ -8,6 +8,7 @@
 
 ## Carry out a task
 
+- Treat a research suggestion as a hypothesis to examine. If the evidence points elsewhere, explain why. When two explanations fit the same observation, identify a measurement that could distinguish them and say what each outcome would imply.
 - For a new analysis, record the question, observation unit, prior knowledge, eligibility and comparison in `iterations/` before computing the new result. Keep a direct path from a claim to the exact primary figure, source file, workbook cells or film frames. Record input version or checksum and the command that produces the result. The [research programme](RESEARCH_PROGRAM.md) defines the scientific criteria.
 - Follow data at the unit actually observed. A well may contain many vesicles, a particle may enter the field already formed, and two papers may describe the same experiment. Record access limits and distinguish a measured negative from a missing observation. Preserve disagreements with the companion at their source locators.
 - Use [TODO.md](TODO.md) for live work, `iterations/` for protocols and results, and `migration/handoffs/` for completed or partial migration packets. Use the existing [record templates](templates/) and [ID map](migration/id-map.json) when a packet calls for structured records.
