@@ -6,7 +6,7 @@ The [research programme](RESEARCH_PROGRAM.md) defines how case records, source a
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
-The [English manuscript, version 0.6.2](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
+The [English manuscript, version 0.6.3](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
@@ -50,10 +50,17 @@ Only Pandoc, the bibliography, and the `figures` directory are required to build
 
 Download the full [Figure 4 JPEG](https://pmc-oa-opendata.s3.amazonaws.com/PMC12447652.1/gr4.jpg). With NumPy and Pillow installed, run `python analyses/soil_crust_registration.py gr4.jpg`. The [coordinates and image checksum](analyses/soil_crust_points.json) identify the exact input and the three points withheld from fitting.
 
+The default comparison uses a minimum channel intensity of 210 and a search radius of four pixels. To reproduce the sensitivity table, repeat the command with each combination of `--threshold` (190, 210, 230) and `--radius` (2, 4, 6), counting the wet rows marked unique.
+
+## Research records
+
+Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
+
 ## Version history
 
 | Release | Date | Scope |
 |---|---|---|
+| `v0.6.3` | 2 December 2026 | Soil crust matching at nine combinations of intensity and radius, and M02 record validation. |
 | `v0.6.2` | 2 December 2026 | Local registration of dry and wet soil crust, bright patch counts, and M01 identity ledger. |
 | `v0.6.1` | 1 December 2026 | [Local object identity audit](life.md#object-identity-audit) across marine series, rehydrated soil crust, and fossil specimen WF4-1. [Migration baseline](migration/handoffs/M00.md) captured before the revision. |
 | `v0.6.0` | 1 December 2026 | English edition of the complete manuscript, iteration plans, documentation, scripts, and figure labels. |

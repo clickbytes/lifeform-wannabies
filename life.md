@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.2"
+version: "0.6.3"
 ---
 
-**Project LIFE · version 0.6.2 · research review and detection analysis**
+**Project LIFE · version 0.6.3 · research review and detection analysis**
 
 ## Abstract
 
@@ -483,6 +483,18 @@ We manually marked six corresponding bright grain features on the full 750 × 89
 We also counted bright patches within a dry rectangle spanning x = 35–205 and y = 765–850 pixels in the full figure, and within its transformed polygon in the wet panel. We chose the rectangle during exploration after an initial count inside the landmark triangle yielded no eligible interior patches. A patch comprised at least five adjoining pixels (including diagonal neighbours), each with all RGB channels at least 210 and a channel range of at most 25. Components touching the polygon boundary were recorded separately. For each wet patch we searched within four pixels of the predicted dry-patch centres. This exploratory tolerance was chosen after measuring the three landmark errors.
 
 The dry area contained eight interior patches and two touching the boundary. The wet area contained six interior patches and none touching the boundary. Three wet centres had a unique dry counterpart under the chosen rule, three had none, and zero had multiple or competing matches. Two of the three unique matches coincided with landmarks used for fitting. Two unmatched wet centres at (531.5, 821.8) and (531.6, 826.4) lay beside the manually recognized triangular grain. Thus one visually recognizable feature can yield several disconnected bright patches after thresholding. These counts describe the selected image regions and processing rule. Estimating the recovery of filaments or sheaths requires separate segmentation of those structures and coverage of the original fields. [@crustwet, fig. 4P–Q]
+
+### How sensitive is the patch count to image processing?
+
+We repeated the comparison on the same JPEG using the original landmarks, transform, polygons, colour range and minimum component area. We varied the minimum intensity in each colour channel and the maximum distance between centres. Each fraction gives the number of wet patches with a unique counterpart divided by all eligible interior wet patches for that setting. [@crustwet, fig. 4P–Q]
+
+| Minimum channel intensity (0–255) | Dry interior patches | 2 pixel radius | 4 pixel radius | 6 pixel radius |
+|---:|---:|---:|---:|---:|
+| 190 | 10 | 4/5 | 5/5 | 5/5 |
+| 210 | 8 | 2/6 | 3/6 | 3/6 |
+| 230 | 6 | 3/3 | 3/3 | 3/3 |
+
+Increasing the search radius from four to six pixels recovered no additional match at any tested intensity. At a fixed four pixels, changing the intensity altered both the numerator and the denominator. The two settings yielding complete matching retained different numbers of wet patches (five and three). The conclusion that individual landmarks can be relocated survives these comparisons. Estimating the fraction of biological structures that reappear after wetting would require a definition of those structures independent of this brightness rule and a sample of fields with known coverage. All nine settings reuse the same selected area and manual registration.
 
 ## Conclusions and material availability
 

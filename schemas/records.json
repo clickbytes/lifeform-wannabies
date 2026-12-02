@@ -1,0 +1,2224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "branch": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "$ref": "#/$defs/url"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "clean_checkout": {
+          "type": "boolean"
+        },
+        "codegraph_index": {
+          "type": "boolean"
+        },
+        "python": {
+          "$ref": "#/$defs/text"
+        },
+        "pandoc": {
+          "$ref": "#/$defs/text"
+        },
+        "html_build": {
+          "enum": [
+            "passed",
+            "failed"
+          ]
+        },
+        "tracked_blobs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "headings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6
+              },
+              "anchor": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "level",
+              "anchor"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "div_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "tables": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "math_nodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "citation_groups": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "bibliography_keys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "questions": {
+          "type": "object",
+          "patternProperties": {
+            "^plan-v[0-9.]+\\.md$": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commit",
+        "branch",
+        "origin",
+        "tags",
+        "clean_checkout",
+        "codegraph_index",
+        "python",
+        "pandoc",
+        "html_build",
+        "tracked_blobs",
+        "headings",
+        "div_ids",
+        "tables",
+        "math_nodes",
+        "images",
+        "citation_groups",
+        "bibliography_keys",
+        "questions"
+      ],
+      "additionalProperties": false
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "sha": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s/]+(?:/\\S*)?$"
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^SRC-[a-zA-Z0-9_.:-]+$"
+    },
+    "caseId": {
+      "type": "string",
+      "pattern": "^C-[0-9]{3}$"
+    },
+    "claimId": {
+      "type": "string",
+      "pattern": "^CL-[0-9]{4}$"
+    },
+    "decisionId": {
+      "type": "string",
+      "pattern": "^D-[0-9]{4}$"
+    },
+    "analysisId": {
+      "type": "string",
+      "pattern": "^A-[0-9]{3}$"
+    },
+    "datasetId": {
+      "type": "string",
+      "pattern": "^DATA-[0-9]{3}$"
+    },
+    "questionId": {
+      "type": "string",
+      "pattern": "^Q-(?:[0-9]{4}|V(?:03|05)-(?:0[1-9]|1[0-9]|20))$"
+    },
+    "origin": {
+      "type": "object",
+      "properties": {
+        "repository": {
+          "$ref": "#/$defs/url"
+        },
+        "commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "path": {
+          "$ref": "#/$defs/text"
+        },
+        "locator": {
+          "$ref": "#/$defs/text"
+        },
+        "line_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "line_end": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "repository",
+        "commit",
+        "path",
+        "locator"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "source"
+        },
+        "id": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "bib_key": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_.:-]+$"
+        },
+        "source_type": {
+          "enum": [
+            "primary_paper",
+            "review",
+            "dataset",
+            "conference_abstract",
+            "announcement",
+            "repository",
+            "other"
+          ]
+        },
+        "url": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/url"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "availability": {
+          "enum": [
+            "not_checked",
+            "accessible",
+            "partly_accessible",
+            "unavailable"
+          ]
+        },
+        "read_depth": {
+          "enum": [
+            "legacy_only",
+            "metadata",
+            "abstract",
+            "selected_sections",
+            "full_text"
+          ]
+        },
+        "reading_log": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "date": {
+                "$ref": "#/$defs/date"
+              },
+              "reader": {
+                "$ref": "#/$defs/text"
+              },
+              "component": {
+                "enum": [
+                  "metadata",
+                  "abstract",
+                  "main_text",
+                  "supplement",
+                  "data"
+                ]
+              },
+              "extent": {
+                "enum": [
+                  "partial",
+                  "complete"
+                ]
+              },
+              "locator": {
+                "$ref": "#/$defs/text"
+              },
+              "outcome": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "date",
+              "reader",
+              "component",
+              "extent",
+              "locator",
+              "outcome"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "linked_data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/datasetId"
+          },
+          "minItems": 0
+        },
+        "identity_notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "bib_key",
+        "source_type",
+        "url",
+        "availability",
+        "read_depth",
+        "reading_log",
+        "linked_data",
+        "identity_notes"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "read_depth": {
+                "const": "full_text"
+              }
+            },
+            "required": [
+              "read_depth"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reading_log": {
+                "contains": {
+                  "properties": {
+                    "component": {
+                      "const": "main_text"
+                    },
+                    "extent": {
+                      "const": "complete"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sourceCheck": {
+      "type": "object",
+      "properties": {
+        "bib_key": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_.:-]+$"
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "comparison": {
+          "enum": [
+            "not_compared",
+            "found",
+            "found_in_part",
+            "differs",
+            "not_found_in_inspected_material"
+          ]
+        },
+        "checked_on": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "bib_key",
+        "locator",
+        "comparison",
+        "checked_on",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "comparison": {
+                "const": "not_compared"
+              }
+            },
+            "required": [
+              "comparison"
+            ]
+          },
+          "then": {
+            "properties": {
+              "checked_on": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "locator": {
+                "$ref": "#/$defs/text"
+              },
+              "checked_on": {
+                "$ref": "#/$defs/date"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "claim"
+        },
+        "id": {
+          "$ref": "#/$defs/claimId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "statement": {
+          "$ref": "#/$defs/text"
+        },
+        "claim_type": {
+          "enum": [
+            "reported_observation",
+            "reanalysis_result",
+            "calculation",
+            "interpretation",
+            "hypothesis",
+            "method_requirement"
+          ]
+        },
+        "case_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caseId"
+          },
+          "minItems": 0
+        },
+        "evaluation": {
+          "enum": [
+            "unassessed",
+            "supported_in_scope",
+            "partly_supported",
+            "contradicted",
+            "unresolved",
+            "superseded"
+          ]
+        },
+        "source_checks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceCheck"
+          },
+          "minItems": 0
+        },
+        "analysis_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/analysisId"
+          },
+          "minItems": 0
+        },
+        "observation_unit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "environment": {
+          "enum": [
+            "natural",
+            "field_manipulation",
+            "laboratory",
+            "simulation",
+            "fossil",
+            "mixed",
+            "not_applicable"
+          ]
+        },
+        "related_claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/claimId"
+              },
+              "relation": {
+                "enum": [
+                  "supports",
+                  "challenges",
+                  "depends_on",
+                  "same_primary_evidence"
+                ]
+              },
+              "reason": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "id",
+              "relation",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "manuscript_locations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "$ref": "#/$defs/text"
+              },
+              "locator": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "path",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "superseded_by": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/claimId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "statement",
+        "claim_type",
+        "case_ids",
+        "evaluation",
+        "source_checks",
+        "analysis_ids",
+        "observation_unit",
+        "environment",
+        "related_claims",
+        "manuscript_locations",
+        "superseded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evaluation": {
+                "const": "superseded"
+              }
+            },
+            "required": [
+              "evaluation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "superseded_by": {
+                "$ref": "#/$defs/claimId"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "evaluation": {
+                "const": "supported_in_scope"
+              },
+              "claim_type": {
+                "enum": [
+                  "reported_observation",
+                  "reanalysis_result",
+                  "calculation"
+                ]
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "properties": {
+                  "source_checks": {
+                    "contains": {
+                      "properties": {
+                        "comparison": {
+                          "enum": [
+                            "found",
+                            "found_in_part"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "analysis_ids": {
+                    "minItems": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "axis": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "enum": [
+            "unassessed",
+            "not_measured_in_reviewed_material",
+            "reported_support",
+            "reported_counterevidence",
+            "mixed",
+            "not_applicable"
+          ]
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimId"
+          },
+          "minItems": 0
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "state",
+        "claim_ids",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "reported_support"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "claim_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "case"
+        },
+        "id": {
+          "$ref": "#/$defs/caseId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "case_type": {
+          "enum": [
+            "object_class",
+            "specimen",
+            "study_system",
+            "comparison_group"
+          ]
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "legacy_catalog_rows": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 15
+          },
+          "minItems": 0
+        },
+        "setting": {
+          "$ref": "#/$defs/text"
+        },
+        "material_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "member_case_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caseId"
+          },
+          "minItems": 0
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimId"
+          },
+          "minItems": 0
+        },
+        "source_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.:-]+$"
+          },
+          "minItems": 0
+        },
+        "question_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/questionId"
+          },
+          "minItems": 0
+        },
+        "assessment": {
+          "type": "object",
+          "properties": {
+            "persistence": {
+              "$ref": "#/$defs/axis"
+            },
+            "heredity": {
+              "$ref": "#/$defs/axis"
+            },
+            "independent_origin": {
+              "$ref": "#/$defs/axis"
+            },
+            "contemporary_origin": {
+              "$ref": "#/$defs/axis"
+            }
+          },
+          "required": [
+            "persistence",
+            "heredity",
+            "independent_origin",
+            "contemporary_origin"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "case_type",
+        "aliases",
+        "legacy_catalog_rows",
+        "setting",
+        "material_ids",
+        "member_case_ids",
+        "claim_ids",
+        "source_keys",
+        "question_ids",
+        "assessment"
+      ],
+      "additionalProperties": false
+    },
+    "question": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "question"
+        },
+        "id": {
+          "$ref": "#/$defs/questionId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "question": {
+          "$ref": "#/$defs/text"
+        },
+        "series": {
+          "enum": [
+            "v0.3.0",
+            "v0.5.0",
+            "new"
+          ]
+        },
+        "legacy_number": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "untriaged",
+            "open",
+            "in_progress",
+            "blocked",
+            "answered",
+            "superseded"
+          ]
+        },
+        "case_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caseId"
+          },
+          "minItems": 0
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimId"
+          },
+          "minItems": 0
+        },
+        "source_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_.:-]+$"
+          },
+          "minItems": 0
+        },
+        "depends_on": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/questionId"
+          },
+          "minItems": 0
+        },
+        "needs": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "literature",
+              "raw_data",
+              "analysis",
+              "specimen",
+              "laboratory",
+              "decision",
+              "external_response"
+            ]
+          },
+          "minItems": 0
+        },
+        "closure_criteria": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1
+        },
+        "next_action": {
+          "type": "string"
+        },
+        "blocker": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "answer_claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimId"
+          },
+          "minItems": 0
+        },
+        "superseded_by": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/questionId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "question",
+        "series",
+        "legacy_number",
+        "status",
+        "case_ids",
+        "claim_ids",
+        "source_keys",
+        "depends_on",
+        "needs",
+        "closure_criteria",
+        "next_action",
+        "blocker",
+        "answer_claim_ids",
+        "superseded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "series": {
+                "const": "new"
+              }
+            },
+            "required": [
+              "series"
+            ]
+          },
+          "then": {
+            "properties": {
+              "legacy_number": {
+                "type": "null"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^Q-[0-9]{4}$"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "legacy_number": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "answered"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "answer_claim_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "blocked"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "blocker": {
+                "$ref": "#/$defs/text"
+              },
+              "next_action": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "blocker": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "open"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "next_action": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "superseded"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "superseded_by": {
+                "$ref": "#/$defs/questionId"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "superseded_by": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "decision"
+        },
+        "id": {
+          "$ref": "#/$defs/decisionId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "accepted",
+            "superseded"
+          ]
+        },
+        "decision_type": {
+          "enum": [
+            "structure",
+            "definition",
+            "assessment",
+            "scope",
+            "publication"
+          ]
+        },
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/sourceId"
+              },
+              {
+                "$ref": "#/$defs/caseId"
+              },
+              {
+                "$ref": "#/$defs/claimId"
+              },
+              {
+                "$ref": "#/$defs/decisionId"
+              },
+              {
+                "$ref": "#/$defs/analysisId"
+              },
+              {
+                "$ref": "#/$defs/datasetId"
+              },
+              {
+                "$ref": "#/$defs/questionId"
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "supersedes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decisionId"
+          },
+          "minItems": 0
+        },
+        "superseded_by": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/decisionId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "date",
+        "status",
+        "decision_type",
+        "affected_ids",
+        "supersedes",
+        "superseded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "superseded"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "superseded_by": {
+                "$ref": "#/$defs/decisionId"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "superseded_by": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "run": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "environment": {
+          "$ref": "#/$defs/text"
+        },
+        "exit_code": {
+          "type": "integer"
+        },
+        "report_path": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "date",
+        "environment",
+        "exit_code",
+        "report_path"
+      ],
+      "additionalProperties": false
+    },
+    "analysis": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "analysis"
+        },
+        "id": {
+          "$ref": "#/$defs/analysisId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "introduced_in": {
+          "$ref": "#/$defs/text"
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/origin"
+          },
+          "minItems": 1
+        },
+        "review_state": {
+          "enum": [
+            "imported",
+            "checked_against_legacy",
+            "audited_against_source"
+          ]
+        },
+        "script": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mode": {
+          "$ref": "#/$defs/text"
+        },
+        "command": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "dataset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/datasetId"
+          },
+          "minItems": 0
+        },
+        "claim_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claimId"
+          },
+          "minItems": 0
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 0
+        },
+        "observational_unit": {
+          "$ref": "#/$defs/text"
+        },
+        "expected_results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "value": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 0
+                  }
+                ]
+              },
+              "units": {
+                "$ref": "#/$defs/text"
+              },
+              "tolerance": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_locator": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "name",
+              "value",
+              "units",
+              "tolerance",
+              "source_locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "reproduction_status": {
+          "enum": [
+            "not_run",
+            "reproduced",
+            "partial",
+            "blocked_input",
+            "failed"
+          ]
+        },
+        "last_run": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/run"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limitations": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "introduced_in",
+        "origin",
+        "review_state",
+        "script",
+        "mode",
+        "command",
+        "dataset_ids",
+        "claim_ids",
+        "dependencies",
+        "observational_unit",
+        "expected_results",
+        "reproduction_status",
+        "last_run",
+        "limitations"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "reproduction_status": {
+                "const": "reproduced"
+              }
+            },
+            "required": [
+              "reproduction_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "last_run": {
+                "$ref": "#/$defs/run",
+                "properties": {
+                  "exit_code": {
+                    "const": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "dataFile": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/text"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expected_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bytes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "availability": {
+          "enum": [
+            "not_retrieved",
+            "available_local",
+            "unavailable",
+            "metadata_only"
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "availability"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "availability": {
+                "const": "available_local"
+              }
+            },
+            "required": [
+              "availability"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sha256": {
+                "$ref": "#/$defs/sha"
+              },
+              "bytes": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "datasets": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "datasets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/datasetId"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "source_keys": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_.:-]+$"
+                },
+                "minItems": 0
+              },
+              "accession": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/text"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "url": {
+                "$ref": "#/$defs/url"
+              },
+              "version": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/text"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "retrieved_on": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "files": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/dataFile"
+                },
+                "minItems": 0
+              },
+              "redistribution_status": {
+                "enum": [
+                  "not_assessed",
+                  "permitted",
+                  "external_only"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "source_keys",
+              "accession",
+              "url",
+              "version",
+              "retrieved_on",
+              "files",
+              "redistribution_status",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "datasets"
+      ],
+      "additionalProperties": false
+    },
+    "ledger": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/sourceId"
+                  },
+                  {
+                    "$ref": "#/$defs/caseId"
+                  },
+                  {
+                    "$ref": "#/$defs/claimId"
+                  },
+                  {
+                    "$ref": "#/$defs/decisionId"
+                  },
+                  {
+                    "$ref": "#/$defs/analysisId"
+                  },
+                  {
+                    "$ref": "#/$defs/datasetId"
+                  },
+                  {
+                    "$ref": "#/$defs/questionId"
+                  }
+                ]
+              },
+              "kind": {
+                "enum": [
+                  "source",
+                  "case",
+                  "claim",
+                  "decision",
+                  "analysis",
+                  "dataset",
+                  "question"
+                ]
+              },
+              "path": {
+                "$ref": "#/$defs/text"
+              },
+              "legacy_identity": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/text"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "reserved_by": {
+                "$ref": "#/$defs/text"
+              },
+              "state": {
+                "enum": [
+                  "reserved",
+                  "created",
+                  "withdrawn"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "path",
+              "legacy_identity",
+              "reserved_by",
+              "state"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "source"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/sourceId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "case"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/caseId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "claim"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/claimId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "decision"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/decisionId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "analysis"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/analysisId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "dataset"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/datasetId"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "question"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "id": {
+                      "$ref": "#/$defs/questionId"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "records"
+      ],
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "baseline_commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "units": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^U-[0-9]{4}$"
+              },
+              "source_path": {
+                "$ref": "#/$defs/text"
+              },
+              "locator": {
+                "$ref": "#/$defs/text"
+              },
+              "content_sha256": {
+                "$ref": "#/$defs/sha"
+              },
+              "unit_type": {
+                "enum": [
+                  "paragraph",
+                  "table",
+                  "equation",
+                  "figure",
+                  "question",
+                  "metadata",
+                  "other"
+                ]
+              },
+              "destinations": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "minItems": 0
+              },
+              "disposition": {
+                "enum": [
+                  "pending",
+                  "retained",
+                  "extracted_and_retained",
+                  "superseded_with_decision"
+                ]
+              },
+              "decision_id": {
+                "$ref": "#/$defs/decisionId"
+              }
+            },
+            "required": [
+              "id",
+              "source_path",
+              "locator",
+              "content_sha256",
+              "unit_type",
+              "destinations",
+              "disposition"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "disposition": {
+                      "const": "pending"
+                    }
+                  },
+                  "required": [
+                    "disposition"
+                  ]
+                },
+                "then": {
+                  "properties": {}
+                },
+                "else": {
+                  "properties": {
+                    "destinations": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "disposition": {
+                      "const": "superseded_with_decision"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "decision_id"
+                  ]
+                }
+              }
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "baseline_commit",
+        "units"
+      ],
+      "additionalProperties": false
+    },
+    "manuscript": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "metadata": {
+          "$ref": "#/$defs/text"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "generated_blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/text"
+              },
+              "section": {
+                "$ref": "#/$defs/text"
+              },
+              "marker": {
+                "$ref": "#/$defs/text"
+              },
+              "renderer": {
+                "$ref": "#/$defs/text"
+              },
+              "record_ids": {
+                "type": "array",
+                "items": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/sourceId"
+                    },
+                    {
+                      "$ref": "#/$defs/caseId"
+                    },
+                    {
+                      "$ref": "#/$defs/claimId"
+                    },
+                    {
+                      "$ref": "#/$defs/decisionId"
+                    },
+                    {
+                      "$ref": "#/$defs/analysisId"
+                    },
+                    {
+                      "$ref": "#/$defs/datasetId"
+                    },
+                    {
+                      "$ref": "#/$defs/questionId"
+                    }
+                  ]
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "section",
+              "marker",
+              "renderer",
+              "record_ids"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "metadata",
+        "sections",
+        "generated_blocks"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    { "$ref": "#/$defs/baseline" },
+    {
+      "$ref": "#/$defs/source"
+    },
+    {
+      "$ref": "#/$defs/claim"
+    },
+    {
+      "$ref": "#/$defs/case"
+    },
+    {
+      "$ref": "#/$defs/question"
+    },
+    {
+      "$ref": "#/$defs/decision"
+    },
+    {
+      "$ref": "#/$defs/analysis"
+    },
+    {
+      "$ref": "#/$defs/ledger"
+    },
+    {
+      "$ref": "#/$defs/datasets"
+    },
+    {
+      "$ref": "#/$defs/coverage"
+    },
+    {
+      "$ref": "#/$defs/manuscript"
+    }
+  ]
+}
