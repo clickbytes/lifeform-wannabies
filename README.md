@@ -6,7 +6,7 @@ The [research programme](RESEARCH_PROGRAM.md) defines how case records, source a
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 
-The [English manuscript, version 0.6.5](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
+The [English manuscript, version 0.6.6](life.md) examines observations that could reveal contemporary abiogenesis and the evidence available from unrecognized fossil structures. Its [terrestrial chapter](life.md#between-rainfall-events) addresses 20 questions about land environments. It compares carbon budgets in spring water, corresponding structures in dry and wet soil crust, the return of droplet function after drying, and archived tomograms. Two reanalyses examine the effect of film sampling intervals and the fate of well families after ten transfers.
 
 [Version 0.4.0](life.md#new-measurements-and-controls) contains earlier analyses of vesicle selection and activity in the BA3A borehole. It connects those results with microgel formation and consumption, imaging of the same field in Gunflint chert, and the [citation records for the original nanobe report](iterations/uwins-citations-v0.4.0.tsv).
 
@@ -58,6 +58,8 @@ Use `--trace-cutoffs` with the same JPEG to follow components by exact pixel con
 
 Run `python analyses/four_questions.py MODE INPUT`. Use `readers gr4.jpg build/reader-packet` to create a fresh reader packet (send only the four PNGs to readers), `displaced gr4.jpg` for coordinate controls, `stacks ARTICLE.xml` for the Li article caption and supplement inventory, `film VIDEO.avi` for sustained bands, or `transfers FR_FOLDER` for the held-out well predictions. Use the same Li figure, Ianeselli AVI and Dryad workbooks described above. The stack inventory uses the JATS XML for PMC12447652. The transfers calculation additionally requires openpyxl.
 
+For the next iteration use `python analyses/film_tracks.py VIDEO.avi` for two-dimensional tracks, `python analyses/transfer_controls.py FR_FOLDER` for all ten rounds and the 999 within-round permutations (fixed seed 20261202), and `python analyses/boundary_controls.py projection gr4.jpg` for the two constructed stacks. To score independently returned masks, run `python analyses/boundary_controls.py score PACKET FIRST.json SECOND.json`. Each response maps the four displayed filenames to objects containing `image_sha256`, `category` (one, multiple, unreadable) and, for readable fields, `mask` (a relative path to a black-and-white 264 × 264 PNG with the region of interest in white).
+
 ## Research records
 
 Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
@@ -66,6 +68,7 @@ Install the metadata reader dependencies with `python -m pip install -r requirem
 
 | Release | Date | Scope |
 |---|---|---|
+| `v0.6.6` | 2 December 2026 | Spatial tracks, depth ambiguity, reader-mask scoring and donor-label controls across ten transfers. |
 | `v0.6.5` | 2 December 2026 | Local reader packet, displaced-coordinate control, slice inventory, droplet trajectories and donor-well prediction. |
 | `v0.6.4` | 2 December 2026 | Traced individual patches across cutoffs and identified which objects account for complete matching. |
 | `v0.6.3` | 2 December 2026 | Soil crust matching at nine combinations of intensity and radius, and M02 record validation. |

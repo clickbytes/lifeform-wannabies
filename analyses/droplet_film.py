@@ -17,19 +17,23 @@ from PIL import Image
 SHA256 = 'a63bead5319dcb3148aab72a5ce080fa7b16bfb314c73e64d0cf0793e9065dac'
 
 
-def intensity_profiles(path):
+def image_frames(path):
     movie = path.read_bytes()
     if hashlib.sha256(movie).hexdigest() != SHA256:
         raise ValueError('This analysis requires the original published video.')
-    profiles = []
+    count = 0
     # Each Motion JPEG frame in this particular AVI contains one complete JPEG.
     for frame in re.finditer(rb'\xff\xd8\xff.*?\xff\xd9', movie, re.DOTALL):
         with Image.open(BytesIO(frame.group())) as image:
             gray = np.asarray(image.convert('L'))
-        profiles.append(gray[80:228, 119:204].max(axis=0))
-    if len(profiles) != 192:
+        count += 1
+        yield gray
+    if count != 192:
         raise ValueError('Unexpected frame count')
-    return profiles
+
+
+def intensity_profiles(path):
+    return [gray[80:228, 119:204].max(axis=0) for gray in image_frames(path)]
 
 
 def segments(profile, threshold):

@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.5"
+version: "0.6.6"
 ---
 
-**Project LIFE · version 0.6.5 · research review and detection analysis**
+**Project LIFE · version 0.6.6 · research review and detection analysis**
 
 ## Abstract
 
@@ -538,6 +538,28 @@ We also challenged the coordinate matches by shifting the projected dry centres 
 Donor absorbance improved prediction in five of six plate-arm comparisons, with the largest improvement in FR1 drift. FR2 selection favoured the plate mean. This within-plate exercise holds out transfer pairs while earlier well ancestry can still be shared. Transferred material, concentration and well effects could explain the association. For natural gels, the stronger test needs multiple identifiable parents, matched size and surroundings, a measured offspring function, and a prediction evaluated on families excluded from fitting. Following that function after material replacement would further distinguish persistence of donor material from transmission of organization.
 
 In plain language, the same photograph can show one patch or two depending on how it is processed. A film can show two moving shapes long enough to track them. In a separate experiment, knowing what was in one well sometimes helped predict what happened in the next. Connecting these observations requires watching an identified parent pass a measurable difference to its descendants in the same natural system.
+
+### Do the four checks survive stronger controls?
+
+**Boundary agreement.** The scoring procedure now pairs each reader's one-boundary, multiple-boundary or unreadable judgment by the checksum of the displayed crop. For readable pairs it divides the area marked by both readers by the area marked by either reader. This permits disagreement on the number of boundaries even when the marked areas overlap. Independent readers have yet to return masks for the four fields. Retain all four categorical results when reporting agreement, including unreadable fields.
+
+**Depth.** We constructed two possible ten-slice binary stacks for the observed 120-pixel wet patch at brightness cutoff 190. In the first, the connected patch occupies one slice. In the second, its 62 pixels at x ≤ 529 occupy the first slice and the remaining 58 occupy the tenth, with eight empty slices between them. Maximum projection gave zero differing pixels. Thus the published patch outline is compatible with disconnected material in depth even with perfect agreement on its two-dimensional boundary. Both stacks are constructed examples. Locating the actual material requires the original slices. [@crustwet, fig. 4Q]
+
+**Motion in two dimensions.** We kept the original movie window and processed pixels in both axes. At each of the three cutoffs (160, 190, 220), a frame had to contain exactly two interior 8-connected components at least 12 pixels in area and six columns wide. We required each high-cutoff footprint to be nested inside its corresponding lower-cutoff footprints. To continue a run, its brightest footprint had to overlap its own footprint in the next frame and avoid the other one. Of 192 frames, 47 qualified. Both later runs from the column analysis survived (158–164 and 187–191). In the seven-frame run the left and right centroids moved by (−0.53, +1.19) and (−0.25, +1.47) pixels respectively. The similar shifts leave common drift or a shared motion of the interface plausible. The run from the start shortened from 38 to 27 consecutive frames under the spatial rule. Breaks in a track mark loss of observational continuity. These records concern a laboratory droplet film. [@rockfission, supplementary video 2]
+
+**Prediction and shuffled donors.** We repeated the held-out prediction for each of the ten transfers in each series and arm. Each round had 48 donors and two recipient wells per donor. Within the same series, arm and round, we also shuffled the donor absorbances 999 times, preserving recipient pairs and refitting each predictor with the held-out donor excluded. The comparison measures how much information the recorded pairing adds after conditioning on the plate and round. The shuffle breaks associations with well position and transfer layout along with the donor assignment. [@vesselect]
+
+| Series | Drift rounds beating mean / median shuffled error | Selection rounds beating mean / median shuffled error |
+|---|---:|---:|
+| FR1 | 8 / 9 | 5 / 8 |
+| FR2 | 7 / 8 | 4 / 7 |
+| FR3 | 9 / 9 | 7 / 8 |
+
+Each entry reports two counts out of ten. Across all 60 comparisons, the recorded donor reduced prediction error relative to the round mean in 40 and relative to the median shuffled-donor error in 49. In 27 comparisons, fewer than 50 of the 999 shuffles equalled or improved on the observed error. These are descriptive counts from linked transfers within three experimental series. Earlier rounds temper the final-round result of five improvements in six comparisons. The advantage over the mean occurred in 24 of 30 drift comparisons and 16 of 30 selection comparisons. Differences in the range of donor absorbances and transfer layout could contribute. Individual vesicle parentage and the quantity of material carried forward remain unresolved.
+
+Three follow-up comparisons would narrow these interpretations. Does subtracting the motion of the nearby interface leave a measurable difference in the two centroid trajectories? Does the donor advantage survive shuffling only among wells with similar plate positions? Across two transfers, does the first donor add predictive information once the intermediate well's absorbance is known? Each can be attempted with the existing movie or transfer maps. The reader and slice questions require independent judgments and specimen data, respectively.
+
+In plain language, two bright spots stayed visible as they moved, and knowing which well supplied a sample often helped predict the next measurement. A shared current could move both spots, and transferred particles could make both wells cloudy. The next comparisons ask how much remains predictable once those simpler explanations are taken into account.
 
 ## Conclusions and material availability
 
