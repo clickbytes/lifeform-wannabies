@@ -1,12 +1,12 @@
 ---
 title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
-date: "1 December 2026"
+date: "2 December 2026"
 lang: en
-version: "0.6.1"
+version: "0.6.2"
 ---
 
-**Project LIFE · version 0.6.1 · research review and detection analysis**
+**Project LIFE · version 0.6.2 · research review and detection analysis**
 
 ## Abstract
 
@@ -475,6 +475,14 @@ For land, we reread the paired images of fixed soil crust in panels 4P and 4Q. B
 For rock, the existing specimen-level comparison identifies the type-2 spheroid of Strelley Pool WF4-1 in the optical view (Fig. 4a) and section maps (Fig. 5). A local file search did not identify the original panels under the specimen name, author, or DOI. The following comparison therefore remains to be scored. Record the outer boundary and interior separately on the optical view, retain orientation and section depth, then reveal the maps and record where each carbon feature follows or crosses a quartz boundary. A reader who has already seen the interpretation should declare that prior knowledge. An independently scored change would show which observation changes the assessment of that structure. The published panels are a selected field, so estimating how often such structures were missed in collections requires a series that includes unselected fields. [@coutant, figs. 4a and 5]
 
 Across the three settings, establishing identity makes persistence testable. Testing heredity adds a further requirement: measurements on identifiable parents and descendants under shared conditions. A present-day date of independent origin would also require evidence about the copying mechanism and the population already present before first detection.
+
+### How closely can a dry location predict a wet one? {#soil-registration}
+
+We manually marked six corresponding bright grain features on the full 750 × 894 pixel JPEG of Fig. 4. Three noncollinear pairs defined an affine transformation from dry panel P to wet panel Q. For the other three dry points, we compared the predicted wet positions against their manually marked centres. The errors were 1.98, 0.89, and 3.05 pixels (median 1.98). Both panels and their published annotations were visible during marking. This is a local check on selected recognizable features in one prepared specimen. The maximum of three errors supplies little information about poorly visible structures or the rest of the field. [@crustwet, fig. 4P–Q]
+
+We also counted bright patches within a dry rectangle spanning x = 35–205 and y = 765–850 pixels in the full figure, and within its transformed polygon in the wet panel. We chose the rectangle during exploration after an initial count inside the landmark triangle yielded no eligible interior patches. A patch comprised at least five adjoining pixels (including diagonal neighbours), each with all RGB channels at least 210 and a channel range of at most 25. Components touching the polygon boundary were recorded separately. For each wet patch we searched within four pixels of the predicted dry-patch centres. This exploratory tolerance was chosen after measuring the three landmark errors.
+
+The dry area contained eight interior patches and two touching the boundary. The wet area contained six interior patches and none touching the boundary. Three wet centres had a unique dry counterpart under the chosen rule, three had none, and zero had multiple or competing matches. Two of the three unique matches coincided with landmarks used for fitting. Two unmatched wet centres at (531.5, 821.8) and (531.6, 826.4) lay beside the manually recognized triangular grain. Thus one visually recognizable feature can yield several disconnected bright patches after thresholding. These counts describe the selected image regions and processing rule. Estimating the recovery of filaments or sheaths requires separate segmentation of those structures and coverage of the original fields. [@crustwet, fig. 4P–Q]
 
 ## Conclusions and material availability
 

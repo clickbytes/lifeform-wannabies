@@ -1,0 +1,15 @@
+{
+  "source": "Li et al., Figure 4P-Q, https://doi.org/10.1016/j.xinn.2025.100947",
+  "asset": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12447652.1/gr4.jpg",
+  "sha256": "12a81985c5103ec3472421dd88d10838d965a5380669824218d090814cf76673",
+  "size_px": [750, 894],
+  "coordinates": "Approximate visual centres, integer pixels (x right, y down) from top left of entire JPEG. P is dry, Q wet. Marks follow visual shape and local neighbours. No inference of mineral composition.",
+  "points": [
+    {"feature":"bright angular patch beside left distance arrow","role":"fit","dry":[59,779],"wet":[431,795]},
+    {"feature":"bright oval on long arrow shaft in right half","role":"fit","dry":[254,773],"wet":[635,778]},
+    {"feature":"large bright grain above smaller bright grain at lower left","role":"fit","dry":[49,840],"wet":[427,860]},
+    {"feature":"narrow upright bright grain in upper interior","role":"check","dry":[118,776],"wet":[494,790]},
+    {"feature":"upright pale triangular grain near centre","role":"check","dry":[151,810],"wet":[530,823]},
+    {"feature":"small bright grain below large lower-left grain","role":"check","dry":[60,860],"wet":[438,882]}
+  ]
+}

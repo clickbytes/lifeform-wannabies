@@ -1,0 +1,1253 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "C-001",
+      "kind": "case",
+      "path": "cases/C-001-nanobes.md",
+      "legacy_identity": "Catalog row 01",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-002",
+      "kind": "case",
+      "path": "cases/C-002-marine-microgels.md",
+      "legacy_identity": "Catalog row 02",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-003",
+      "kind": "case",
+      "path": "cases/C-003-obelisks.md",
+      "legacy_identity": "Catalog row 03",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-004",
+      "kind": "case",
+      "path": "cases/C-004-serpentinites.md",
+      "legacy_identity": "Catalog row 04",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-005",
+      "kind": "case",
+      "path": "cases/C-005-lost-city.md",
+      "legacy_identity": "Catalog row 05",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-006",
+      "kind": "case",
+      "path": "cases/C-006-medical-nanobacteria.md",
+      "legacy_identity": "Catalog row 06",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-007",
+      "kind": "case",
+      "path": "cases/C-007-borgs.md",
+      "legacy_identity": "Catalog row 07",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-008",
+      "kind": "case",
+      "path": "cases/C-008-mineral-biomorphs.md",
+      "legacy_identity": "Catalog row 08",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-009",
+      "kind": "case",
+      "path": "cases/C-009-patescibacteria.md",
+      "legacy_identity": "Catalog row 09",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-010",
+      "kind": "case",
+      "path": "cases/C-010-nanoarchaeum.md",
+      "legacy_identity": "Catalog row 10",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-011",
+      "kind": "case",
+      "path": "cases/C-011-asgard.md",
+      "legacy_identity": "Catalog row 11",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-012",
+      "kind": "case",
+      "path": "cases/C-012-extracellular-vesicles.md",
+      "legacy_identity": "Catalog row 12",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-013",
+      "kind": "case",
+      "path": "cases/C-013-yeast-prions.md",
+      "legacy_identity": "Catalog row 13",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-014",
+      "kind": "case",
+      "path": "cases/C-014-deep-biosphere.md",
+      "legacy_identity": "Catalog row 14",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-015",
+      "kind": "case",
+      "path": "cases/C-015-nuvvuagittuq-apex.md",
+      "legacy_identity": "Catalog row 15",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-016",
+      "kind": "case",
+      "path": "cases/C-016-nuvvuagittuq.md",
+      "legacy_identity": "nuvvuagittuq",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-017",
+      "kind": "case",
+      "path": "cases/C-017-apex.md",
+      "legacy_identity": "apex",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-018",
+      "kind": "case",
+      "path": "cases/C-018-aspidella.md",
+      "legacy_identity": "aspidella",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-019",
+      "kind": "case",
+      "path": "cases/C-019-gunflint-eosphaera.md",
+      "legacy_identity": "gunflint-eosphaera",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-020",
+      "kind": "case",
+      "path": "cases/C-020-wf4-1.md",
+      "legacy_identity": "wf4-1",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "C-021",
+      "kind": "case",
+      "path": "cases/C-021-biological-soil-crust.md",
+      "legacy_identity": "biological-soil-crust",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-shiuestuary",
+      "kind": "source",
+      "path": "sources/shiuestuary.md",
+      "legacy_identity": "shiuestuary",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-lakereche",
+      "kind": "source",
+      "path": "sources/lakereche.md",
+      "legacy_identity": "lakereche",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-kernerriver",
+      "kind": "source",
+      "path": "sources/kernerriver.md",
+      "legacy_identity": "kernerriver",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-faresdry",
+      "kind": "source",
+      "path": "sources/faresdry.md",
+      "legacy_identity": "faresdry",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-rockfission",
+      "kind": "source",
+      "path": "sources/rockfission.md",
+      "legacy_identity": "rockfission",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-raincoac",
+      "kind": "source",
+      "path": "sources/raincoac.md",
+      "legacy_identity": "raincoac",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-gsc24380",
+      "kind": "source",
+      "path": "sources/gsc24380.md",
+      "legacy_identity": "gsc24380",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-archivevol",
+      "kind": "source",
+      "path": "sources/archivevol.md",
+      "legacy_identity": "archivevol",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-crustwet",
+      "kind": "source",
+      "path": "sources/crustwet.md",
+      "legacy_identity": "crustwet",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-jiadrops",
+      "kind": "source",
+      "path": "sources/jiadrops.md",
+      "legacy_identity": "jiadrops",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-dresserland",
+      "kind": "source",
+      "path": "sources/dresserland.md",
+      "legacy_identity": "dresserland",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-chinsecret",
+      "kind": "source",
+      "path": "sources/chinsecret.md",
+      "legacy_identity": "chinsecret",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-barzeev",
+      "kind": "source",
+      "path": "sources/barzeev.md",
+      "legacy_identity": "barzeev",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-alcolombri",
+      "kind": "source",
+      "path": "sources/alcolombri.md",
+      "legacy_identity": "alcolombri",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-coutant",
+      "kind": "source",
+      "path": "sources/coutant.md",
+      "legacy_identity": "coutant",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-omanarch",
+      "kind": "source",
+      "path": "sources/omanarch.md",
+      "legacy_identity": "omanarch",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-uq",
+      "kind": "source",
+      "path": "sources/uq.md",
+      "legacy_identity": "uq",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-uwinsconf",
+      "kind": "source",
+      "path": "sources/uwinsconf.md",
+      "legacy_identity": "uwinsconf",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-martins",
+      "kind": "source",
+      "path": "sources/martins.md",
+      "legacy_identity": "martins",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-formate",
+      "kind": "source",
+      "path": "sources/formate.md",
+      "legacy_identity": "formate",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-diffusion",
+      "kind": "source",
+      "path": "sources/diffusion.md",
+      "legacy_identity": "diffusion",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-uwins",
+      "kind": "source",
+      "path": "sources/uwins.md",
+      "legacy_identity": "uwins",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-chin",
+      "kind": "source",
+      "path": "sources/chin.md",
+      "legacy_identity": "chin",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-obelisk",
+      "kind": "source",
+      "path": "sources/obelisk.md",
+      "legacy_identity": "obelisk",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-lost",
+      "kind": "source",
+      "path": "sources/lost.md",
+      "legacy_identity": "lost",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-borg",
+      "kind": "source",
+      "path": "sources/borg.md",
+      "legacy_identity": "borg",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-luef",
+      "kind": "source",
+      "path": "sources/luef.md",
+      "legacy_identity": "luef",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-vesicles",
+      "kind": "source",
+      "path": "sources/vesicles.md",
+      "legacy_identity": "vesicles",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-lomstein",
+      "kind": "source",
+      "path": "sources/lomstein.md",
+      "legacy_identity": "lomstein",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-papineau",
+      "kind": "source",
+      "path": "sources/papineau.md",
+      "legacy_identity": "papineau",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-sole",
+      "kind": "source",
+      "path": "sources/sole.md",
+      "legacy_identity": "sole",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-brasier02",
+      "kind": "source",
+      "path": "sources/brasier02.md",
+      "legacy_identity": "brasier02",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-brasier15",
+      "kind": "source",
+      "path": "sources/brasier15.md",
+      "legacy_identity": "brasier15",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-tep",
+      "kind": "source",
+      "path": "sources/tep.md",
+      "legacy_identity": "tep",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-csp",
+      "kind": "source",
+      "path": "sources/csp.md",
+      "legacy_identity": "csp",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-theobald",
+      "kind": "source",
+      "path": "sources/theobald.md",
+      "legacy_identity": "theobald",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-shadow",
+      "kind": "source",
+      "path": "sources/shadow.md",
+      "legacy_identity": "shadow",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-zhu",
+      "kind": "source",
+      "path": "sources/zhu.md",
+      "legacy_identity": "zhu",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-verdugo",
+      "kind": "source",
+      "path": "sources/verdugo.md",
+      "legacy_identity": "verdugo",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-sforna",
+      "kind": "source",
+      "path": "sources/sforna.md",
+      "legacy_identity": "sforna",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-nanon",
+      "kind": "source",
+      "path": "sources/nanon.md",
+      "legacy_identity": "nanon",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-garcia",
+      "kind": "source",
+      "path": "sources/garcia.md",
+      "legacy_identity": "garcia",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-huber",
+      "kind": "source",
+      "path": "sources/huber.md",
+      "legacy_identity": "huber",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-asgard",
+      "kind": "source",
+      "path": "sources/asgard.md",
+      "legacy_identity": "asgard",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-prions",
+      "kind": "source",
+      "path": "sources/prions.md",
+      "legacy_identity": "prions",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-morono",
+      "kind": "source",
+      "path": "sources/morono.md",
+      "legacy_identity": "morono",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-kashyap",
+      "kind": "source",
+      "path": "sources/kashyap.md",
+      "legacy_identity": "kashyap",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-dodd",
+      "kind": "source",
+      "path": "sources/dodd.md",
+      "legacy_identity": "dodd",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-mcmahon",
+      "kind": "source",
+      "path": "sources/mcmahon.md",
+      "legacy_identity": "mcmahon",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-schopf93",
+      "kind": "source",
+      "path": "sources/schopf93.md",
+      "legacy_identity": "schopf93",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-schopf18",
+      "kind": "source",
+      "path": "sources/schopf18.md",
+      "legacy_identity": "schopf18",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-gunflint",
+      "kind": "source",
+      "path": "sources/gunflint.md",
+      "legacy_identity": "gunflint",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-botryoid",
+      "kind": "source",
+      "path": "sources/botryoid.md",
+      "legacy_identity": "botryoid",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-aspidella",
+      "kind": "source",
+      "path": "sources/aspidella.md",
+      "legacy_identity": "aspidella",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-gloves",
+      "kind": "source",
+      "path": "sources/gloves.md",
+      "legacy_identity": "gloves",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-pores",
+      "kind": "source",
+      "path": "sources/pores.md",
+      "legacy_identity": "pores",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-springs",
+      "kind": "source",
+      "path": "sources/springs.md",
+      "legacy_identity": "springs",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-micrograd",
+      "kind": "source",
+      "path": "sources/micrograd.md",
+      "legacy_identity": "micrograd",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-uvgel",
+      "kind": "source",
+      "path": "sources/uvgel.md",
+      "legacy_identity": "uvgel",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-lincoln",
+      "kind": "source",
+      "path": "sources/lincoln.md",
+      "legacy_identity": "lincoln",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-kurihara",
+      "kind": "source",
+      "path": "sources/kurihara.md",
+      "legacy_identity": "kurihara",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-cisar",
+      "kind": "source",
+      "path": "sources/cisar.md",
+      "legacy_identity": "cisar",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-boom",
+      "kind": "source",
+      "path": "sources/boom.md",
+      "legacy_identity": "boom",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-oceanrna",
+      "kind": "source",
+      "path": "sources/oceanrna.md",
+      "legacy_identity": "oceanrna",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-borgcore",
+      "kind": "source",
+      "path": "sources/borgcore.md",
+      "legacy_identity": "borgcore",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-borgconvergence",
+      "kind": "source",
+      "path": "sources/borgconvergence.md",
+      "legacy_identity": "borgconvergence",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-tm7",
+      "kind": "source",
+      "path": "sources/tm7.md",
+      "legacy_identity": "tm7",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-carbonsulfur",
+      "kind": "source",
+      "path": "sources/carbonsulfur.md",
+      "legacy_identity": "carbonsulfur",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-nims",
+      "kind": "source",
+      "path": "sources/nims.md",
+      "legacy_identity": "nims",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-moody",
+      "kind": "source",
+      "path": "sources/moody.md",
+      "legacy_identity": "moody",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-jahn",
+      "kind": "source",
+      "path": "sources/jahn.md",
+      "legacy_identity": "jahn",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-muchowska",
+      "kind": "source",
+      "path": "sources/muchowska.md",
+      "legacy_identity": "muchowska",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-vasas",
+      "kind": "source",
+      "path": "sources/vasas.md",
+      "legacy_identity": "vasas",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-segre",
+      "kind": "source",
+      "path": "sources/segre.md",
+      "legacy_identity": "segre",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-passowform",
+      "kind": "source",
+      "path": "sources/passowform.md",
+      "legacy_identity": "passowform",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-arcticgel",
+      "kind": "source",
+      "path": "sources/arcticgel.md",
+      "legacy_identity": "arcticgel",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-taylorc",
+      "kind": "source",
+      "path": "sources/taylorc.md",
+      "legacy_identity": "taylorc",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-vesselect",
+      "kind": "source",
+      "path": "sources/vesselect.md",
+      "legacy_identity": "vesselect",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-vesinherit",
+      "kind": "source",
+      "path": "sources/vesinherit.md",
+      "legacy_identity": "vesinherit",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-mink",
+      "kind": "source",
+      "path": "sources/mink.md",
+      "legacy_identity": "mink",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-epsnano",
+      "kind": "source",
+      "path": "sources/epsnano.md",
+      "legacy_identity": "epsnano",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-romanruins",
+      "kind": "source",
+      "path": "sources/romanruins.md",
+      "legacy_identity": "romanruins",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-heatflow",
+      "kind": "source",
+      "path": "sources/heatflow.md",
+      "legacy_identity": "heatflow",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-vent2d",
+      "kind": "source",
+      "path": "sources/vent2d.md",
+      "legacy_identity": "vent2d",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "SRC-wacey",
+      "kind": "source",
+      "path": "sources/wacey.md",
+      "legacy_identity": "wacey",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-01",
+      "kind": "question",
+      "path": "questions/Q-V03-01.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 1",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-02",
+      "kind": "question",
+      "path": "questions/Q-V03-02.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 2",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-03",
+      "kind": "question",
+      "path": "questions/Q-V03-03.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 3",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-04",
+      "kind": "question",
+      "path": "questions/Q-V03-04.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 4",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-05",
+      "kind": "question",
+      "path": "questions/Q-V03-05.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 5",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-06",
+      "kind": "question",
+      "path": "questions/Q-V03-06.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 6",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-07",
+      "kind": "question",
+      "path": "questions/Q-V03-07.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 7",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-08",
+      "kind": "question",
+      "path": "questions/Q-V03-08.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 8",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-09",
+      "kind": "question",
+      "path": "questions/Q-V03-09.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 9",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-10",
+      "kind": "question",
+      "path": "questions/Q-V03-10.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 10",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-11",
+      "kind": "question",
+      "path": "questions/Q-V03-11.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 11",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-12",
+      "kind": "question",
+      "path": "questions/Q-V03-12.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 12",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-13",
+      "kind": "question",
+      "path": "questions/Q-V03-13.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 13",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-14",
+      "kind": "question",
+      "path": "questions/Q-V03-14.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 14",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-15",
+      "kind": "question",
+      "path": "questions/Q-V03-15.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 15",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-16",
+      "kind": "question",
+      "path": "questions/Q-V03-16.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 16",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-17",
+      "kind": "question",
+      "path": "questions/Q-V03-17.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 17",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-18",
+      "kind": "question",
+      "path": "questions/Q-V03-18.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 18",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-19",
+      "kind": "question",
+      "path": "questions/Q-V03-19.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 19",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V03-20",
+      "kind": "question",
+      "path": "questions/Q-V03-20.md",
+      "legacy_identity": "iterations/plan-v0.3.0.md question 20",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-01",
+      "kind": "question",
+      "path": "questions/Q-V05-01.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 1",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-02",
+      "kind": "question",
+      "path": "questions/Q-V05-02.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 2",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-03",
+      "kind": "question",
+      "path": "questions/Q-V05-03.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 3",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-04",
+      "kind": "question",
+      "path": "questions/Q-V05-04.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 4",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-05",
+      "kind": "question",
+      "path": "questions/Q-V05-05.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 5",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-06",
+      "kind": "question",
+      "path": "questions/Q-V05-06.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 6",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-07",
+      "kind": "question",
+      "path": "questions/Q-V05-07.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 7",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-08",
+      "kind": "question",
+      "path": "questions/Q-V05-08.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 8",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-09",
+      "kind": "question",
+      "path": "questions/Q-V05-09.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 9",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-10",
+      "kind": "question",
+      "path": "questions/Q-V05-10.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 10",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-11",
+      "kind": "question",
+      "path": "questions/Q-V05-11.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 11",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-12",
+      "kind": "question",
+      "path": "questions/Q-V05-12.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 12",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-13",
+      "kind": "question",
+      "path": "questions/Q-V05-13.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 13",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-14",
+      "kind": "question",
+      "path": "questions/Q-V05-14.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 14",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-15",
+      "kind": "question",
+      "path": "questions/Q-V05-15.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 15",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-16",
+      "kind": "question",
+      "path": "questions/Q-V05-16.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 16",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-17",
+      "kind": "question",
+      "path": "questions/Q-V05-17.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 17",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-18",
+      "kind": "question",
+      "path": "questions/Q-V05-18.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 18",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-19",
+      "kind": "question",
+      "path": "questions/Q-V05-19.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 19",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "Q-V05-20",
+      "kind": "question",
+      "path": "questions/Q-V05-20.md",
+      "legacy_identity": "iterations/plan-v0.5.0.md question 20",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-001",
+      "kind": "analysis",
+      "path": "analyses/records/A-001.md",
+      "legacy_identity": "BA3A spectra",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-002",
+      "kind": "analysis",
+      "path": "analyses/records/A-002.md",
+      "legacy_identity": "Vesicle transfers",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-003",
+      "kind": "analysis",
+      "path": "analyses/records/A-003.md",
+      "legacy_identity": "Founding wells",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-004",
+      "kind": "analysis",
+      "path": "analyses/records/A-004.md",
+      "legacy_identity": "Vesicle plot",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-005",
+      "kind": "analysis",
+      "path": "analyses/records/A-005.md",
+      "legacy_identity": "Droplet film",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-006",
+      "kind": "analysis",
+      "path": "analyses/records/A-006.md",
+      "legacy_identity": "Spring DOC bounds",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-007",
+      "kind": "analysis",
+      "path": "analyses/records/A-007.md",
+      "legacy_identity": "Soil crust distance changes",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-008",
+      "kind": "analysis",
+      "path": "analyses/records/A-008.md",
+      "legacy_identity": "Tomography header conversions",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "A-009",
+      "kind": "analysis",
+      "path": "analyses/records/A-009.md",
+      "legacy_identity": "Soil crust landmark registration",
+      "reserved_by": "M01",
+      "state": "reserved"
+    },
+    {
+      "id": "D-0001",
+      "kind": "decision",
+      "path": "decisions/D-0001.md",
+      "legacy_identity": "M01 architecture",
+      "reserved_by": "M01",
+      "state": "created"
+    }
+  ]
+}
