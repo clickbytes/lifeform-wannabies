@@ -1,0 +1,12 @@
+# Files that are hashed or compared byte for byte keep LF line endings on every platform.
+iterations/gel-network/** text eol=lf
+iterations/gel-network/**/*.gz binary
+simulations/microgel-chamber/native/testdata/** text eol=lf
+simulations/microgel-chamber/native/testdata/**/*.gz binary
+simulations/microgel-chamber/model.py text eol=lf
+simulations/microgel-chamber/observation.py text eol=lf
+simulations/microgel-chamber/chen-size.tsv text eol=lf
+simulations/microgel-chamber/accuracy.json text eol=lf
+simulations/microgel-chamber/sweep.tsv text eol=lf
+simulations/STATUS.md text eol=lf
+simulations/RESULTS.md text eol=lf

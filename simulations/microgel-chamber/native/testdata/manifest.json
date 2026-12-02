@@ -1,0 +1,16 @@
+{
+  "reference_sha256": {
+    "model.py": "1813df0efedf6961d064099ea5929b5a2a8eef5a59b0c9b6719c33ab2180feb3",
+    "observation.py": "94f8f6890b7be85b1137db6f0647c730b61ffaaed1ccdd649746c288c210f613",
+    "chen-size.tsv": "852ccb7755ccbefd2b41c1b439bfe6eaf898fe2c960655242784f14f8ec77d17",
+    "accuracy.json": "6cdc14c9e384e5ff3186e0a72b153e02f7c534ee0f53870f9706be4cae21d1e3"
+  },
+  "python": "3.14.7",
+  "full_cases": [
+    "default-seed7",
+    "ion-withdrawal-seed7",
+    "reversed-patches-seed2",
+    "sampled-seed2",
+    "sampled-seed26-passive"
+  ]
+}
