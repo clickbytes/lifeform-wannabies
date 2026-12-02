@@ -3,10 +3,10 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.10"
+version: "0.6.10+working"
 ---
 
-**Project LIFE · version 0.6.10 · research review and detection analysis**
+**Project LIFE · working draft based on version 0.6.10 · research review and detection analysis**
 
 ## Abstract
 
@@ -23,6 +23,8 @@ A direct comparison of river and seawater showed spontaneous aggregation of nati
 At the Von Damm hydrothermal system, fluid compositions indicate abiotic formate production as waters mix beneath the seafloor. Experiments with fatty-acid vesicles have shown compartment growth, division, and partitioning of enclosed RNA. The first case addresses molecular origin; the second permits analysis of a compartment cycle. Both leave open the origin of a trait reproduced in offspring and subject to selection. [@formate; @zhu]
 
 Here, contemporary abiogenesis means **the establishment in an observed natural environment of a new lineage capable of transmitting variable traits without inheriting a working transmission mechanism from a previously living system**. This operational definition identifies an event. It leaves questions about sterile individuals and the exact boundary between chemistry and biology open while allowing intermediate stages to be investigated. Using a polymer produced by an organism has different genealogical implications from inheriting that organism's copying machinery.
+
+For a concrete example, the [chapter on missing evidence](#missing-particle-evidence) follows a hypothetical speck of marine gel through a breakup and asks what measurements would connect a property of that speck to its fragments.
 
 The last universal common ancestor (LUCA) marks shared history among surviving lineages of known cellular organisms. Universal translation machinery and homologous conserved proteins strongly support common descent. Convergent cell shapes poorly explain hierarchical sequence similarities. Sequence choice and modeling assumptions affect the strength of formal tests. Lineages that became extinct without recognizable descendants remain a separate question. The shadow-biosphere hypothesis allows for an undetected biochemistry today. Finding such a lineage would still leave its time of origin to be established. [@theobald; @martins; @shadow]
 
@@ -464,7 +466,7 @@ Which observation links the object at the beginning of a record to the one at it
 |---|---|---|---|
 | Passow, flocculator experiments [@passowform, p. 2] | A sample of seawater filtrate before shear. | Prefiltration used 0.2 µm pores. The operational definition of TEP used retention on a 0.4 µm filter. Concentration was measured again after 24 h. Neither pore size supplies an optical detection threshold for an individual gel. | Methods page reread. The measured difference is between two concentrations. |
 | *Phaeocystis* secretion [@chinsecret; @verdugo, fig. 6] | A secreting cell anchors the identity of the expanding gel. | The reported 30 video fields per second describe time resolution. The minimum visible gel size is unresolved. The record follows expansion. | Previous figure assessment carried forward. |
-| Coastal flow chamber [@barzeev, fig. 2 and video S1] | A particle is visible on entry into the field. | Surface contact can be scored. Its history before entry and detection threshold remain unresolved. | Previous video description carried forward. |
+| Coastal flow chamber [@barzeev, fig. 2 and video S1] | The authors describe already formed particles moving with the water. | The published surface images show attached material. Linking a particular incoming particle to a particular deposit would require a continuous track. | Fig. 2 and the authors' description. Movie S1 remained unavailable for frame-level inspection in the [later audit](#natural-microgel-history). |
 | Filtered seawater incubation [@verdugo] | Successive subsamples represent a population. | Fixation ends each subsample's history. A record of the same location before one gel's appearance is missing. | Previous sampling-method assessment carried forward. |
 | Model sinking particle [@alcolombri, source data] | The supplementary workbook includes particle number, displacement, size, and sinking speed fields. | These variables describe motion of the carrier. Establishing a gel's first appearance would require a time series and a detection limit for material on or around that carrier. | Inspected the worksheet names and field labels in supplementary workbook MOESM11 (11 sheets). |
 
@@ -632,6 +634,31 @@ None of the accessible material in the four study groups followed the same free 
 | Shiu and Lee, river to strait, Figs. 1–3 [@shiuestuary] | Initial filtered sample, not the same viewed volume | Flow-cytometry size series, no identified first boundary | Separate fixed SEM samples at 240 h, not repeat images of one gel |
 
 These are different missing intervals. Time courses quantify assembly in a sample without locating the moment an individual object appears. Single images describe objects after they exist. A surface can be observed before and after attachment without revealing when the arriving gel formed. The inaccessible Movie S1 remains an access gap, not a frame-level negative. The next decisive record would show a fixed, calibrated imaging volume and enough surrounding context to discriminate in-place appearance from entry through the image edge or focal plane, then follow that same boundary to an observed endpoint or an explicit loss of identity. [Detailed evidence with locators and access limits](iterations/v0.6.10/microgel-evidence.tsv) · [Audit protocol](iterations/plan-v0.6.10.md)
+
+## What evidence is still missing for one marine particle? {#missing-particle-evidence}
+
+Imagine two microscope images of seawater. The first shows one speck of gel. The second shows two. The first speck could have broken in two. It could also have drifted out of focus while two others came into view. Both histories fit the pictures. By **one particle** we mean a particular speck we can point to, for example a **marine microgel**, a tiny water-filled network of polymers. Call it A. If the intervening frames show A separating, we can label its fragments A1 and A2 and draw the first branch of a *lineage tree*. If two specks overlap and either one could be A when they separate, the track ends at the last frame where A can still be identified. Reconstructing such paths across successive images is called *single-particle tracking*. [@chin, figs. 1–3; @jaqamantracking]
+
+### Which links would establish a history?
+
+| Question | What the reviewed evidence establishes | What would close the gap? |
+|---|---|---|
+| Where and when did A appear? | Seawater measurements show gels forming across a sample. Other images show a cell releasing gel or water carrying an already formed particle. [@chin; @chinsecret; @barzeev] | Record the same volume before A appears and follow it afterward. Measure what size could have been seen earlier and check for arrival at the edge or from outside the focal plane. |
+| Does A keep a property as its material changes? | In one experiment, gel precursors crossed a membrane. Separate microscopy shows gels on surfaces. The reviewed records leave open how much adhesion a remnant of one gel could supply. [@passowform; @barzeev] | Measure how strongly A sticks before and after material exchange. Estimate the greatest force its remaining old material could account for. |
+| Did A give rise to A1 and A2? | A laboratory film shows a coacervate droplet dividing. Such a film can establish where fragments came from. [@rockfission, supplementary video 2] | Identify the last frame with A intact and follow both fragments. Keep a record of cases where overlap, focus or the edge of the image prevents a decision. |
+| Do the fragments reproduce a distinctive property of A? | FR2 follows transfers between whole wells, each containing many vesicles. Its optical readings describe the contents of a well. They leave the parentage and traits of individual vesicles unresolved. [@vesselect] | Suppose A sticks more strongly than another gel, B. Test whether fragments of A still stick more strongly than fragments of B in the same water after material exchange. Repeat the measurement after a further division. |
+
+“One” specifies which observations belong together. Estimating how often a property passes to descendants requires many independently tracked families. Even a repeatable parent–offspring difference leaves two questions about origin. When did the capacity to reproduce that difference arise? Could a living organism have supplied an already functioning means of transmission? A first sighting dates visibility. Evidence about the particle before that sighting and about the source of its material would help date the change itself. [Scope of the origin claim](#research-question-and-scope-of-inference)
+
+### How do we know it is the same particle? A proposed study {#particle-tracking-study}
+
+A separate methods paper could ask **how often independent observers can tell that a marine aggregate broke apart, and how their accuracy changes as fewer frames are available**. Single-particle tracking already addresses gaps, merging and splitting. The contribution here would be to measure how much of a known history readers can recover from marine-particle recordings under specified viewing conditions. This question can be answered while inheritance remains open. [@jaqamantracking; @songbreakup]
+
+1. **Establish what happened in the full recording.** Identify distinct physical events with frame numbers and use the clearest available sequence to label each. Include confirmed breakups and intact particles that cross paths or briefly overlap. Record ambiguous reference cases separately. Count repeated views of one event once.
+2. **Change what a viewer can see.** From those events prepare shorter clips and versions with frames omitted. Remove captions that reveal the answer. Give independent readers different versions so that nobody sees the same event twice. Ask each reader to choose “broke apart,” “stayed intact,” or “cannot tell.”
+3. **Report where identification succeeds and fails.** For each clip length and frame spacing, report detected breakups out of all confirmed breakups, false breakup calls out of all intact controls, and undecidable calls in each group. Give the numbers of distinct events, recordings and readers. Repeat the comparison on recordings from another experiment before extending the result beyond the pilot.
+
+The public film from Song, Burd and Rau provides a starting point. It shows five panels of diatom aggregates and one sequence of a polystyrene aggregate in laboratory flow. The article reports 205 breakups across the experiment. The number of distinct eligible events and intact controls in the public footage still needs to be established, as does reader accuracy. The proposed study would tell us when we can defensibly say “these pieces came from A.” Whether the pieces also reproduce a property of A requires the later measurements above. [@songbreakup, fig. 5 and supplementary video] [Film inventory and frame ranges](simulations/tracking-recovery/README.md#what-the-public-film-contains)
 
 ## Conclusions and material availability
 
