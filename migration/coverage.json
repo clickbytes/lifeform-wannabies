@@ -1,0 +1,4254 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "ebf1484f0847a20046bb6affab4d188a9f4f2e4e",
+  "units": [
+    {
+      "id": "U-0001",
+      "source_path": "life.md",
+      "locator": "L1-L7",
+      "content_sha256": "798775db32c146ab97b0ca31f497e0c50acf33a876f02e552ccf454a8049f8f5",
+      "unit_type": "metadata",
+      "destinations": [
+        "manuscript/metadata.yaml"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0002",
+      "source_path": "life.md",
+      "locator": "L9",
+      "content_sha256": "cb6aca5145631e64b6aa5c18926aca3e0a04e093164b3b90de5c75d4eb9cb85f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "VERSION"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0003",
+      "source_path": "life.md",
+      "locator": "L11",
+      "content_sha256": "9fa0e2af3230479380a7e06642a61e56c01f21fa6ad42f1099edbab01664ff40",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/01-abstract.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0004",
+      "source_path": "life.md",
+      "locator": "L13",
+      "content_sha256": "c0af5e72680c9320d5e36acefb25c1a699cd5c2302365397d45d2608a018b117",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/01-abstract.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0005",
+      "source_path": "life.md",
+      "locator": "L15",
+      "content_sha256": "53d2b8a4154abcdec13ae0f0bd79854df6584350b30d4451db9bc1e0b799956e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/01-abstract.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0006",
+      "source_path": "life.md",
+      "locator": "L17",
+      "content_sha256": "cc2eb61c9787279e1ca73c02fab434a21b747ae9c438c0ed2c3e139bc3d61b4a",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/01-abstract.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0007",
+      "source_path": "life.md",
+      "locator": "L19",
+      "content_sha256": "dfb01e3d2bfccea884f30b7c35d66be21a3e359ba53c0b3a9dd913377192a2ba",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/01-abstract.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0008",
+      "source_path": "life.md",
+      "locator": "L21",
+      "content_sha256": "e30249433b586d5bf334bb8cb33982f040604c7314d174cf0ca807c1e131b096",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/02-question-and-scope.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0009",
+      "source_path": "life.md",
+      "locator": "L23",
+      "content_sha256": "ce03f8bf91e8198cabadf2acbef25b251c895d893b23b8c4de3a0bdd598272e1",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/02-question-and-scope.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0010",
+      "source_path": "life.md",
+      "locator": "L25",
+      "content_sha256": "6889618c6686fb2768ad6627efa5f8ccf07380a5d36bc5b1b84ae9d377db1e02",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/02-question-and-scope.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0011",
+      "source_path": "life.md",
+      "locator": "L27",
+      "content_sha256": "69c38904d052e68f93dc6be5471b9857d01dc434fb7415c4761bc19ea40acac0",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/02-question-and-scope.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0012",
+      "source_path": "life.md",
+      "locator": "L29",
+      "content_sha256": "6e53d5a3b7f0912c5af784196b876440dedcdfed579bd23164f01181d2592e95",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/03-methods.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0013",
+      "source_path": "life.md",
+      "locator": "L31",
+      "content_sha256": "75f796c419cf9946652fce62024516109944386f00bb92802c4acd1635340187",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/03-methods.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0014",
+      "source_path": "life.md",
+      "locator": "L33",
+      "content_sha256": "9c447c1ba0cde87c18d759a85458222a20339625e6b70bbd7d8a5b6de3cf625f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/03-methods.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0015",
+      "source_path": "life.md",
+      "locator": "L35-L40",
+      "content_sha256": "bd6a9c66a78d6d2c4896956b96fb1fc1f61a7f7dc01b295bec566c7f0c141eb4",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/03-methods.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0016",
+      "source_path": "life.md",
+      "locator": "L42",
+      "content_sha256": "d542065bbe376e597303e62c12300255a7b0609788db7e21ee8bbd66c40d21b5",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/03-methods.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0017",
+      "source_path": "life.md",
+      "locator": "L44",
+      "content_sha256": "6252fd941e9fcc6f20bb8e073ee1de42e34e926cf533b0b86805fffd33c9c0b0",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0018",
+      "source_path": "life.md",
+      "locator": "L46-L62",
+      "content_sha256": "df38e2710d655b107d4d3bd5abef692fc43935a9e716149ef573d5d588a0725b",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "cases/C-001-nanobes.md",
+        "cases/C-002-marine-microgels.md",
+        "cases/C-003-obelisks.md",
+        "cases/C-004-serpentinites.md",
+        "cases/C-005-lost-city.md",
+        "cases/C-006-medical-nanobacteria.md",
+        "cases/C-007-borgs.md",
+        "cases/C-008-mineral-biomorphs.md",
+        "cases/C-009-patescibacteria.md",
+        "cases/C-010-nanoarchaeum.md",
+        "cases/C-011-asgard.md",
+        "cases/C-012-extracellular-vesicles.md",
+        "cases/C-013-yeast-prions.md",
+        "cases/C-014-deep-biosphere.md",
+        "cases/C-015-nuvvuagittuq-apex.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0019",
+      "source_path": "life.md",
+      "locator": "L64",
+      "content_sha256": "8b078005bbdd8d3b35eb79ba1c0d6cf75aa844825e6cd61fc4a35753033fde8d",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0020",
+      "source_path": "life.md",
+      "locator": "L66",
+      "content_sha256": "14feabba66f989a6a4b95179e3c28081c7e586f2c28a0db9f0b38c2920e65d3c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0021",
+      "source_path": "life.md",
+      "locator": "L68",
+      "content_sha256": "65400ed847fe9dd5c9976313e5d6e9ef4dcb4570ee515c38a4a072237c1fcc1b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0022",
+      "source_path": "life.md",
+      "locator": "L70",
+      "content_sha256": "86254d90238c144f0c4fa35a6b06f56b53a94604b8d63fdf4fda4392003d8d62",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0023",
+      "source_path": "life.md",
+      "locator": "L72",
+      "content_sha256": "0603f6d1797204b96c4c19174fe95fd721ade7b47cb78b407dacaa93d81912e3",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0024",
+      "source_path": "life.md",
+      "locator": "L74",
+      "content_sha256": "9e62cd35255ff20f8953f5595ef657912b36d010fa5988bc4bb2183d8085ec9d",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0025",
+      "source_path": "life.md",
+      "locator": "L76",
+      "content_sha256": "b8c73124156d02868fe50458e47bc39ad88d82de311b621808e9de361a4e9d39",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0026",
+      "source_path": "life.md",
+      "locator": "L78",
+      "content_sha256": "cc5e560109000963312d1246b87d71a9d097c9dd5682bf0a4cc77f818662d408",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0027",
+      "source_path": "life.md",
+      "locator": "L80",
+      "content_sha256": "2a03c64d2b2f8ef435e9d0dbcd63bd0c29072449593398e72cf62369495bf083",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0028",
+      "source_path": "life.md",
+      "locator": "L82",
+      "content_sha256": "88ab4beeaa3bd1dc3637b9ff3c8329f21113cc27557bcd427367de235846db12",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0029",
+      "source_path": "life.md",
+      "locator": "L84",
+      "content_sha256": "1939ff9f2825cb8a385fc424a3fd1b8b03a5e61ba0a75f2343a4fcd8e2fe6cee",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0030",
+      "source_path": "life.md",
+      "locator": "L86",
+      "content_sha256": "f0ef71e863adbedb63c528036dd9f628897984a6e960ede38207e8f8f94dd431",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0031",
+      "source_path": "life.md",
+      "locator": "L88",
+      "content_sha256": "726c36b16a7cb0929776014c36bafbba027546f1e77bbb4212b78a43e1d672ad",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0032",
+      "source_path": "life.md",
+      "locator": "L90",
+      "content_sha256": "90b71df4438585ef5d619ec1b9b4eff7d5f26b28bba78c01c9182c3203b56528",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0033",
+      "source_path": "life.md",
+      "locator": "L92",
+      "content_sha256": "b1a9fbf329ca27bb05f468b5e086dc7a2ec2699042ad87cc3d21caf6ea4923d3",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0034",
+      "source_path": "life.md",
+      "locator": "L94",
+      "content_sha256": "fe91e6468900bc78a4338b46f24bdff407ef3c8c33368baa606f4867438bf79e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0035",
+      "source_path": "life.md",
+      "locator": "L96",
+      "content_sha256": "640990a3b27fb5a22b04221ee4e6e4c16c071164866654997bf920f441a7c612",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0036",
+      "source_path": "life.md",
+      "locator": "L98",
+      "content_sha256": "cb557145dad563f966bbb6b9db98a76cef27ef9806e20305196d6645513d5b8a",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0037",
+      "source_path": "life.md",
+      "locator": "L100",
+      "content_sha256": "0ca3578ee1dd89d10f9b446c7c2867f556fcb713649ab1947fcb5eeac4c1cc83",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0038",
+      "source_path": "life.md",
+      "locator": "L102",
+      "content_sha256": "c3fe30280bd4a0872fb5294d97fa3e780e6f6a5d312d0e56f67b5112eb3747a7",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0039",
+      "source_path": "life.md",
+      "locator": "L104",
+      "content_sha256": "a4ab32c358a7547a12a89c2917418bac3b83ab8f2b5fa762aa532e3623bd1877",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/04-catalog.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0040",
+      "source_path": "life.md",
+      "locator": "L106",
+      "content_sha256": "cbbcda05489f575faaf7efa2d11911be80e2c4f12f2b65c4e1d187626c7639af",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0041",
+      "source_path": "life.md",
+      "locator": "L108",
+      "content_sha256": "35f820311a761a90ea9742e2fafc29b17b31bec6662f4f1e630310649938b031",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0042",
+      "source_path": "life.md",
+      "locator": "L110",
+      "content_sha256": "c307e24cc319da39ccb889cc1e1e3a8bca94088a66a3de21a618578dff28a350",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0043",
+      "source_path": "life.md",
+      "locator": "L112",
+      "content_sha256": "581e4c8e617a34b7759bb42802b796da9ca45a84d6c12bba2f7e80033195d3f6",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0044",
+      "source_path": "life.md",
+      "locator": "L114",
+      "content_sha256": "077c8bcb6e6fab110cf10f02b2e908cc5c25fe1d9c549b830db6b996e01c0c35",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0045",
+      "source_path": "life.md",
+      "locator": "L116-L120",
+      "content_sha256": "45a45e3a203e5a05c53d7a7df63a02eb9d346f33989c29067efaefa63eb04621",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0046",
+      "source_path": "life.md",
+      "locator": "L122",
+      "content_sha256": "27580bf8e0116a6919ba4db778ff4ce181cfa3bdeccca7d34f4be6e0e25eaedb",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/04-catalog.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0047",
+      "source_path": "life.md",
+      "locator": "L124",
+      "content_sha256": "b9876262371ac3a447b26a6799f6e2a56044f40c6e58036b2bed97f281056969",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0048",
+      "source_path": "life.md",
+      "locator": "L126",
+      "content_sha256": "eee4d0a5ca33e5efbbef8a1abfd36fc8b6e1cb8cdf9d24e48973d862344e24b9",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0049",
+      "source_path": "life.md",
+      "locator": "L128",
+      "content_sha256": "73230cc3c3ea1f6174dbbe2f88cf146ce26a3a6aaa0ab685fa3f2b19268778c6",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0050",
+      "source_path": "life.md",
+      "locator": "L130",
+      "content_sha256": "e64bfe587e24f77697eaa1b95971e20d6aa14c918c9f58ced0f0c0caf2a0f683",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0051",
+      "source_path": "life.md",
+      "locator": "L132",
+      "content_sha256": "fc4481f69bfcf5d856c6d05772a4fe75ba64c11445fe0529b5aa8dd53c7bd7ec",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0052",
+      "source_path": "life.md",
+      "locator": "L134",
+      "content_sha256": "c386e9d88605a870de22625bce890d39131305a4f9b7ae4c874f17b9f73a5acc",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0053",
+      "source_path": "life.md",
+      "locator": "L136",
+      "content_sha256": "cd0036916452e249f2446da41d0bb6bf6722929e3d908cd7b8dcdc4e5e767b2c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0054",
+      "source_path": "life.md",
+      "locator": "L138",
+      "content_sha256": "42bf512c31c1c2fa40da245aca1d02b28200799b77eb171295abc813fd15b958",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0055",
+      "source_path": "life.md",
+      "locator": "L140",
+      "content_sha256": "b210e2363cfa155536bdfea275f060bc3b9fceda54e5350c4e7d54c93b37562d",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0056",
+      "source_path": "life.md",
+      "locator": "L142",
+      "content_sha256": "a9c6885e5bf48a6b55b2f953c9f50d7856fab9c568862b5e50010652b1522048",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0057",
+      "source_path": "life.md",
+      "locator": "L144",
+      "content_sha256": "1e0a3262f26a167a09579420324e37de8393e07fbe97eabd23395bd33573b1e8",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0058",
+      "source_path": "life.md",
+      "locator": "L146",
+      "content_sha256": "1c98f9e8634588ef7737dd2aba4fc9e85b198dd30029c0f9d596abc6fff81550",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0059",
+      "source_path": "life.md",
+      "locator": "L148",
+      "content_sha256": "601a4a65a466f898eb2b8e7764771b61f87c5fd0f3ca5895bee414ab83da8865",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0060",
+      "source_path": "life.md",
+      "locator": "L150",
+      "content_sha256": "9ccf0a48a5de8a19c34370fff57760632d55b202567f0d17cc87c3516a4713d5",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0061",
+      "source_path": "life.md",
+      "locator": "L152",
+      "content_sha256": "f47ca87e4ff823a9581f8d42c8aefd78420a9dc3e9ab3db9c5d093701c666516",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0062",
+      "source_path": "life.md",
+      "locator": "L154",
+      "content_sha256": "d54665a55f931c328ae3acba7a63da2ee5ec74997f4ef958b73d8488c0dac2f3",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0063",
+      "source_path": "life.md",
+      "locator": "L156",
+      "content_sha256": "73ec7f167ab71f9e0f412134e0f77638c9c1af0eb8947be229cb8a6f6377b033",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0064",
+      "source_path": "life.md",
+      "locator": "L158",
+      "content_sha256": "fca0d27bc8a200fd3e728b9b8931a88975c77211accfaa152c44396686867ef4",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0065",
+      "source_path": "life.md",
+      "locator": "L160",
+      "content_sha256": "0833d81709385becfe39df23445e341453cec5601bd09c09c3f9c7a4d1ebcf32",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0066",
+      "source_path": "life.md",
+      "locator": "L162",
+      "content_sha256": "e48bce3c7222d867e11bbd5baf791cad4783339dd451f114fe2d4bc26f5b2335",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/05-fossils.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0067",
+      "source_path": "life.md",
+      "locator": "L164",
+      "content_sha256": "f49a6caf7cc5accfa12ef59104d9adde3d55349178148f8b650e8257ea6a4bb3",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0068",
+      "source_path": "life.md",
+      "locator": "L166",
+      "content_sha256": "112fa5314411f6dc493e3e3e40b75dcd1e12ceeb7505c0518e5fffcad760c118",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/05-fossils.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0069",
+      "source_path": "life.md",
+      "locator": "L168",
+      "content_sha256": "e46ce136dca6c13e52a09f6e178d96b1982e6adc92dc2635517d4ce7c5c69f03",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0070",
+      "source_path": "life.md",
+      "locator": "L170",
+      "content_sha256": "179976c277650c3f9033ca3877382fd3893e6a687b9c9520adcb87ff95c7f527",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0071",
+      "source_path": "life.md",
+      "locator": "L172",
+      "content_sha256": "605cfb0d9ddc2d55f54e0b5fc61d589ef376a53951f9352732ca8700861fa38e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0072",
+      "source_path": "life.md",
+      "locator": "L174",
+      "content_sha256": "13c58d94ab416dced702853a255595bae2cc02f249d7482eebf5ff3f3d8af684",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0073",
+      "source_path": "life.md",
+      "locator": "L176",
+      "content_sha256": "22af8eea70f8f4bc74a3640278b1b0fcb7939c29f9c8821381604b62cc7378ac",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0074",
+      "source_path": "life.md",
+      "locator": "L178",
+      "content_sha256": "08af224256368e0faa7bff3df3bc17595816ae6f7379529a9ab808d7f0ca6796",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0075",
+      "source_path": "life.md",
+      "locator": "L180",
+      "content_sha256": "72607e83d3c3347da1bc98e1993223e6d05b651c5ec98543cfa3b3bf064dde27",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0076",
+      "source_path": "life.md",
+      "locator": "L182",
+      "content_sha256": "e4867a3544683687b11a72764967c9fd91864bc2b0aa5ffcfa0758a37e799da4",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/06-detection-model.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0077",
+      "source_path": "life.md",
+      "locator": "L184",
+      "content_sha256": "a61e14edab1a2c4ae24f23f80541d634a675204feb4e207c5b028351b97be41c",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/07-connections.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0078",
+      "source_path": "life.md",
+      "locator": "L186",
+      "content_sha256": "6b99059dda892ea2f2830c14c201e7986a97396af5738f0763d751031531db5e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/07-connections.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0079",
+      "source_path": "life.md",
+      "locator": "L188-L196",
+      "content_sha256": "6a1093ead24a01b609e2125b8112af5f00f6e6ec4b4d3deeafa8f8c44eb92b19",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/07-connections.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0080",
+      "source_path": "life.md",
+      "locator": "L198",
+      "content_sha256": "d5835282452fde3fbc5a5dd762d708f4ad778fe33bddb58a0eee1d1d5b8a8815",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/07-connections.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0081",
+      "source_path": "life.md",
+      "locator": "L200",
+      "content_sha256": "ffaea02bc106fd3456f341f50a43cf61a21b11057cddc7d7bfc05cff9001f0c8",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/07-connections.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0082",
+      "source_path": "life.md",
+      "locator": "L202",
+      "content_sha256": "b5787128a1cbe60bcb8011c6b45a14d13efd9016fafecb63dc7f7249f422c1a6",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0083",
+      "source_path": "life.md",
+      "locator": "L204",
+      "content_sha256": "cd7152bea71f7aaf27568a4ef8d686726d46ebbde9f125e972460ee6aedee6b0",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0084",
+      "source_path": "life.md",
+      "locator": "L206",
+      "content_sha256": "1edbbce4a0abc0232cb2b95801d3b654de891fc34aaec66306593d25cd7c0ad5",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0085",
+      "source_path": "life.md",
+      "locator": "L208",
+      "content_sha256": "15989a94d008cc884d54313cc120c9a3084b1dac234f331003d94b1cd499ed63",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-01.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0086",
+      "source_path": "life.md",
+      "locator": "L210",
+      "content_sha256": "02d804387daa89ccc3e4a8fab7cf672ff78f82fbf1aae1e541bc0b286e312ea4",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-02.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0087",
+      "source_path": "life.md",
+      "locator": "L212",
+      "content_sha256": "27532cd2d91132333d28fc6e682c330aebb993b91d01e040b9d2c0979532e2d8",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-03.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0088",
+      "source_path": "life.md",
+      "locator": "L214-L219",
+      "content_sha256": "5b8b914420bfd92c681605d438b2d8c5f3e1e1975a9074039f22efed901bd339",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-03.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0089",
+      "source_path": "life.md",
+      "locator": "L221",
+      "content_sha256": "d9964f18e80851f1022bff73815d0d2dd2850a3a3a5063670c5a9840e856ace0",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-03.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0090",
+      "source_path": "life.md",
+      "locator": "L223",
+      "content_sha256": "40e08a5e5b890937d00749cdcd3b6aa53a423a6cd9887b0c9ce674e652a10306",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0091",
+      "source_path": "life.md",
+      "locator": "L225",
+      "content_sha256": "22d838b70288830d81791efb0415f2a5de6b4d99b20c52764df28e36efff6a5b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-05.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0092",
+      "source_path": "life.md",
+      "locator": "L227",
+      "content_sha256": "ab5f35d93fc1da98e18d5e527dfc2a78c00e1d23218bbbebaa593ca259f92389",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-06.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0093",
+      "source_path": "life.md",
+      "locator": "L229",
+      "content_sha256": "6aa5e74a03425443d07e554bd69b3c90653f19852926b5956dd9c2cc9388fae1",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-07.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0094",
+      "source_path": "life.md",
+      "locator": "L231",
+      "content_sha256": "ac13964d715bcab398196c1e88c3e77f29b40fa8a537dce7b33c705bb7a9dfeb",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-08.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0095",
+      "source_path": "life.md",
+      "locator": "L233",
+      "content_sha256": "f61e66536a06fac8678164b710c0778d67c30d448b7b0a3b82e6ecf8cfa61fd0",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0096",
+      "source_path": "life.md",
+      "locator": "L235",
+      "content_sha256": "e3fb8bf9e6678d1616111628b5bed4240494b39b03936c1555965291c8d3931a",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-09.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0097",
+      "source_path": "life.md",
+      "locator": "L237-L242",
+      "content_sha256": "7be6045311ae9f9d1eeba2602f769cf20ee9b02749001a6d9d77bbfb82947037",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-09.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0098",
+      "source_path": "life.md",
+      "locator": "L244",
+      "content_sha256": "086ff25ec79847ff7eb451b15e6ccea17f4af5c983ef27ba622a51fda49ceebd",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-09.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0099",
+      "source_path": "life.md",
+      "locator": "L246",
+      "content_sha256": "2e794ea13731ed70d6cb489220f804f4bf438b37f04c4ffd3aab192a8ccd7048",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-09.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0100",
+      "source_path": "life.md",
+      "locator": "L248",
+      "content_sha256": "dea3f1aadc15f26269d78dbea1fb4dda3eb3964fd0e05e919d1a8ef3ff227116",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-09.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0101",
+      "source_path": "life.md",
+      "locator": "L250",
+      "content_sha256": "b2ddb4f269f932907e178baa8e3ceef9f6a4551b9ba78b2ff95d003571f89e20",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-10.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0102",
+      "source_path": "life.md",
+      "locator": "L252",
+      "content_sha256": "22eb8006e4738d236d9608f8b9e49c09fc5de3b6eeaa85b5848515699a720d0b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-11.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0103",
+      "source_path": "life.md",
+      "locator": "L254",
+      "content_sha256": "739281cb1c8a35ff35caf1d34cd79c39ea736eb47d3db9b662623ab608bb858f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-12.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0104",
+      "source_path": "life.md",
+      "locator": "L256",
+      "content_sha256": "227de942354519d7c5677f34f2b85e07994dada2db0397c63497bc2e12903f6c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-13.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0105",
+      "source_path": "life.md",
+      "locator": "L258",
+      "content_sha256": "f1f27d1aa559af0ed335d80807582e5d5f2bbaeac727e985c58808edc3425879",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-14.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0106",
+      "source_path": "life.md",
+      "locator": "L260",
+      "content_sha256": "afdb1b07548dbf46ffe2ad366c2e8a8f1f61b82a27e3b5ba45ec5421582ca494",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-15.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0107",
+      "source_path": "life.md",
+      "locator": "L262",
+      "content_sha256": "1864b5ba9c4d5f6a25f4ef490a47852240f0b44fda59d97d8687fb43410ea860",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0108",
+      "source_path": "life.md",
+      "locator": "L264",
+      "content_sha256": "02d5aa16df2c191101aaddb0ebecfd4164639eeafbbb7ce694c4c473ce9efce7",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-16.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0109",
+      "source_path": "life.md",
+      "locator": "L266-L269",
+      "content_sha256": "88f1654b87a7db4d78d5f28b61082219439a851160b29a8062164c386af97030",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-16.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0110",
+      "source_path": "life.md",
+      "locator": "L271",
+      "content_sha256": "5b918b9ad2a94dcb2929d9a9a28bfe16cf70e8a82c50534a2540fbe77e52bbae",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-16.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0111",
+      "source_path": "life.md",
+      "locator": "L273",
+      "content_sha256": "307ecf10d9bbd7fe7a836e8389af9ab2b4f86b97dae22eb1f054242886b9f591",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0112",
+      "source_path": "life.md",
+      "locator": "L275",
+      "content_sha256": "516466675f9fc5c37bdc0f6118213f1fa58434b2634738e7b9ad9a34fd0f4c07",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0113",
+      "source_path": "life.md",
+      "locator": "L277",
+      "content_sha256": "0d298c84889c3389b1bea940fcc64e7a0ab778e7bbb2b5d877ef9b8d733a740c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-18.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0114",
+      "source_path": "life.md",
+      "locator": "L279",
+      "content_sha256": "4ccf0638273c998b546451abede14a1cf9ec1be72aba9f0b463ceccbd05e4b95",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-19.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0115",
+      "source_path": "life.md",
+      "locator": "L281",
+      "content_sha256": "823695764ed616788a2cd5e4796195a017b32b87fb3a567161c7a5f822d277d1",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/08-audit-v03.md",
+        "questions/Q-V03-20.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0116",
+      "source_path": "life.md",
+      "locator": "L283",
+      "content_sha256": "5cb19ff158d5c9480531d3ed2e7ce5df82a37059c231429bc68ef35d2fdeac21",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0117",
+      "source_path": "life.md",
+      "locator": "L285",
+      "content_sha256": "16532f515b7c71a46a8d3b25aaf92982ae51b74ae17e3b833036344b925b8932",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0118",
+      "source_path": "life.md",
+      "locator": "L287",
+      "content_sha256": "d88c3b9383cf6d02b25887909f635d5d19a36e42dc8503452f70331cfd7ffd86",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0119",
+      "source_path": "life.md",
+      "locator": "L289-L294",
+      "content_sha256": "50909b700dbbb1f41116a511d651fc4b9800b5648768a9ba90a6ca3946e269bf",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0120",
+      "source_path": "life.md",
+      "locator": "L296",
+      "content_sha256": "61f32ec719be2bb4826225b29062204a84a392be2905a08541576b7c243ba58d",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0121",
+      "source_path": "life.md",
+      "locator": "L298",
+      "content_sha256": "b7117c0ab1e72d4ce5ff1960221c1e429d5cbdc08cc476b320032f1d46e90c60",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0122",
+      "source_path": "life.md",
+      "locator": "L300",
+      "content_sha256": "64adc866d76c03651d7fa8ff9c7f07c3a90fe67547c0c18dbb2c7cf166b25c3d",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0123",
+      "source_path": "life.md",
+      "locator": "L302",
+      "content_sha256": "6ea8af118157e09ce358155077ebdc43a15d11b8f2cd375f49197117e136048b",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0124",
+      "source_path": "life.md",
+      "locator": "L304",
+      "content_sha256": "1754e81493477f5c569c309c09f6f79aeb977b27b5ec027a1ab17d8fdec30d1e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0125",
+      "source_path": "life.md",
+      "locator": "L306",
+      "content_sha256": "b52ee8134bfd112399f7eeb9dde7e1bbb6dde689fe753bdec5f5c16b1eebb898",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0126",
+      "source_path": "life.md",
+      "locator": "L308-L312",
+      "content_sha256": "96c3cac59e8964c81371203b02ca4c900cb2a9d3bb78ed5915f2a42f05825bba",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0127",
+      "source_path": "life.md",
+      "locator": "L314",
+      "content_sha256": "ae2c96c5d085fe8065932c06eafc176fe992f129b3a4c3d27b269cbb7033f307",
+      "unit_type": "figure",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "figures/turbidity-fr.png",
+        "analyses/records/A-004.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0128",
+      "source_path": "life.md",
+      "locator": "L316",
+      "content_sha256": "1e2573958656ba1d50e98662787915a9653ac8779b501b64786ec35d722545db",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0129",
+      "source_path": "life.md",
+      "locator": "L318",
+      "content_sha256": "3d59dcf74dc5b32759de6538be1b26c02b4bba5f2f777dae03f4dd00c2c55499",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0130",
+      "source_path": "life.md",
+      "locator": "L320",
+      "content_sha256": "74e80ce8e50c348d8f10aa22b0ac5f587c5013dfa9d56cf33b6d05234ba9649c",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0131",
+      "source_path": "life.md",
+      "locator": "L322",
+      "content_sha256": "f2d4278895916d13a3e0f3b9740235f2aa29daf149bd009b09c2cf90de428707",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0132",
+      "source_path": "life.md",
+      "locator": "L324",
+      "content_sha256": "002d8c609b7196257066380a3e84a2be457d08018a7c9535bfde0dd1300f0a29",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0133",
+      "source_path": "life.md",
+      "locator": "L326-L332",
+      "content_sha256": "1fe8a434073fced676088513ed0a6992790bfe5383c4b6ad067a674a2f48ffd1",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0134",
+      "source_path": "life.md",
+      "locator": "L334",
+      "content_sha256": "e049f589ada1e02fb16e820bf3de6a2cabfd716bb29005d4619f3bd3d845c1c5",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0135",
+      "source_path": "life.md",
+      "locator": "L336",
+      "content_sha256": "ac0397332a10c6436c03d5d5966cfe25a0bc412f2723ce14c73970089145de72",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0136",
+      "source_path": "life.md",
+      "locator": "L338",
+      "content_sha256": "ef5b4555fee4ae4cdc231b7056a2416f6e2e7e5af3b0ca501a2967d7dbebf8ad",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0137",
+      "source_path": "life.md",
+      "locator": "L340",
+      "content_sha256": "03cd0a5f127ffa5769e6092235e81694f51a92c6a80d8cbf37a7de1910d3b07d",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "cases/C-024-ba3a-borehole.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0138",
+      "source_path": "life.md",
+      "locator": "L342",
+      "content_sha256": "821054dd09c83b79a913966601dd23f1a2fbf6ba3b0dd9b7057880595c62d301",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0139",
+      "source_path": "life.md",
+      "locator": "L344",
+      "content_sha256": "49a3ccb52c34df5faf0405d3309e4dda4b854940705347af6499f158e588f70f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0140",
+      "source_path": "life.md",
+      "locator": "L346",
+      "content_sha256": "0a934c36a1d620b899cda5a9e39d04d528ebb54b60fa0fa1d9c797aa85f73db5",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0141",
+      "source_path": "life.md",
+      "locator": "L348",
+      "content_sha256": "a894add60f49fc78a98c484c810cabea8c260b35ebf493b4a9ddfad8eca10a36",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0142",
+      "source_path": "life.md",
+      "locator": "L350",
+      "content_sha256": "cd547f103911b6330187dc0df08b47d9365b424d080cf337435e001dfb243194",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0143",
+      "source_path": "life.md",
+      "locator": "L352",
+      "content_sha256": "0840dca60588eb84aa63ea9e83b7375d85b173b66a4fd39343309dd5846bfc5b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0144",
+      "source_path": "life.md",
+      "locator": "L354",
+      "content_sha256": "18bea76ad581396b3d13b09ae896d59d8957d1a2df0fcdd4637e3b0d55f2ecab",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0145",
+      "source_path": "life.md",
+      "locator": "L356",
+      "content_sha256": "2e293514cd752c6113435263ad82705ec45c57c1efdd572e28a8c7665337fda7",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/09-measurements-v04.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0146",
+      "source_path": "life.md",
+      "locator": "L358",
+      "content_sha256": "e787e8da8758273c7d3227c3ce38dd5deaa41faa384b98d955b999e0f5d3bd7d",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0147",
+      "source_path": "life.md",
+      "locator": "L360",
+      "content_sha256": "59b6b0dd6287250d85bd03c02ffc22839bfb4934ba4f5042cef6828e158db71f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0148",
+      "source_path": "life.md",
+      "locator": "L362",
+      "content_sha256": "6883f3b7682471e9a911960cdb38d9726055efd956ac0a9ac93034a5ee9534f3",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0149",
+      "source_path": "life.md",
+      "locator": "L364",
+      "content_sha256": "6cbfef21fd6bc0d3b256091fccc67b725fa1d08549f01f611814656c3bf79c7e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-01.md",
+        "cases/C-022-yellowstone-spring-samples.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0150",
+      "source_path": "life.md",
+      "locator": "L366-L369",
+      "content_sha256": "fba2636ee914d0e5262eaa294e1ea0fdf94d45f5a1db24fc2ea09082e8a008fd",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-01.md",
+        "cases/C-022-yellowstone-spring-samples.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0151",
+      "source_path": "life.md",
+      "locator": "L371",
+      "content_sha256": "bb653e8771887e48e2e20e74dd705370ea7717da4e9326923e2ce88ecc29ed94",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-01.md",
+        "cases/C-022-yellowstone-spring-samples.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0152",
+      "source_path": "life.md",
+      "locator": "L373",
+      "content_sha256": "68fcc0ae618770cacb70b064bbe3e121de65ce6f581771d4c67d84dd555bf41c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-02.md",
+        "cases/C-029-jia-dry-down.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0153",
+      "source_path": "life.md",
+      "locator": "L375",
+      "content_sha256": "27f1709e43dbf8971e5382d2cf9a55f920345979e218584c8bf25e9369390538",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-03.md",
+        "cases/C-030-ianeselli-pore-arrival.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0154",
+      "source_path": "life.md",
+      "locator": "L377",
+      "content_sha256": "5fa71f2f2e9f0b4f066eaf8b6f96c69b9094ab92a92ed34eaf92da0daefa6b48",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-04.md",
+        "cases/C-021-biological-soil-crust.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0155",
+      "source_path": "life.md",
+      "locator": "L379-L384",
+      "content_sha256": "dcccec0c7084760802bf2bfadbabff662b1ae3e1a735cdc914c1e57d9a9550cf",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-04.md",
+        "cases/C-021-biological-soil-crust.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0156",
+      "source_path": "life.md",
+      "locator": "L386",
+      "content_sha256": "dfa8eff749580efe7be52c0619e929d3be3d52fbbeb60a15fc2fd2141f9b070e",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-04.md",
+        "cases/C-021-biological-soil-crust.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0157",
+      "source_path": "life.md",
+      "locator": "L388",
+      "content_sha256": "05dcfcab591ec12c74ed899a8b91ce42f3c01ef84c04f49fc75af4474a599772",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-05.md",
+        "cases/C-021-biological-soil-crust.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0158",
+      "source_path": "life.md",
+      "locator": "L390",
+      "content_sha256": "a9c73ac0afa5511d46b0398d80de41681abb44fa3c82aebf2009cf5378d45a86",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-05.md",
+        "cases/C-021-biological-soil-crust.md",
+        "cases/C-031-kerner-river-gels.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0159",
+      "source_path": "life.md",
+      "locator": "L392",
+      "content_sha256": "0dd11bc297615ff684ec827e507815baf22335850934d996402a10653d9efbbb",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0160",
+      "source_path": "life.md",
+      "locator": "L394",
+      "content_sha256": "733f2e9c304f6706c5dfed6664bd0b212eea29a794cca224e6744f71734a8e86",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-06.md",
+        "cases/C-028-agrawal-rainwater-assay.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0161",
+      "source_path": "life.md",
+      "locator": "L396",
+      "content_sha256": "4152e91ccb79409e8a12b8d6e7c14be3627425e0ff378f58c4c67fc0d0494c4c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-07.md",
+        "cases/C-027-fares-dry-wet-assay.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0162",
+      "source_path": "life.md",
+      "locator": "L398",
+      "content_sha256": "5a99bf64bfa093c9913337397a4eb1e201857ba0ea7312b974d4a89f9def1f43",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-08.md",
+        "cases/C-027-fares-dry-wet-assay.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0163",
+      "source_path": "life.md",
+      "locator": "L400",
+      "content_sha256": "cbc88d18bb6d03ec1d57d2ea69452ac71c0a340ad5bd1de94b794b570d207940",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-09.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0164",
+      "source_path": "life.md",
+      "locator": "L402",
+      "content_sha256": "8805dc037d3e1af5b5595321bb5bb869029c2a6f67020667e531beef47a59fbf",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-10.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0165",
+      "source_path": "life.md",
+      "locator": "L404",
+      "content_sha256": "e25d2379922c61bcb79e09d8f707d39b6e20454192c0fde88eb655d543691c0c",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0166",
+      "source_path": "life.md",
+      "locator": "L406",
+      "content_sha256": "772e99c9693ace54a656b70e51da2c5e3f47a5f5b84397e1833b3527631b1e3c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-11.md",
+        "cases/C-026-ianeselli-droplet-film.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0167",
+      "source_path": "life.md",
+      "locator": "L408",
+      "content_sha256": "1150bca9df517d16ee9778b2b7968c6a35308b3a059e13367161aeb0522e95db",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-12.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0168",
+      "source_path": "life.md",
+      "locator": "L410",
+      "content_sha256": "1b167e23cee2a4fb7c58829c8c3cadf6b1dc53c2a83adf17a4f6cab47dd3221b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-13.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0169",
+      "source_path": "life.md",
+      "locator": "L412-L419",
+      "content_sha256": "29867d5bf3ef3a4b3c8407e010a09ca40e267aa14ad3971492b0af03ee1e8700",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-13.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0170",
+      "source_path": "life.md",
+      "locator": "L421",
+      "content_sha256": "02ad44904759257a1f97f691fd53535ee5b9ac79ea34932f0165f2f3b22cbc8b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-14.md",
+        "cases/C-025-vesicle-population-transfers.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0171",
+      "source_path": "life.md",
+      "locator": "L423",
+      "content_sha256": "beadef9807737f4e479ed11a5e6d1e96a89ef6f34279035678b778263ebaa4e5",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-15.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0172",
+      "source_path": "life.md",
+      "locator": "L425",
+      "content_sha256": "2bd286243d5f08327d7b8b920f276b21912f0dfea5ef54b49af2fd5b8e5d57a9",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0173",
+      "source_path": "life.md",
+      "locator": "L427",
+      "content_sha256": "e6c3c18c30cd512f79be2bf02bcd005d9db3b50d9998b10bd54bbeb456452848",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-16.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0174",
+      "source_path": "life.md",
+      "locator": "L429",
+      "content_sha256": "aa3504bc325313341f2cbf102557fca6db1a354275e933805726ba0352252a33",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0175",
+      "source_path": "life.md",
+      "locator": "L431",
+      "content_sha256": "e9945d62a6a427b53e2bd7491f242daf709d46cec3ddf388bbb60153a2a8052f",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0176",
+      "source_path": "life.md",
+      "locator": "L433-L437",
+      "content_sha256": "17ede223d6bfbb287bb3a05fea2fc8d7e26d7a791789432e2b9b9ba5232db9a9",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0177",
+      "source_path": "life.md",
+      "locator": "L439",
+      "content_sha256": "6ed7efbbe05c6969abb4eeafcad7976579b412160802cfe6017d10ed34d10785",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-17.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0178",
+      "source_path": "life.md",
+      "locator": "L441",
+      "content_sha256": "582f17986677e7b3efb1d7a91577b75e74c3c439b8e003753295391731952faa",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-18.md",
+        "cases/C-026-ianeselli-droplet-film.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0179",
+      "source_path": "life.md",
+      "locator": "L443-L449",
+      "content_sha256": "2b5565a911e68bae241b01585d09657c2eb2d3cc3c83516fb9a1c2ab20ff50b5",
+      "unit_type": "table",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-18.md",
+        "cases/C-026-ianeselli-droplet-film.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0180",
+      "source_path": "life.md",
+      "locator": "L451",
+      "content_sha256": "fcb93a763872a0c552ffbd764c8d312c7b6ca60d88bceb6cb66ee0a8e0e52bab",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-18.md",
+        "cases/C-026-ianeselli-droplet-film.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0181",
+      "source_path": "life.md",
+      "locator": "L453",
+      "content_sha256": "2100bb4bb55b373ce6f2151f8658348300d85049a9252bce310e3908475df23a",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-19.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0182",
+      "source_path": "life.md",
+      "locator": "L455",
+      "content_sha256": "d426287463ca2be659fbd3eef93f30491747312ebbf154d3f01587fa7abc30f1",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-19.md",
+        "cases/C-023-reche-lake-microgels.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0183",
+      "source_path": "life.md",
+      "locator": "L457",
+      "content_sha256": "83ee703d722b96c0b2d6272a48a3340b745b38535b347bb5f9d67e0efb1a19e5",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/10-terrestrial-v05.md",
+        "questions/Q-V05-20.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0184",
+      "source_path": "life.md",
+      "locator": "L459",
+      "content_sha256": "12e9e0d3ce27b78a7c839aba3042dc9cd650fca831f5b8633f955255bcc0d527",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0185",
+      "source_path": "life.md",
+      "locator": "L461",
+      "content_sha256": "d31664357491616d7f2af4b28ed3503e421a4c7b786baef0cb7be2ce89369914",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0186",
+      "source_path": "life.md",
+      "locator": "L463",
+      "content_sha256": "a16b0f1043d52244954295c17b82a699a7760ae8b96ef33e3e494284bb11868b",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0187",
+      "source_path": "life.md",
+      "locator": "L465",
+      "content_sha256": "d9a3fd881713db2f76e2489d203768b4d03f07da7d98bd229b7a905211532fe2",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0188",
+      "source_path": "life.md",
+      "locator": "L467",
+      "content_sha256": "a27af7c6c749098984ce92af4492d1ac9a759f2880977dc87b37ee4231cd315c",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0189",
+      "source_path": "life.md",
+      "locator": "L469",
+      "content_sha256": "2488ee8639ea2c9b6e0493e2d613b97a5bfc8f73cb59fcdb3e5b754d1067e125",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0190",
+      "source_path": "life.md",
+      "locator": "L471",
+      "content_sha256": "d6b0fa1de8f1c285139c0a7b29f80637269cb5c4f4e13d8a926199e831b9e1ad",
+      "unit_type": "paragraph",
+      "destinations": [
+        "manuscript/sections/11-conclusions.md",
+        "claims/"
+      ],
+      "disposition": "pending"
+    },
+    {
+      "id": "U-0191",
+      "source_path": "life.md",
+      "locator": "L473",
+      "content_sha256": "9f0a76cb1350e0b6bb5146a044ea02360fb27565398dc16511f213348ad2c95e",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/12-references.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0192",
+      "source_path": "life.md",
+      "locator": "L475-L476",
+      "content_sha256": "b29b44b7d36c17dc2236d498c039fab6304f1d36dc38fe0c99c5aa073f71be93",
+      "unit_type": "other",
+      "destinations": [
+        "manuscript/sections/12-references.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0193",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L1-L5",
+      "content_sha256": "be2fc18c1857e24cc0c82e2d6146b24704d9834c801963f3c86b2555e0efdca8",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0194",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L7",
+      "content_sha256": "c060b181687d497fc11a314e697c2b7ac5af9fd5d5fbfec71ea3a07a39c7af6b",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0195",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L9",
+      "content_sha256": "a99fb47ba5fef63a2d1d05fd7384f39e1f5cfda5cb4c6b7feb2ca964b932e3e5",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0196",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L11",
+      "content_sha256": "9a64058f8685179e8ba857403062951da72e2bdd16e5b7f553e938e39bfdfa19",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0197",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L13",
+      "content_sha256": "f5ee8f4451ed0deb07a2e287dbfba163b1be6348f49e033f179b0920f16f1566",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-01.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0198",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L14",
+      "content_sha256": "e1912cd73804163298203c12f943cd69133275dc32d1b180f2c8023093a84f7a",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-02.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0199",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L15",
+      "content_sha256": "56ec7800e3d9f211443821e19d960fcce82d6d3430017cf646643d66cc1ec2e2",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0200",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L16",
+      "content_sha256": "e014141ed4b00052dc417e8b805fd8345d66f7d5ffc7a69cae46ef1bf22d3f55",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0201",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L18",
+      "content_sha256": "3dff80851047ff7ce131cd7780852f1545b7af0eaa45cf8bcbb447222ebdd7a4",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0202",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L20",
+      "content_sha256": "d8e98f71e42b29eee350518a8a69f6cda50970a3d043f72792ad8abc710bec42",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0203",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L21",
+      "content_sha256": "f275d7308e7b38f46fabf126698f12e6caa65df9847b9034d6e0c99746b40cea",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-06.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0204",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L22",
+      "content_sha256": "5bfe3808b06e46376c1258a66ab091d46e69f484793fb51621f5b65095e596af",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-07.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0205",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L23",
+      "content_sha256": "bc1dd581f83798de3646b079cd944038b62ab8edd17794273d78009e31d1a22f",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-08.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0206",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L25",
+      "content_sha256": "83e6d82101918b8ea21e0735ac6b0569ddc26d8a9472001473b4986f5de2f314",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0207",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L27",
+      "content_sha256": "d44b2b57737b7fe69f9de55aed3eedf649435bfe3b6d5bed5f928fb39ae99ad5",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-09.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0208",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L28",
+      "content_sha256": "e3f00e3b29b4fc6c3f7ec5648cc089194e8a93b571c898cf4745c06ebb281d64",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-10.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0209",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L29",
+      "content_sha256": "947bdd9efd4670e58ddbebf560b475b9148f198129466bef6f4625c910db551a",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-11.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0210",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L30",
+      "content_sha256": "ae7d3a7bf98d749ea176f2b6f7de6dff7c097e35bd84a6f31a58d21471ab5b7f",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-12.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0211",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L32",
+      "content_sha256": "8dc9d3e94e1882a69e29f68c9dbaade30ba3e9e8ce9f8392e66a9cbba7b8dedb",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0212",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L34",
+      "content_sha256": "81dfe4e18a57f1b6b92339cb42fc7de17ec40f5018a77686cdc0e900861c0d2c",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-13.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0213",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L35",
+      "content_sha256": "1006b10d873977b86265bd4dcb187ff2f230a0f3865bf77f2480827b2aa04d25",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-14.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0214",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L36",
+      "content_sha256": "43dc9dd727d05ffad0de86751150b622ddcd28bebfd10244cefbfa6fdad30525",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-15.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0215",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L37",
+      "content_sha256": "b8b8ea116e6805523bb528ca3a829240457ad1efdb4a28e58dd209952a4f8fa9",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-16.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0216",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L38",
+      "content_sha256": "b840d3ed97690927436e77aa1531e8d8d11380b75ee250f1f48efc2fb080a4e2",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-17.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0217",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L40",
+      "content_sha256": "654d18d0a99350abafacf143f57542162770ac9fe299bc68d867431e5e74912d",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0218",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L42",
+      "content_sha256": "576faa8da53b9732a0311b23610c4df2cbc7927c984722818ff8fc60e1a03a93",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-18.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0219",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L43",
+      "content_sha256": "38a236926c7131ce2b6ac94f5d098d8a72473164b9b00e64b6cd9feea53b6cb1",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-19.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0220",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L44",
+      "content_sha256": "4d47a1e2fa833d53f64bcbe6911db8268859b5f689e5a1e6caa3f41db8828822",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.3.0.md",
+        "questions/Q-V03-20.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0221",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L46",
+      "content_sha256": "9f0a76cb1350e0b6bb5146a044ea02360fb27565398dc16511f213348ad2c95e",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0222",
+      "source_path": "iterations/plan-v0.3.0.md",
+      "locator": "L48-L49",
+      "content_sha256": "b29b44b7d36c17dc2236d498c039fab6304f1d36dc38fe0c99c5aa073f71be93",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.3.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0223",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L1-L6",
+      "content_sha256": "1c06ecf74f7b5d3d66db08fe1a5c465bb836b9296884647f33d35cab89e0c112",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0224",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L8",
+      "content_sha256": "0d36e1f0175d202526b1a04f9b0f0c900f86e78636015b8d0da889badc9d159d",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0225",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L10",
+      "content_sha256": "a0a438b5d21d298716441d2efcd19cdc19a2e2c9ca8e73fcb4e8d29dbf8840b3",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0226",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L12",
+      "content_sha256": "94e9f65d3683ba4664fb880ba3a1e21567963c62a0a5fb4ad72669c148800b0c",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0227",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L14",
+      "content_sha256": "8a0f23eb651591a0149744b78cf04daa7f10bac2baa62753dc242edeb2da1ad8",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-01.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0228",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L15",
+      "content_sha256": "ee1d7b7eaf23c458137c16054d073f6a964deeeff18526a02a69a8eea519f3f8",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-02.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0229",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L16",
+      "content_sha256": "1ea3bc75d20800e8aeae35a12ad856fed6e2c52083ce56ed3287a944d205a889",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-03.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0230",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L17",
+      "content_sha256": "abe03b9ee430c6c32e16cedb37b43ebec01fa56b904e4fe5299a7f6c011ccb7b",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-04.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0231",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L18",
+      "content_sha256": "011a210e6ac93610ec8fd3a6eacda7dc8f37803eba1f518f384b5234004ee912",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-05.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0232",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L20",
+      "content_sha256": "85e823a45381e291db5b00ec3d23e384ac132c990453b8d9bd81864066bcbd29",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0233",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L22",
+      "content_sha256": "f70fb544d62ae3a9730837afa6260b0cb81e0c5e7326501bb169ddaabd0e0212",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-06.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0234",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L23",
+      "content_sha256": "6fe60ec9f3963c3db126e24d92795802e379a56c2610e5f2f5fda6e86ea8e5c2",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-07.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0235",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L24",
+      "content_sha256": "c6a3a9bf0618002e15c0052c06c6cfd2230307c809c5b4b6e2d6c897f3026551",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-08.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0236",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L25",
+      "content_sha256": "733d6b86eae3e0eb40be354ab310bed6b6abac1e1632375b67536075fcdd2ed7",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-09.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0237",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L26",
+      "content_sha256": "ebe7268d4890ca1f20fd14d289c9e40b8713ecb709c951a9d9a8e1b385efdba0",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-10.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0238",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L28",
+      "content_sha256": "6b13d5010a387a68a76827284a5ff63f0e185df963fda9a1475705b4820635fb",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0239",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L30",
+      "content_sha256": "9d995da09d73942b7ffbd83c06c25a63ed11f090b5e45369c1c9c70d1c79c338",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-11.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0240",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L31",
+      "content_sha256": "c05b3fa0fbf26b929d8a5ff347e42cc5adb5435a7e61afae06923f656ed109c5",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-12.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0241",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L32",
+      "content_sha256": "0394e8af6007d499dbbe41ca4f08c49bc521a6dfa11a90a7ab9a835a1f910630",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-13.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0242",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L33",
+      "content_sha256": "2c2b4579ee0acfe19922f34161f7f9bde36e083a3f19829f4b033fc65ec9993e",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-14.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0243",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L34",
+      "content_sha256": "933c89e9448f8aef75c15af7cfc20c505445cf57827a8a086a38daf71355f89a",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-15.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0244",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L36",
+      "content_sha256": "425d3115bbe55e24a92af88fda682bf89e87437b8c7310fa8b56ff8907c44616",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0245",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L38",
+      "content_sha256": "044783014f3748908b64804236bf12bd59dc46ce007d4bb6924c0405000ba3f4",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-16.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0246",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L39",
+      "content_sha256": "73ebb1fdd0fb3ac08a09496c8966a1c771779148c8e0bdf2b855bea15e3019e7",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-17.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0247",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L40",
+      "content_sha256": "1bf3d4b413f826c46cfa245f4e154f0e70664a3dc5a25ed59fd0d207a072a3f3",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-18.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0248",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L41",
+      "content_sha256": "a3d7c553730b4d53a96a3ba1bc8d9bb143352a730302282f1b4a19864587bbd4",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-19.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0249",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L42",
+      "content_sha256": "192f7498822e65be73f4ebcd29c474b7a055dd8f30da1ae6fd6a594dda0b8075",
+      "unit_type": "question",
+      "destinations": [
+        "iterations/plan-v0.5.0.md",
+        "questions/Q-V05-20.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0250",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L44",
+      "content_sha256": "9f0a76cb1350e0b6bb5146a044ea02360fb27565398dc16511f213348ad2c95e",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0251",
+      "source_path": "iterations/plan-v0.5.0.md",
+      "locator": "L46-L47",
+      "content_sha256": "b29b44b7d36c17dc2236d498c039fab6304f1d36dc38fe0c99c5aa073f71be93",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/plan-v0.5.0.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0252",
+      "source_path": "references.bib",
+      "locator": "L1-L9 @shiuestuary",
+      "content_sha256": "8fb76c1894bf78e14ed93ba5e3e758a7ce275497b3501a0fcb02f86b1243b2c7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/shiuestuary.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0253",
+      "source_path": "references.bib",
+      "locator": "L11-L19 @lakereche",
+      "content_sha256": "7d3bd0cc6f1e48e339fc571d966244a3ecf8ed2fe47e374752a7e60c7323f763",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/lakereche.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0254",
+      "source_path": "references.bib",
+      "locator": "L21-L29 @kernerriver",
+      "content_sha256": "d78a1a1f9867554a8c44e95b3f48bcfe62e0d9265623f3690e34c9d458723c33",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/kernerriver.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0255",
+      "source_path": "references.bib",
+      "locator": "L31-L39 @faresdry",
+      "content_sha256": "9cc910f4442e76ce682303fed04565ee3f20c4e18a60db35d36478bfa48f9ac9",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/faresdry.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0256",
+      "source_path": "references.bib",
+      "locator": "L41-L49 @rockfission",
+      "content_sha256": "2f57b327ab739894c78034ff77ad391ee54adada3be59e45beaa3f924fe548b7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/rockfission.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0257",
+      "source_path": "references.bib",
+      "locator": "L51-L59 @raincoac",
+      "content_sha256": "71a4a7698d9121f6fd2797d007cbb83e1f1369bd2f8d4282339a07eecb20d7a7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/raincoac.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0258",
+      "source_path": "references.bib",
+      "locator": "L61-L69 @gsc24380",
+      "content_sha256": "932df9eefe061a39b4f9f0fc77231518245254ef10ff8adde6738395cfb18edc",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/gsc24380.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0259",
+      "source_path": "references.bib",
+      "locator": "L71-L78 @archivevol",
+      "content_sha256": "c0c121e2e4f70289a49f51cef96e2027ae1d31e9fdb474a0ac7726bc7ebb7e87",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/archivevol.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0260",
+      "source_path": "references.bib",
+      "locator": "L80-L88 @crustwet",
+      "content_sha256": "6f2b15810ded2946130b4359ff90315b8ed6a3c3eaec44ba68925a6dc3b98ba1",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/crustwet.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0261",
+      "source_path": "references.bib",
+      "locator": "L90-L98 @jiadrops",
+      "content_sha256": "87aaee44ba6e79b13908758325f41832260e7e6e351a1b110b08be5b8d31628e",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/jiadrops.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0262",
+      "source_path": "references.bib",
+      "locator": "L100-L108 @dresserland",
+      "content_sha256": "626dd47a4fa56c6e26fe8af9de471a64cf3157367e5b5259b8621da5a959ced8",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/dresserland.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0263",
+      "source_path": "references.bib",
+      "locator": "L110-L118 @chinsecret",
+      "content_sha256": "dc2c3625566b88bc07fcbd0e45a40fd44496294d7a23205501569430bbc77660",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/chinsecret.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0264",
+      "source_path": "references.bib",
+      "locator": "L120-L128 @barzeev",
+      "content_sha256": "bdd532ec8b2c5ea5956e303355cf4194e147ab8e99c538a4f565a7d9e242e66e",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/barzeev.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0265",
+      "source_path": "references.bib",
+      "locator": "L130-L138 @alcolombri",
+      "content_sha256": "3b535bcecab09318d86d6df85ac35f8e44f7157698f9b4b74d3dc1b848f5241b",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/alcolombri.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0266",
+      "source_path": "references.bib",
+      "locator": "L140-L148 @coutant",
+      "content_sha256": "bba3f5d406dd4d9c7f87c49f408af0e2f7dc4c7e4b1f76e84162d714d6feac68",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/coutant.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0267",
+      "source_path": "references.bib",
+      "locator": "L150-L157 @omanarch",
+      "content_sha256": "f52f2134b2ae7705eaa389246c482dd0fe2c6ce996660650d6a9e0f71d85b5a7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/omanarch.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0268",
+      "source_path": "references.bib",
+      "locator": "L159-L165 @uq",
+      "content_sha256": "d545648e791b42f70f605a95953dbebeb3913f4ff580bbf7e37990b57ad918d0",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/uq.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0269",
+      "source_path": "references.bib",
+      "locator": "L167-L175 @uwinsconf",
+      "content_sha256": "a7375719f94a857b7898975a486e6396addb15e83e8f65be53bdb7bffd783ce7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/uwinsconf.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0270",
+      "source_path": "references.bib",
+      "locator": "L177-L185 @martins",
+      "content_sha256": "c3135a1ef4b76c5c6e3932baf4c731fe15beb30c5e8da9f896bb111c6fc01a6b",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/martins.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0271",
+      "source_path": "references.bib",
+      "locator": "L187-L195 @formate",
+      "content_sha256": "43a14cf16a6dc08d1335e22ce3eac96e5e5d7ace9a75d985ee7970aedf6c2735",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/formate.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0272",
+      "source_path": "references.bib",
+      "locator": "L197-L205 @diffusion",
+      "content_sha256": "a605d87e393758070eedb68e0761e4d268a681676e5c67a1864d742d214e6c43",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/diffusion.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0273",
+      "source_path": "references.bib",
+      "locator": "L207-L215 @uwins",
+      "content_sha256": "ca31c44ce5d86809565b1b76c79568626ddc590cfc3078b79a1860573f898ac0",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/uwins.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0274",
+      "source_path": "references.bib",
+      "locator": "L217-L225 @chin",
+      "content_sha256": "abb3560ad455457aad3fd4a3d77a4c2d005d21b43987c80b0aa0cf0d58c70f46",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/chin.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0275",
+      "source_path": "references.bib",
+      "locator": "L227-L235 @obelisk",
+      "content_sha256": "56442c3f2b2e67b7a537d68cdf83e06b9b6b50ac3eb85fdc411e180e45255ec6",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/obelisk.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0276",
+      "source_path": "references.bib",
+      "locator": "L237-L245 @lost",
+      "content_sha256": "ffc2719e921baddbbd9c1183b8891c7d941f3f008e9ab7e76cf0dad702685bbb",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/lost.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0277",
+      "source_path": "references.bib",
+      "locator": "L247-L255 @borg",
+      "content_sha256": "f1b753305a7cf4329375798c310598b5516bf951ac102a5314e2b99ea4b3d45a",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/borg.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0278",
+      "source_path": "references.bib",
+      "locator": "L257-L265 @luef",
+      "content_sha256": "4094ebc64113c52643d117ac41837d38a2952b6e4d1a2365588ab9066d2a9749",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/luef.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0279",
+      "source_path": "references.bib",
+      "locator": "L267-L275 @vesicles",
+      "content_sha256": "a1bbc095e67644f318e5cb0448b40f205182eefb6c66e856a3ce16e0e9cf5de7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/vesicles.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0280",
+      "source_path": "references.bib",
+      "locator": "L277-L285 @lomstein",
+      "content_sha256": "1cca4e1d1eb41888a17b0ddf603c412e1c01a3012840a9fb06bda75454398495",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/lomstein.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0281",
+      "source_path": "references.bib",
+      "locator": "L287-L295 @papineau",
+      "content_sha256": "b7d79292beb730c9bbf50c1d94c374ff654835688be27f3c9e09b5ff7bd4ff1d",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/papineau.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0282",
+      "source_path": "references.bib",
+      "locator": "L297-L305 @sole",
+      "content_sha256": "a090897652ffc8543f870b74865b329b1c8cc29db891d69c45fcb9e7bbd54165",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/sole.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0283",
+      "source_path": "references.bib",
+      "locator": "L307-L315 @brasier02",
+      "content_sha256": "7261294ecca8e470f00a01d383096f510104eab5764becd123dfbc4ba3a03f05",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/brasier02.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0284",
+      "source_path": "references.bib",
+      "locator": "L317-L325 @brasier15",
+      "content_sha256": "cd14c45e7a9703e8f2bc8cc561b6ddb27423c371e465668d721670ce74f2483c",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/brasier15.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0285",
+      "source_path": "references.bib",
+      "locator": "L327-L335 @tep",
+      "content_sha256": "d3a37daccbaeeb89e45f33fb74d440367b691518ff462ff580e73f4a0e8502d7",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/tep.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0286",
+      "source_path": "references.bib",
+      "locator": "L337-L345 @csp",
+      "content_sha256": "d3032a1b90777968dbb4ae97657a8eedcbe76121e2a0a7c227ca44f4cc64171c",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/csp.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0287",
+      "source_path": "references.bib",
+      "locator": "L347-L355 @theobald",
+      "content_sha256": "8ca803c5555d096f0c59846682ae8babb5590b5b3d2dd76e783b09511638678f",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/theobald.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0288",
+      "source_path": "references.bib",
+      "locator": "L357-L365 @shadow",
+      "content_sha256": "3ef41dc387de12f366162ce6d44ab90495bbf6c74cab3dfa196d9a3f3c65f73a",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/shadow.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0289",
+      "source_path": "references.bib",
+      "locator": "L367-L375 @zhu",
+      "content_sha256": "b61bef4f952a567369d30a44e4cf0580b87e4891935ae06d036cf29b678bcc47",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/zhu.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0290",
+      "source_path": "references.bib",
+      "locator": "L377-L385 @verdugo",
+      "content_sha256": "d13c1b79f902a837f64ce03d131fc37678835e00dc025aa2fa7f7acf1885546f",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/verdugo.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0291",
+      "source_path": "references.bib",
+      "locator": "L387-L395 @sforna",
+      "content_sha256": "d0038eae7afcde8b2f61e4318a18b49e1b51ed411a8aa1fc51e275ce1a0a5202",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/sforna.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0292",
+      "source_path": "references.bib",
+      "locator": "L397-L405 @nanon",
+      "content_sha256": "a99f3ee90a48acdf74360bc79ba0f72e22921b7de1824346ebffaa5f5e39891c",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/nanon.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0293",
+      "source_path": "references.bib",
+      "locator": "L407-L415 @garcia",
+      "content_sha256": "e9949d113aae21113e2e63fc34281ff44480699d4503c6fbaa23e80b889fab42",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/garcia.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0294",
+      "source_path": "references.bib",
+      "locator": "L417-L425 @huber",
+      "content_sha256": "142e4bd0e5855a1532423788e6e9b3f86883b65621815b7017d1fe58c9dfa4fd",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/huber.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0295",
+      "source_path": "references.bib",
+      "locator": "L427-L435 @asgard",
+      "content_sha256": "25129abd69b72420e50cb350a2eb4e0baa41edb2e5261028757cd1b4a105934a",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/asgard.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0296",
+      "source_path": "references.bib",
+      "locator": "L437-L445 @prions",
+      "content_sha256": "b78a292d6e9bad77fddeacdfc9a2f04b02bf60592725b9c01af9ee851c1c0502",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/prions.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0297",
+      "source_path": "references.bib",
+      "locator": "L447-L455 @morono",
+      "content_sha256": "0217b3418b6baa6fa73857fb2983bd0859115ada07d35e73ccdd3b7eaa230726",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/morono.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0298",
+      "source_path": "references.bib",
+      "locator": "L457-L465 @kashyap",
+      "content_sha256": "64c6574c53f17fcd48603180580df4d41aa3a0821a8bff98da7548fe9eef1f3c",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/kashyap.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0299",
+      "source_path": "references.bib",
+      "locator": "L467-L475 @dodd",
+      "content_sha256": "7074e5970d62296a83da72303b8e0d15ec1172cf8b96ed88e3a239bf38fdf903",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/dodd.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0300",
+      "source_path": "references.bib",
+      "locator": "L477-L485 @mcmahon",
+      "content_sha256": "abebd62c601cd7f92e0e3400830b7f5ad70d353767cbc8d7578e87ab0f9c5f83",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/mcmahon.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0301",
+      "source_path": "references.bib",
+      "locator": "L487-L495 @schopf93",
+      "content_sha256": "29bf70380fbbba156d50300bf84ee3253b600dfc572b21cfc820bcd792eb1154",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/schopf93.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0302",
+      "source_path": "references.bib",
+      "locator": "L497-L505 @schopf18",
+      "content_sha256": "66d9b00a628f9b315582188d03ca81450771b46b0a0de1d919413ef00362d7d6",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/schopf18.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0303",
+      "source_path": "references.bib",
+      "locator": "L507-L515 @gunflint",
+      "content_sha256": "2bfc63dd9373835318ff3c1d2ec9861959c953ac0494c9dc0c77c5d33eb6c7df",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/gunflint.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0304",
+      "source_path": "references.bib",
+      "locator": "L517-L525 @botryoid",
+      "content_sha256": "188d8613caf46b9e1dfb0e67bdef6f7fe0270ddd6a0db8320ef0a8f502028ce5",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/botryoid.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0305",
+      "source_path": "references.bib",
+      "locator": "L527-L535 @aspidella",
+      "content_sha256": "2da20f416cbfc0fd33a8dca67f1c1ff2b36bf06f89eaf436ce0b982e55192be9",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/aspidella.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0306",
+      "source_path": "references.bib",
+      "locator": "L537-L545 @gloves",
+      "content_sha256": "a362bd26237fbc4a067307506e68fb2d893963a33f4abb6f70bb783376d1cdc9",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/gloves.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0307",
+      "source_path": "references.bib",
+      "locator": "L547-L555 @pores",
+      "content_sha256": "b9af57d8ba01c21c60585e65d6ee6ff964ffd713bce9fbedf852f1b9035bfe28",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/pores.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0308",
+      "source_path": "references.bib",
+      "locator": "L557-L565 @springs",
+      "content_sha256": "7bb695449159c050fcc8f0fa639474ef3342ac96b0f71dc668f30342bf76fedb",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/springs.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0309",
+      "source_path": "references.bib",
+      "locator": "L567-L575 @micrograd",
+      "content_sha256": "d9588093f3a9523705554b5f036516ccc485fc0cca340f4361f154c18e252eec",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/micrograd.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0310",
+      "source_path": "references.bib",
+      "locator": "L577-L585 @uvgel",
+      "content_sha256": "aab74f0c19729d95fe72d945ff1a008752ab429a7b5edeac888ef0422112d30b",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/uvgel.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0311",
+      "source_path": "references.bib",
+      "locator": "L587-L595 @lincoln",
+      "content_sha256": "54d14f2ec4c6d4b080d8492d37c33d3d5f51df989e713eddfcb15afd60a11146",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/lincoln.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0312",
+      "source_path": "references.bib",
+      "locator": "L597-L605 @kurihara",
+      "content_sha256": "75a48e51096686e7a8cc98c464f32b85456d03776f88aefb876aa78e218a9f19",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/kurihara.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0313",
+      "source_path": "references.bib",
+      "locator": "L607-L615 @cisar",
+      "content_sha256": "72705c2ba494151635fa1872f6ed198bd12c92352486f97c2aea3e776393904f",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/cisar.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0314",
+      "source_path": "references.bib",
+      "locator": "L617-L625 @boom",
+      "content_sha256": "e817bef606c721b720e8c2ae23e933018261828380df1a96834bb395966f9c3f",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/boom.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0315",
+      "source_path": "references.bib",
+      "locator": "L627-L635 @oceanrna",
+      "content_sha256": "50705e02848f2d531ffb62afa07ee31c797f194df163e1a9b0d3eec09e7419b5",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/oceanrna.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0316",
+      "source_path": "references.bib",
+      "locator": "L637-L645 @borgcore",
+      "content_sha256": "45facd62af6feec1ce499e31d1c98c64f7f4351fb73b3049bfece09a64e466fa",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/borgcore.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0317",
+      "source_path": "references.bib",
+      "locator": "L647-L655 @borgconvergence",
+      "content_sha256": "abef54863d913f42f6f6bb6b966ad3d8fb52a045314ef2708b0d07ddad0b9fe9",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/borgconvergence.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0318",
+      "source_path": "references.bib",
+      "locator": "L657-L665 @tm7",
+      "content_sha256": "df952bd17f196b423c3f103034da2d8bb7b0505198d789399871ee693744a976",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/tm7.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0319",
+      "source_path": "references.bib",
+      "locator": "L667-L675 @carbonsulfur",
+      "content_sha256": "61924a2bbc9877fe69ae5356ad6e8412eb37e4751a708bd28f13266cf93d4e32",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/carbonsulfur.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0320",
+      "source_path": "references.bib",
+      "locator": "L677-L685 @nims",
+      "content_sha256": "5be34e5eeddd597bde85077d009ff62a2775dec3a9df113e554dffa5478b3f46",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/nims.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0321",
+      "source_path": "references.bib",
+      "locator": "L687-L695 @moody",
+      "content_sha256": "794583fe03a4d16b73562d71bdfd1d0c0401ec90c1a566042ba0fbf643c9aaac",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/moody.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0322",
+      "source_path": "references.bib",
+      "locator": "L697-L705 @jahn",
+      "content_sha256": "ffc8829d30fe0169b5fb7d390d23ed8d9b049b2c4a6410a03d6b72eeba71068f",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/jahn.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0323",
+      "source_path": "references.bib",
+      "locator": "L707-L715 @muchowska",
+      "content_sha256": "614da6691328d68e55a1c77602e9ecbb86c1ada1f80ba6c4cf1975f5fabfcd5b",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/muchowska.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0324",
+      "source_path": "references.bib",
+      "locator": "L717-L725 @vasas",
+      "content_sha256": "c22413af29b1aadbf090f09d711025e3616f63fdb5068e2111964c78f10cd0c0",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/vasas.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0325",
+      "source_path": "references.bib",
+      "locator": "L727-L735 @segre",
+      "content_sha256": "00507dab32ba9ae6fcde3591187214e312f306b4ec216fad77f856abc3cbf2af",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/segre.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0326",
+      "source_path": "references.bib",
+      "locator": "L737-L745 @passowform",
+      "content_sha256": "20c58c2bd5923273d64ca38213d725296a4fe47becadbadf797452ffe41927ae",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/passowform.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0327",
+      "source_path": "references.bib",
+      "locator": "L747-L755 @arcticgel",
+      "content_sha256": "2d6ce50f981e3899c1b9fbd0ca559f37ba8c6fbdf588ad15bbeea92dd363dd44",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/arcticgel.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0328",
+      "source_path": "references.bib",
+      "locator": "L757-L765 @taylorc",
+      "content_sha256": "ebd2f9119720f46f10041a0056aebb08e5f514ed483c670469c31be720b8e27c",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/taylorc.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0329",
+      "source_path": "references.bib",
+      "locator": "L767-L775 @vesselect",
+      "content_sha256": "3e0361a452187fd0fe0fa6095c49b72b7c1f599222a7b2e1b62c1901a803c9e6",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/vesselect.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0330",
+      "source_path": "references.bib",
+      "locator": "L777-L785 @vesinherit",
+      "content_sha256": "b52c975645ddc98d95be0808fd7603264447c35e867717ed7c00ef32b83e1d69",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/vesinherit.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0331",
+      "source_path": "references.bib",
+      "locator": "L787-L795 @mink",
+      "content_sha256": "aff30d72d6fc79e826f5f3d8d5571b72eb095af7404b1248ba56304d89e8db8d",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/mink.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0332",
+      "source_path": "references.bib",
+      "locator": "L797-L805 @epsnano",
+      "content_sha256": "7e0c8f5e09900dd90532ac775c44ae57a8b87b20d65688ccbd4cf8028b51724d",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/epsnano.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0333",
+      "source_path": "references.bib",
+      "locator": "L807-L815 @romanruins",
+      "content_sha256": "7813b9929a113d361342b13a3f724dca0e214d0d9ba1c572bb4ebc53c8c999b0",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/romanruins.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0334",
+      "source_path": "references.bib",
+      "locator": "L817-L825 @heatflow",
+      "content_sha256": "3caeb56dbff0ce81d7d8e984466e3b91e71817436875d373eeae6c9aec7d8c14",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/heatflow.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0335",
+      "source_path": "references.bib",
+      "locator": "L827-L835 @vent2d",
+      "content_sha256": "d9f8b9106e427fb41f044691ce7aa6af2ef80307c2f5c19c941d51e40e77b4dc",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/vent2d.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0336",
+      "source_path": "references.bib",
+      "locator": "L837-L845 @wacey",
+      "content_sha256": "83eb0bacf5e2c8427005977cb5598027c7c122219045cdf5cf31dde3998cab7b",
+      "unit_type": "other",
+      "destinations": [
+        "references.bib",
+        "sources/wacey.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0337",
+      "source_path": "analyses/ba3a.py",
+      "locator": "whole file",
+      "content_sha256": "3f50d443c903f171e45949593703c885fab973d3e20d4f607391ae93dee9b435",
+      "unit_type": "other",
+      "destinations": [
+        "analyses/ba3a.py",
+        "analyses/records/A-001.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0338",
+      "source_path": "analyses/vesicles.py",
+      "locator": "whole file",
+      "content_sha256": "42c647ce9f135b31db2bf573341e75257de3e214e2b1888b53e85ca5d1f5f621",
+      "unit_type": "other",
+      "destinations": [
+        "analyses/vesicles.py",
+        "analyses/records/A-002.md",
+        "analyses/records/A-003.md",
+        "analyses/records/A-004.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0339",
+      "source_path": "analyses/droplet_film.py",
+      "locator": "whole file",
+      "content_sha256": "1c25e84921853568f63b660a8880a1cad4913b5372cbaefaea23262810f23ff3",
+      "unit_type": "other",
+      "destinations": [
+        "analyses/droplet_film.py",
+        "analyses/records/A-005.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0340",
+      "source_path": "figures/turbidity-fr.png",
+      "locator": "whole file",
+      "content_sha256": "6a2e5e30a7b37c77493481bd5d468f4ddb1751e75e80d044fe675ea5dc108cf7",
+      "unit_type": "figure",
+      "destinations": [
+        "figures/turbidity-fr.png",
+        "analyses/records/A-004.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0341",
+      "source_path": "iterations/uwins-citations-v0.4.0.tsv",
+      "locator": "whole file",
+      "content_sha256": "94a45f2e9777c94011726d80c100d873c5ee5cf36c771fc3ef8305f61d2101a3",
+      "unit_type": "other",
+      "destinations": [
+        "iterations/uwins-citations-v0.4.0.tsv",
+        "sources/uwins.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0342",
+      "source_path": "README.md",
+      "locator": "L15-L25",
+      "content_sha256": "e643505b39ccf64ea6f329988f8c40884092dc5ad7cb7b293819baa81862e92b",
+      "unit_type": "other",
+      "destinations": [
+        "README.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0343",
+      "source_path": "README.md",
+      "locator": "L35-L37",
+      "content_sha256": "d48a27423d5b15a38b13b7ea26346be46513031b1d517cc20c82bd45eee43fc2",
+      "unit_type": "other",
+      "destinations": [
+        "README.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0344",
+      "source_path": "README.md",
+      "locator": "L39",
+      "content_sha256": "b5b721d0cdfa003ab3c7214f163668407d06fa4ce96f1ae6c4292577f0b5a103",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-001.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0345",
+      "source_path": "README.md",
+      "locator": "L40",
+      "content_sha256": "a536d3e80b144f3dcf956af0d6b1954048da66bfcc338cbacb8b89403bba3bf3",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-002.md",
+        "analyses/records/A-004.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0346",
+      "source_path": "README.md",
+      "locator": "L42",
+      "content_sha256": "cc456eba03b1d1d556e519601c0b9fe1b760ad4edafedd72464917590b46fc78",
+      "unit_type": "other",
+      "destinations": [
+        "README.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0347",
+      "source_path": "README.md",
+      "locator": "L44",
+      "content_sha256": "5ceb713249e87b2d4e4ffebbd6168e09cc067881eaaac8b8d50257cbf8b4e823",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-005.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0348",
+      "source_path": "README.md",
+      "locator": "L45",
+      "content_sha256": "bed72d44ffba53bcd76e0fcbad950dfe12783a428f959cd49ba2c5d6d12ab719",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-003.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0349",
+      "source_path": "README.md",
+      "locator": "L46",
+      "content_sha256": "3b80c2b3da80f1fa8abf26ac53f2abf76fe6ae0bd19f3a86214a32e5cfb108ce",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-006.md",
+        "analyses/records/A-007.md"
+      ],
+      "disposition": "retained"
+    },
+    {
+      "id": "U-0350",
+      "source_path": "README.md",
+      "locator": "L47",
+      "content_sha256": "5cbad9a388c4597a3db1fe59efdb69ba26a555a5420007c702fac86eae668065",
+      "unit_type": "other",
+      "destinations": [
+        "README.md",
+        "analyses/records/A-008.md"
+      ],
+      "disposition": "retained"
+    }
+  ]
+}

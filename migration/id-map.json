@@ -170,6 +170,86 @@
       "state": "reserved"
     },
     {
+      "id": "C-022",
+      "kind": "case",
+      "path": "cases/C-022-yellowstone-spring-samples.md",
+      "legacy_identity": "Milshteyn et al. Yellowstone source waters and added amphiphiles (springs)",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-023",
+      "kind": "case",
+      "path": "cases/C-023-reche-lake-microgels.md",
+      "legacy_identity": "Reche et al. Paul and Hummingbird lake gel assays (lakereche)",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-024",
+      "kind": "case",
+      "path": "cases/C-024-ba3a-borehole.md",
+      "legacy_identity": "Kashyap et al. BA3A incubation and spectra (kashyap); not pooled with other boreholes",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-025",
+      "kind": "case",
+      "path": "cases/C-025-vesicle-population-transfers.md",
+      "legacy_identity": "Sokolskyi and Baum FR well populations (vesselect); separate from membranes and individual vesicles",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-026",
+      "kind": "case",
+      "path": "cases/C-026-ianeselli-droplet-film.md",
+      "legacy_identity": "Ianeselli et al. Supplementary Video 2 (rockfission); one film, not multiple preparations",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-027",
+      "kind": "case",
+      "path": "cases/C-027-fares-dry-wet-assay.md",
+      "legacy_identity": "Fares et al. dry–wet coacervate assays (faresdry)",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-028",
+      "kind": "case",
+      "path": "cases/C-028-agrawal-rainwater-assay.md",
+      "legacy_identity": "Agrawal et al. rainwater-stabilized model coacervates (raincoac)",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-029",
+      "kind": "case",
+      "path": "cases/C-029-jia-dry-down.md",
+      "legacy_identity": "Jia et al. polyester dry-down and rewetting (jiadrops)",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-030",
+      "kind": "case",
+      "path": "cases/C-030-ianeselli-pore-arrival.md",
+      "legacy_identity": "Ianeselli et al. model-pore arrival observation (rockfission); not identified as the Supplementary Video 2 field",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
+      "id": "C-031",
+      "kind": "case",
+      "path": "cases/C-031-kerner-river-gels.md",
+      "legacy_identity": "Kerner et al. filtered river-water incubations (kernerriver); distinct from Reche lake assays",
+      "reserved_by": "M03",
+      "state": "reserved"
+    },
+    {
       "id": "SRC-shiuestuary",
       "kind": "source",
       "path": "sources/shiuestuary.md",

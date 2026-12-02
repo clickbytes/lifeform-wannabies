@@ -1,0 +1,197 @@
+{
+  "baseline_commit": "ebf1484f0847a20046bb6affab4d188a9f4f2e4e",
+  "releases": [
+    {
+      "tag": "v0.6.1",
+      "comparison_base": "ebf1484f0847a20046bb6affab4d188a9f4f2e4e",
+      "commit": "277e8ee72539fdf23a32528fbf89c51be94f99ed",
+      "scope": "Object-identity audit across marine images, soil crust and specimen WF4-1.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.2",
+      "comparison_base": "277e8ee72539fdf23a32528fbf89c51be94f99ed",
+      "commit": "4d16eb2a1365de564b7ef9479799168394a4a7b5",
+      "scope": "Dry/wet soil crust registration with withheld landmarks.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/soil_crust_points.json",
+          "change": "A"
+        },
+        {
+          "path": "analyses/soil_crust_registration.py",
+          "change": "A"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.3",
+      "comparison_base": "4d16eb2a1365de564b7ef9479799168394a4a7b5",
+      "commit": "287e176319ad3ba262a5bdecf52c6b2891a084b3",
+      "scope": "Image threshold and search-radius sensitivity.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/soil_crust_registration.py",
+          "change": "M"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.4",
+      "comparison_base": "287e176319ad3ba262a5bdecf52c6b2891a084b3",
+      "commit": "9e00c021980960942274eb4e0b3be09f7227128d",
+      "scope": "Patch split/loss tracing across cutoffs.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/soil_crust_registration.py",
+          "change": "M"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.5",
+      "comparison_base": "9e00c021980960942274eb4e0b3be09f7227128d",
+      "commit": "af3fd26a4bd604ce93a4af8edbb19d5ea51ead70",
+      "scope": "Independent reader packet, displaced coordinates, volume inventory, droplet tracks and donor prediction.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/four_questions.py",
+          "change": "A"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.6",
+      "comparison_base": "af3fd26a4bd604ce93a4af8edbb19d5ea51ead70",
+      "commit": "869e31336cfc3e99deb736a230ec4473facffd79",
+      "scope": "Projection and reader controls, frame-level tracks and donor-label shuffles.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/boundary_controls.py",
+          "change": "A"
+        },
+        {
+          "path": "analyses/droplet_film.py",
+          "change": "M"
+        },
+        {
+          "path": "analyses/film_tracks.py",
+          "change": "A"
+        },
+        {
+          "path": "analyses/transfer_controls.py",
+          "change": "A"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    },
+    {
+      "tag": "v0.6.7",
+      "comparison_base": "869e31336cfc3e99deb736a230ec4473facffd79",
+      "commit": "f953466c8c1a2271e4b6877704ec36e72da57297",
+      "scope": "Two-transfer prediction, plate-local shuffles and relative droplet motion.",
+      "changed": [
+        {
+          "path": "README.md",
+          "change": "M"
+        },
+        {
+          "path": "analyses/analysis_tables.py",
+          "change": "A"
+        },
+        {
+          "path": "analyses/film_tracks.py",
+          "change": "M"
+        },
+        {
+          "path": "analyses/relative_motion.py",
+          "change": "A"
+        },
+        {
+          "path": "analyses/transfer_history.py",
+          "change": "A"
+        },
+        {
+          "path": "analyses/vesicles.py",
+          "change": "M"
+        },
+        {
+          "path": "figures/relative-droplet-motion.png",
+          "change": "A"
+        },
+        {
+          "path": "iterations/plan-v0.6.7.md",
+          "change": "A"
+        },
+        {
+          "path": "iterations/v0.6.7/relative-endpoints.tsv",
+          "change": "A"
+        },
+        {
+          "path": "iterations/v0.6.7/relative-frames.tsv",
+          "change": "A"
+        },
+        {
+          "path": "iterations/v0.6.7/spatial-shuffles.tsv",
+          "change": "A"
+        },
+        {
+          "path": "iterations/v0.6.7/two-transfers.tsv",
+          "change": "A"
+        },
+        {
+          "path": "life.md",
+          "change": "M"
+        }
+      ]
+    }
+  ]
+}
