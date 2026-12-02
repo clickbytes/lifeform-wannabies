@@ -1,0 +1,409 @@
+:root {
+  color-scheme: light;
+  --ink: #172e32;
+  --soft: #445f60;
+  --paper: #f5f4ed;
+  --line: #c8d0c7;
+  --green: #006756;
+  --mono: ui-monospace, Consolas, monospace;
+  font:
+    16px/1.45 "Instrument Sans",
+    "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+main {
+  max-width: 1450px;
+  margin: auto;
+  padding-inline: clamp(18px, 4vw, 70px);
+}
+header {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  height: 68px;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  font-weight: 750;
+  font-size: 19px;
+  letter-spacing: -0.7px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.mark {
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+  width: 29px;
+  height: 29px;
+  text-align: center;
+  line-height: 24px;
+  font: 700 24px/26px Georgia;
+}
+.header-note {
+  color: var(--soft);
+  border-left: 1px solid var(--line);
+  padding-left: 17px;
+  font-size: 13px;
+}
+header button {
+  margin-left: auto;
+}
+button,
+select,
+input {
+  font: inherit;
+}
+button,
+select,
+input[type="number"] {
+  border: 1px solid #acbbb3;
+  border-radius: 5px;
+  color: var(--ink);
+  background: #fafbf5;
+  padding: 7px 12px;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  border-color: var(--green);
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #dc8c25;
+  outline-offset: 3px;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin: 28px 0 24px;
+  gap: 12px;
+}
+.intro h1 {
+  font:
+    500 clamp(40px, 4.4vw, 70px) / 1.04 "Instrument Serif",
+    Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 0;
+}
+.intro h1 span {
+  color: var(--green);
+}
+.intro p {
+  margin: 8px 0 0;
+  color: var(--soft);
+}
+.intro a {
+  white-space: nowrap;
+  font-size: 13px;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) minmax(255px, 0.86fr);
+  align-items: stretch;
+  gap: 18px;
+}
+.view,
+form,
+.results {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fcfcf7;
+}
+.view {
+  overflow: hidden;
+}
+.view-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 16px;
+  gap: 10px;
+}
+.view-head span,
+.stamp,
+.field-key,
+.lines,
+.inspect span,
+output,
+#sample,
+#status,
+.header-note {
+  font-family: var(--mono);
+  font-size: 12px;
+}
+.view-head span {
+  color: var(--soft);
+}
+h2 {
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+.scope {
+  position: relative;
+  background: #102e36;
+}
+.scope canvas {
+  width: 100%;
+  height: clamp(305px, 32vw, 445px);
+  display: block;
+  cursor: crosshair;
+}
+.stamp,
+.field-key {
+  position: absolute;
+  color: #def5ec;
+  pointer-events: none;
+  background: rgba(9, 34, 41, 0.85);
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+.stamp {
+  top: 12px;
+  left: 12px;
+}
+.field-key {
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  gap: 14px;
+}
+.field-key i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+.a {
+  background: #74dfc9;
+}
+.b {
+  background: #ffbc80;
+}
+.c {
+  background: #d6d4fb;
+}
+.transport,
+.inspect {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 15px;
+}
+.transport input {
+  flex: 1;
+  min-width: 50px;
+}
+.transport button {
+  min-width: 86px;
+}
+.transport output {
+  min-width: 68px;
+  text-align: right;
+}
+.inspect {
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.inspect select {
+  padding: 3px 8px;
+}
+.inspect span {
+  color: var(--soft);
+}
+input[type="range"] {
+  accent-color: var(--green);
+  cursor: pointer;
+}
+form {
+  padding: 17px 19px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+form label {
+  font-size: 14px;
+  font-weight: 600;
+}
+form select {
+  width: 100%;
+}
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  margin-top: 3px;
+}
+.slider input {
+  grid-column: span 2;
+  width: 100%;
+  margin: 6px 0;
+}
+.slider output {
+  color: var(--green);
+}
+.seed {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.seed input {
+  width: 88px;
+}
+.run {
+  display: flex;
+  justify-content: space-between;
+  background: var(--green);
+  color: white;
+  border: 0;
+  padding: 10px 14px;
+}
+.run:hover {
+  background: #004b41;
+}
+#status {
+  color: var(--soft);
+  min-height: 1.4em;
+}
+.results {
+  margin: 17px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.readout,
+.plot {
+  padding: 17px 20px;
+}
+.readout {
+  border-right: 1px solid var(--line);
+}
+#verdict {
+  margin: 7px 0;
+  color: var(--soft);
+}
+dl {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 11px 0 5px;
+}
+dt {
+  font-size: 12px;
+  color: var(--soft);
+}
+dd {
+  font:
+    500 27px/1.2 "Instrument Serif",
+    Georgia,
+    serif;
+  margin: 2px 0;
+}
+dl div:last-child dd {
+  color: var(--green);
+}
+.plot .view-head {
+  padding: 0;
+}
+.plot canvas {
+  width: 100%;
+  height: 105px;
+  display: block;
+}
+.lines {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.lines span::before {
+  content: "";
+  display: inline-block;
+  width: 17px;
+  border-top: 3px solid #007564;
+  margin: 0 5px 3px 0;
+}
+.lines span:nth-child(2)::before {
+  border-top: 2px dashed #836446;
+}
+.lines small {
+  color: var(--soft);
+}
+details {
+  border-block: 1px solid var(--line);
+  margin: 18px 0 35px;
+  padding: 13px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+details p {
+  max-width: 90ch;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+@media (max-width: 780px) {
+  .workspace,
+  .results {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    align-items: start;
+  }
+  .readout {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  form {
+    gap: 10px;
+  }
+  .scope canvas {
+    height: 310px;
+  }
+  .intro a {
+    display: none;
+  }
+  .header-note {
+    display: none;
+  }
+  .inspect {
+    gap: 7px;
+  }
+  .field-key {
+    gap: 8px;
+  }
+  .lines small {
+    width: 100%;
+  }
+}

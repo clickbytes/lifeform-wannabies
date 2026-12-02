@@ -64,7 +64,7 @@
     "question": "Do physically separate descendants rebuild a parent's distinctive property?",
     "question_pl": "Czy odrębni potomkowie odtwarzają cechę rodzica, kiedy dostaną nowy materiał?",
     "method": "Parent-specific trait transmission against dilution and common-environment nulls",
-    "models": ["descendant-trait"],
+    "models": ["descendant-trait", "microgel-chamber"],
     "field": "open",
     "known": "A filmed division and a genealogy of wells are available at different observational scales. The natural object-level transmission record is missing.",
     "known_pl": "Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. W badaniach naturalnego żelu brakuje pomiarów, które łączyłyby konkretną drobinę z jej częściami i pokazywały, czy po kolejnym podziale nadal odtwarzają jej cechę.",

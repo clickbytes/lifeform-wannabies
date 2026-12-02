@@ -12,7 +12,7 @@ The first runnable example asks how often a camera could see two positions along
 
 ## Run the full suite
 
-Run `python simulations/run.py --all --lang pl` from the repository root. Add `--json` for full values, units, upstream inputs, hashes and decision thresholds. The two original models and nine follow-ups have ten example scenarios, one per question. [Polish result table](RESULTS.pl.md) · [Decisions recorded before the runs](../iterations/plan-simulation-suite.md)
+Run `python simulations/run.py --all --lang pl` from the repository root. Add `--json` for full values, units, upstream inputs, hashes and decision thresholds. Twelve models now have eleven example scenarios covering ten questions. The heredity question has a force-bound example and an interactive [microgel chamber](microgel-chamber/README.md). Launch the latter with `python simulations/microgel-chamber/app.py`. [Polish result table](RESULTS.pl.md) · [Design of the original suite](../iterations/plan-simulation-suite.md) · [Chamber comparisons](../iterations/plan-microgel-chamber.md)
 
 The full suite needs Python 3.10+ and NumPy 1.22+ for the FR2 null. The other models use the standard library. The FR2 scenario uses a small versioned extract of the real well maps and readings. The other examples use hypothetical parameters with their sources and assumptions recorded in each scenario. Run one case with `python simulations/run.py --scenario simulations/NAME/example.json`; the original arrival example is at `simulations/arrival-example.json`.
 

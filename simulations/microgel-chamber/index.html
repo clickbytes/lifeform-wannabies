@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Microgel chamber · Project LIFE</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/view.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">∿</span> Project LIFE</div>
+      <span class="header-note">Experimental models</span><button id="export" disabled>Export run ↓</button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <h1>Microgel chamber<span>.</span></h1>
+          <p>Can a gel’s fragments retain their parent’s packing as its material is replaced?</p>
+        </div>
+        <a href="#notes">Model notes ↘</a>
+      </div>
+      <div class="workspace">
+        <section class="view">
+          <div class="view-head">
+            <h2>Particle field</h2>
+            <span>2D · simulated water</span>
+          </div>
+          <div class="scope">
+            <canvas
+              id="field"
+              tabindex="0"
+              aria-label="Simulated particles in a periodic field. Select a particle below to inspect its history."
+            ></canvas>
+            <div class="stamp" id="stamp">Loading chamber…</div>
+            <div class="field-key">
+              <span><i class="a"></i>Family A</span><span><i class="b"></i>Family B</span
+              ><span><i class="c"></i>New nucleus</span>
+            </div>
+          </div>
+          <div class="transport">
+            <button id="play" disabled>▶ Play</button><label class="sr" for="time">Simulation step</label
+            ><input id="time" type="range" min="0" max="160" value="0" disabled /><output id="clock"
+              >0 / 160</output
+            >
+          </div>
+          <div class="inspect">
+            <label for="particle">Inspect particle</label
+            ><select id="particle">
+              <option>None</option></select
+            ><span id="detail">Select a particle to see its ancestry.</span>
+          </div>
+        </section>
+        <form id="settings">
+          <h2>Chamber conditions</h2>
+          <label for="profile">Water history</label
+          ><select id="profile" name="profile">
+            <option value="0">Constant water</option>
+            <option value="1">Temporary ion withdrawal</option>
+            <option value="2">Shear pulse</option>
+          </select>
+          <div class="slider">
+            <label for="ions">Bridging ions</label><output for="ions">0.75</output
+            ><input id="ions" name="ions" type="range" min="0" max="1" step="0.05" value="0.75" />
+          </div>
+          <div class="slider">
+            <label for="shear">Shear</label><output for="shear">0.65</output
+            ><input id="shear" name="shear" type="range" min="0" max="1" step="0.05" value="0.65" />
+          </div>
+          <div class="slider">
+            <label for="exchange">Polymer exchange</label><output for="exchange">0.65</output
+            ><input id="exchange" name="exchange" type="range" min="0" max="1" step="0.05" value="0.65" />
+          </div>
+          <label for="founders">Founder packing</label
+          ><select id="founders" name="founders">
+            <option value="0">Two contrasting packings</option>
+            <option value="1">Draw both from the same bath</option>
+          </select>
+          <label for="feedback">Replacement rule <small>(model assumption)</small></label
+          ><select id="feedback" name="feedback">
+            <option value="0">Passive replacement</option>
+            <option value="0.35">Weak mesh feedback · 0.35</option>
+            <option value="0.65">Medium mesh feedback · 0.65</option>
+            <option value="0.85" selected>Strong mesh feedback · 0.85</option>
+          </select>
+          <div class="seed">
+            <label for="seed">Random seed</label
+            ><input id="seed" name="seed" type="number" min="0" max="1000000" step="1" value="7" required />
+          </div>
+          <button class="run" type="submit">Run experiment <span>→</span></button
+          ><span id="status" role="status">Loading…</span>
+        </form>
+      </div>
+      <section class="results">
+        <div class="readout">
+          <h2>Endpoint comparison</h2>
+          <p id="verdict" aria-live="polite">Waiting for results.</p>
+          <dl>
+            <div>
+              <dt>Family A − B</dt>
+              <dd id="observed">—</dd>
+            </div>
+            <div>
+              <dt>Passive control</dt>
+              <dd id="control">—</dd>
+            </div>
+            <div>
+              <dt>Excess packing</dt>
+              <dd id="excess">—</dd>
+            </div>
+          </dl>
+          <small id="sample"></small>
+        </div>
+        <div class="plot">
+          <div class="view-head">
+            <h2>Packing through time</h2>
+            <span>A − B · relative units</span>
+          </div>
+          <canvas
+            id="chart"
+            aria-label="Family packing contrast and matched passive control over eligible simulation steps"
+          ></canvas>
+          <div class="lines">
+            <span>Selected rule</span><span>Passive control</span><small>Gaps = insufficient history</small>
+          </div>
+        </div>
+      </section>
+      <details id="notes">
+        <summary>Model notes &amp; source observations</summary>
+        <p>
+          The chamber begins with dissolved polymer. The two founders either receive contrasting packing
+          values or each sample eight packing sites from the same bath. Colours mark ancestry and gel area is
+          proportional to polymer mass. Select a particle to see its trajectory. During steps 45–84, ion
+          withdrawal removes bridging ions or the shear pulse raises flow. All controls, times and packing
+          scores use relative model units.
+        </p>
+        <p>
+          The endpoint compares surviving fragments after at least two splits and at most 10% original
+          material. A matched passive control follows the exact same mass history. The target is an excess of
+          0.20 in the direction of the original packing difference. Tied founders lack a contrast to follow.
+          New nuclei after dissolution begin new families. The exchange assay assumes washed-out tracer is
+          replaced by unlabelled polymer.
+        </p>
+        <p>
+          Reversible gel assembly and the role of ions are supported by observations of
+          <a href="https://doi.org/10.1038/35345">marine microgels</a> and
+          <a href="https://doi.org/10.1007/s10533-025-01284-x">lake organic particles</a>. Shear breakup is
+          informed by <a href="https://doi.org/10.3389/fmars.2023.1224518">laboratory marine aggregates</a>.
+          Mesh feedback is a proposed mechanism. Its strength and these rates have not been measured in a
+          natural gel.
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

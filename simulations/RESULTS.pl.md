@@ -13,6 +13,7 @@ FR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe w
 | [Czy po uwzględnieniu odczytu sprzed zasilenia zysk z informacji o wcześniejszym dawcy w G5–G7 sięga progu biernego transferu? Wynik podaje różnicę względem 95. percentyla modelu.](well-carryover/example.json) | -0.00106658 A400 | ≥ 0 A400 | nie |
 | [Czy siła przyczepności przewyższa wkład starego rdzenia i otoczenia o co najmniej 1 nN?](residual-core/example.json) | 2 nN | ≥ 1 nN | tak |
 | [Czy w obu pokoleniach różnica między rodzinami przewyższa wkład pozostałego materiału i miejsca o co najmniej 1 nN?](descendant-trait/example.json) | 0 nN | ≥ 1 nN | nie |
+| [Czy po wymianie materiału i co najmniej dwóch podziałach różnica upakowania między rodzinami przekracza wynik biernej wymiany o co najmniej 0,20?](microgel-chamber/example.json) | 0.849924 1 | ≥ 0.2 1 | tak |
 | [Czy wpływ zmiany miejsca na siłę mieści się w granicy 2 nN?](site-memory/example.json) | 1.5 nN | ≤ 2 nN | tak |
 | [Czy przy tych założeniach lokalne powstanie cząstki uzyskuje co najmniej 80% poparcia?](source-attribution/example.json) | 55.26% | ≥ 80.00% | nie |
 | [Czy po wcześniejszym ujemnym odczycie prawdopodobieństwo lokalnej zmiany w obserwowanym przedziale sięga 80%?](onset-history/example.json) | 39.75% | ≥ 80.00% | nie |

@@ -2,6 +2,8 @@
 
 ## Resume here
 
+**Microgel chamber handoff.** Implemented on `main` from `056682a`. Run `python simulations/microgel-chamber/app.py` for the interactive chamber and `python simulations/microgel-chamber/sweep.py --check` for the paired comparisons. Of 12 common-bath seeds, eight had distinguishable founders and eligible descendants in constant water. One of those eight reached the packing target under strong feedback. The next empirical question is whether newly added material acquires packing from the existing mesh after controlling for residual founder material. [Model, sources and full results](simulations/microgel-chamber/README.md)
+
 **Research checkpoint, 2 December 2026.** Following LIFE `v0.6.10`, the full simulation suite and [FR2 comparison](simulations/well-carryover/README.md#observed-result) have run. The [Song film inventory](simulations/tracking-recovery/README.md#what-the-public-film-contains) locates six display units. For [Task 2](#2-test-what-a-shortened-film-reveals-about-a-known-breakup), mark the first unique breakup in each eligible panel, account for repeated views, then prepare blinded windows. For wells, seek an independent series with matched pre-feed and endpoint readings and calibration of optical error. For structural migration, pick up **M04** from the [M03 handoff](migration/handoffs/M03.md) and [packet instructions](docs/migration/tasks.md#m04--build-a-deterministic-assembly-shell).
 
 | Work already closed | Result to carry forward |

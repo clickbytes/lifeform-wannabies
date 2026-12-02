@@ -1,0 +1,13 @@
+founders	profile	feedback	runs	eligible	target_hits	mean_A_minus_B	mean_passive_A_minus_B	mean_oriented_excess
+contrasting	Constant water	0.0	12	12	0	0.000002	0.000002	0.000000
+contrasting	Constant water	0.85	12	12	12	0.849924	0.000002	0.849922
+contrasting	Ion withdrawal	0.0	12	0	0	NA	NA	NA
+contrasting	Ion withdrawal	0.85	12	0	0	NA	NA	NA
+contrasting	Shear pulse	0.0	12	12	0	0.000002	0.000002	0.000000
+contrasting	Shear pulse	0.85	12	12	12	0.849924	0.000002	0.849922
+sampled	Constant water	0.0	12	8	0	0.000001	0.000001	0.000000
+sampled	Constant water	0.85	12	8	1	0.106240	0.000001	0.106244
+sampled	Ion withdrawal	0.0	12	0	0	NA	NA	NA
+sampled	Ion withdrawal	0.85	12	0	0	NA	NA	NA
+sampled	Shear pulse	0.0	12	8	0	0.000001	0.000001	0.000000
+sampled	Shear pulse	0.85	12	8	1	0.106241	0.000001	0.106244

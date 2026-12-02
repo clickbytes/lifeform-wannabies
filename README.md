@@ -8,7 +8,7 @@ To resume interrupted work, open the [current checkpoint and research queue](TOD
 
 Models live under [simulations/](simulations/README.md). Run `python simulations/catalog.py` from the repository root to see which simulations are committed on each local or remote-tracking branch. You can inspect another branch while staying on `main`.
 
-Open the [Polish research status](simulations/STATUS.pl.md) to see which questions have evidence and which observations are missing. Run `python simulations/run.py --all --lang pl` for all ten scenarios across eleven models. The [results](simulations/RESULTS.pl.md) include a PM-adjusted FR2 data comparison. The [simulation guide](simulations/README.md#what-have-we-found) includes English and JSON commands.
+Open the [Polish research status](simulations/STATUS.pl.md) to see which questions have evidence and which observations are missing. Run `python simulations/run.py --all --lang pl` for all eleven scenarios across twelve models. The [results](simulations/RESULTS.pl.md) include a PM-adjusted FR2 data comparison. Launch the interactive [2D microgel chamber](simulations/microgel-chamber/README.md) with `python simulations/microgel-chamber/app.py` to explore how water conditions and material replacement affect two particle families. The [simulation guide](simulations/README.md#what-have-we-found) includes English and JSON commands.
 
 The [full migration plan](docs/migration/README.md) provides 24 ordered implementation packets, exact content destinations, record contracts, validation gates, and handoff instructions for future agents. The [M01 handoff](migration/handoffs/M01.md) records the first identity reservations and the accepted architecture.
 

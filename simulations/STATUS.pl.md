@@ -57,7 +57,7 @@ Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału
 
 Metoda · Parent-specific trait transmission against dilution and common-environment nulls
 
-Dostępne · `descendant-trait`
+Dostępne · `descendant-trait`, `microgel-chamber`
 
 ## Czy cecha wraca z przeniesionym materiałem, czy w tym samym miejscu po ponownym zwilżeniu?
 

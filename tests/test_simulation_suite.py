@@ -112,7 +112,9 @@ class SimulationSuiteTests(unittest.TestCase):
         by_goal = {r["goal"]["id"]: r for r in runs}
         self.assertEqual(by_goal["frequency"]["models"]["effective-exposure"]["inputs"]["recovery"]["from"],
                          "tracking-recovery.recovered")
-        self.assertEqual(by_goal["heredity"]["criterion"]["actual"], 0)
+        by_file = {r["file"]: r for r in runs}
+        self.assertEqual(by_file["descendant-trait/example.json"]["criterion"]["actual"], 0)
+        self.assertEqual(by_file["microgel-chamber/example.json"]["goal"]["id"], "heredity")
         self.assertEqual(by_goal["carryover"]["models"]["well-carryover"]["dependency_sha256"].keys(),
                          {"simulations/well-carryover/fr2.csv", "analyses/family_prediction.py"})
         output = subprocess.check_output([sys.executable, str(ROOT / "run.py"), "--all", "--lang", "pl"],
