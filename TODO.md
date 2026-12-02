@@ -13,6 +13,8 @@
 
 The companion checkout used in the investigation was `D:\Git\life`. The [reviewed revision](https://github.com/clickbytes/recurrent-abiogenesis/tree/4621a86e2fb3a9dd4c0e20fc80ba7355136f5b2b) and the [separate sampling and imaging branch](https://github.com/clickbytes/recurrent-abiogenesis/tree/8807684d9550e469434dc9af8e24899b2783ed0a) are available from other machines. Both projects use some of the same primary data.
 
+For work on a simulation, consult the [branch catalog and model template](simulations/README.md). A possible pilot for Task 3 would simulate incoming particles and measure how frame spacing changes the fraction with a visible path. This is a proposed model. The empirical FR2 protocol remains the first research task.
+
 ## 1. Test the earlier donor after measuring transferred material
 
 **Ready · first research task.** Does an earlier donor improve prediction once both models know the material already received by the final wells?
@@ -52,5 +54,7 @@ Start by checking whether specimen IDs join these measurements across time. Save
 ## Handoff for the next session
 
 **2 December, documentation handoff.** The session guide, Claude entry point, this queue and the README link were prepared on `main` at `390c018` as local documentation changes. The relative links, heading anchors and both Claude imports resolved. `python tools/records.py`, `python tools/inventory.py --check` and `python -m unittest discover -s tests -v` passed (350 mapped baseline units and 12 tests). The research frontier is the unwritten FR2 protocol in Task 1.
+
+**Simulation workspace handoff.** Built from `e883ffe` on `main`. Run `python simulations/catalog.py --json` to discover current branch variants. The workspace began with a catalog and a template. The branch-discovery test used a temporary repository with a shared model, a branch-specific model, a tag and uncommitted edits. All 13 tests passed. The proposed arrival-window pilot above is available for a future simulation task.
 
 Update the checkpoint at the top and the affected task when work resumes. Leave the starting revision, files or outputs, command and observed result, outstanding dependency, and the next executable step. Link detailed protocols or migration handoffs here. The [agent instructions](AGENTS.md) describe how to choose checks and hand work on.
