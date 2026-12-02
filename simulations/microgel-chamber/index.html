@@ -25,7 +25,13 @@
         <section class="view">
           <div class="view-head">
             <h2>Particle field</h2>
-            <span>2D · simulated water</span>
+            <label for="view-mode" class="view-mode"
+              >2D view
+              <select id="view-mode">
+                <option value="state">Particle histories</option>
+                <option value="camera">Resolved camera detections</option>
+              </select>
+            </label>
           </div>
           <div class="scope">
             <canvas
@@ -34,7 +40,7 @@
               aria-label="Simulated particles in a periodic field. Select a particle below to inspect its history."
             ></canvas>
             <div class="stamp" id="stamp">Loading chamber…</div>
-            <div class="field-key">
+            <div class="field-key" id="family-key">
               <span><i class="a"></i>Family A</span><span><i class="b"></i>Family B</span
               ><span><i class="c"></i>New nucleus</span>
             </div>
@@ -45,7 +51,7 @@
               >0 / 160</output
             >
           </div>
-          <div class="inspect">
+          <div class="inspect" id="inspector">
             <label for="particle">Inspect particle</label
             ><select id="particle">
               <option>None</option></select
@@ -59,6 +65,8 @@
             <option value="0">Constant water</option>
             <option value="1">Temporary ion withdrawal</option>
             <option value="2">Shear pulse</option>
+            <option value="3">Spatially varying solvent</option>
+            <option value="4">Reverse solvent pattern at step 80</option>
           </select>
           <div class="slider">
             <label for="ions">Bridging ions</label><output for="ions">0.75</output
@@ -88,6 +96,48 @@
             <label for="seed">Random seed</label
             ><input id="seed" name="seed" type="number" min="0" max="1000000" step="1" value="7" required />
           </div>
+          <details class="instrument">
+            <summary>Camera &amp; model sensitivity</summary>
+            <label for="cooperativity">Recruitment response</label
+            ><select id="cooperativity" name="cooperativity">
+              <option value="1">Linear · exponent 1</option>
+              <option value="2">Cooperative · exponent 2</option>
+              <option value="4" selected>Cooperative · exponent 4</option>
+              <option value="8">Cooperative · exponent 8</option>
+            </select>
+            <label for="temperature">Reference incubation (°C)</label
+            ><input
+              id="temperature"
+              name="temperature"
+              type="number"
+              value="30"
+              min="22"
+              max="40"
+              step="0.1"
+              required
+            />
+            <label for="ph">Reference pH</label
+            ><input id="ph" name="ph" type="number" value="8" min="7.3" max="8" step="0.01" required />
+            <label for="diameter_floor">Minimum diameter (µm)</label
+            ><input
+              id="diameter_floor"
+              name="diameter_floor"
+              type="number"
+              value="1"
+              min="0.1"
+              max="10"
+              step="0.1"
+              required
+            />
+            <label for="cadence">Steps per exposure</label
+            ><input id="cadence" name="cadence" type="number" value="4" min="1" max="40" required />
+            <label for="core_weight">Signal per unit of old core</label
+            ><select id="core_weight" name="core_weight">
+              <option value="1">1 × bulk material</option>
+              <option value="10">10 × bulk material</option>
+              <option value="100" selected>100 × bulk material</option>
+            </select>
+          </details>
           <button class="run" type="submit">Run experiment <span>→</span></button
           ><span id="status" role="status">Loading…</span>
         </form>
@@ -126,6 +176,41 @@
           </div>
         </div>
       </section>
+      <section class="results" aria-label="Measurement audit">
+        <div class="readout">
+          <h2>Could an old core explain the signal?</h2>
+          <p>
+            Endpoint contrasts use the same descendants under both tracer histories, oriented by founder
+            order.
+          </p>
+          <dl>
+            <div>
+              <dt>Selected bulk</dt>
+              <dd id="audit-bulk">—</dd>
+            </div>
+            <div>
+              <dt>Old-core control</dt>
+              <dd id="audit-core">—</dd>
+            </div>
+            <div>
+              <dt>New material − local water</dt>
+              <dd id="audit-fresh">—</dd>
+            </div>
+          </dl>
+          <small id="audit-count"></small>
+        </div>
+        <div class="plot">
+          <h2>What could the camera resolve?</h2>
+          <p id="camera-result"></p>
+          <small id="size-reference"></small>
+          <p><button id="export-camera" type="button" disabled>Export camera detections ↓</button></p>
+          <p>
+            <a href="https://doi.org/10.1371/journal.pone.0118300.g002"
+              >Incubation measurements · Chen et al., Fig. 2 ↗</a
+            >
+          </p>
+        </div>
+      </section>
       <details id="notes">
         <summary>Model notes &amp; source observations</summary>
         <p>
@@ -133,7 +218,18 @@
           values or each sample eight packing sites from the same bath. Colours mark ancestry and gel area is
           proportional to polymer mass. Select a particle to see its trajectory. During steps 45–84, ion
           withdrawal removes bridging ions or the shear pulse raises flow. All controls, times and packing
-          scores use relative model units.
+          scores use relative model units. Spatial profiles change the local packing favoured by replacement
+          polymer, with the two founders prepared in the same initial bath. The lighter field in the particle
+          view marks the higher local packing preference.
+        </p>
+        <p>
+          For the old-core comparison, 5% of each founder starts protected and turns over 25 times more
+          slowly. Its per-mass signal is an adjustable assumption. The camera scales gel diameter using mean
+          sizes of a separate seawater preparation at the selected temperature and pH. These settings affect
+          the observation scale only. The field is 80 × 50 µm. For an isolated detection the entire disk must
+          lie in the field, clear the diameter floor and avoid overlap. A breakup is bracketed when the parent
+          and both fragments are resolved on consecutive exposures. These counts use known simulated
+          identities and give no reader or tracking accuracy.
         </p>
         <p>
           The endpoint compares surviving fragments after at least two splits and at most 10% original

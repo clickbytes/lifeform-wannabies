@@ -27,7 +27,24 @@ STEPS = 160
 TOTAL = 100.0
 TARGET = 0.20
 DEFAULTS = dict(ions=0.75, shear=0.65, exchange=0.65, feedback=0.85, founders=0, profile=0, seed=7)
-PROFILES = ("Constant water", "Ion withdrawal", "Shear pulse")
+PROFILES = ("Constant water", "Ion withdrawal", "Shear pulse", "Fixed solvent patches", "Reversed solvent patches")
+
+
+def water_packing(step, x, bath, profile):
+    if profile < 3:
+        return bath
+    sign = -1 if profile == 4 and step >= 80 else 1
+    return bath + sign * .25 * math.sin(2 * math.pi * x)
+
+
+def update_core(p, remaining, fresh, bath):
+    """Alternative passive world. The protected pool turns over 25 times more slowly."""
+    mass, slow = p["mass"], p["core_mass"]
+    kept = min(remaining, slow * (1 - 0.04 * (1 - remaining / mass)))
+    fast_kept = remaining - kept
+    p["fast_founder"] *= fast_kept / (mass - slow)
+    p["fast_packing"] = (fast_kept * p["fast_packing"] + fresh * bath) / (fast_kept + fresh)
+    p["core_mass"] = kept
 
 
 def conditions(t, ions, shear, profile):
@@ -51,16 +68,18 @@ def compare(particles):
     return len(groups[0]), len(groups[1]), contrast("packing"), contrast("passive")
 
 
-def chamber(ions, shear, exchange, feedback, founders, profile, seed, *, record=False):
+def chamber(ions, shear, exchange, feedback, founders, profile, seed, *, record=False, cooperativity=4):
     for name, value in (("ions", ions), ("shear", shear), ("exchange", exchange), ("feedback", feedback)):
         if type(value) not in (int, float) or not 0 <= value <= 1:
             raise ValueError(f"{name} must be a number from 0 to 1")
     if type(profile) is not int or profile not in range(len(PROFILES)):
-        raise ValueError("profile must be 0, 1 or 2")
+        raise ValueError("unknown chamber forcing profile")
     if type(founders) is not int or founders not in (0, 1):
         raise ValueError("founders must be 0 or 1")
     if type(seed) is not int or not 0 <= seed <= 1_000_000:
         raise ValueError("seed must be an integer from 0 to 1000000")
+    if type(cooperativity) is not int or cooperativity not in (1, 2, 4, 8):
+        raise ValueError("recruitment exponent must be 1, 2, 4 or 8")
     rng = random.Random(seed)
     packing_rng = random.Random(seed ^ 0x4D455348)
     founder_packing = [None, None]
@@ -78,14 +97,18 @@ def chamber(ions, shear, exchange, feedback, founders, profile, seed, *, record=
             for slot, family in enumerate(families):
                 if family in live or free < 8 or rng.random() >= 0.22 * bridges:
                     continue
-                initial = (0.8, 0.2)[family] if family < 2 else bath
+                x = 0.25 + slot * 0.5
+                local = water_packing(t, x, bath, profile)
+                initial = (0.8, 0.2)[family] if family < 2 else local
                 if family < 2:
                     if founders:
+                        # Matched common-bath preparation precedes local exposure in every profile.
                         initial = sum(packing_rng.random() < bath for _ in range(8)) / 8
                     founder_packing[family] = initial
                 particles.append(dict(id=next_id, family=family, parent=None, generation=0, born=t,
                                       mass=8., tracer=8., packing=initial, passive=initial,
-                                      x=0.25 + slot * 0.5, y=rng.uniform(0.25, 0.75)))
+                                      core_mass=.4, fast_founder=7.6, fast_packing=initial, founder_q=initial,
+                                      incoming=initial, water=local, x=x, y=rng.uniform(0.25, 0.75)))
                 if record:
                     events.append(dict(step=t, kind="assembly", id=next_id, family=family))
                 next_id += 1
@@ -102,10 +125,13 @@ def chamber(ions, shear, exchange, feedback, founders, profile, seed, *, record=
                 new_mass = retained + gain
                 free += loss - gain
                 q = p["packing"]
-                bias = q**4 / (q**4 + (1 - q)**4)
-                incoming = (1 - feedback) * bath + feedback * bias
+                bias = q**cooperativity / (q**cooperativity + (1 - q)**cooperativity)
+                local = water_packing(t, p["x"], bath, profile)
+                incoming = (1 - feedback) * local + feedback * bias
+                p["incoming"], p["water"], p["fresh_mass"] = incoming, local, gain + replaced
+                update_core(p, remaining, gain + replaced, local)
                 p["packing"] = (remaining * q + (gain + replaced) * incoming) / new_mass
-                p["passive"] = (remaining * p["passive"] + (gain + replaced) * bath) / new_mass
+                p["passive"] = (remaining * p["passive"] + (gain + replaced) * local) / new_mass
                 p["tracer"] *= remaining / mass
                 p["mass"] = new_mass
                 p["x"] = (p["x"] + 0.010 * flow * math.sin(2 * math.pi * p["y"]) + rng.uniform(-0.006, 0.006)) % 1
@@ -123,6 +149,8 @@ def chamber(ions, shear, exchange, feedback, founders, profile, seed, *, record=
                     for part, sign in ((fraction, -1), (1 - fraction, 1)):
                         updated.append(dict(p, id=next_id, parent=p["id"], born=t, generation=p["generation"] + 1,
                                             mass=new_mass * part, tracer=p["tracer"] * part,
+                                            core_mass=p["core_mass"] * part, fast_founder=p["fast_founder"] * part,
+                                            fresh_mass=p["fresh_mass"] * part,
                                             x=(p["x"] + sign * .025 * math.cos(angle)) % 1,
                                             y=(p["y"] + sign * .025 * math.sin(angle)) % 1))
                         next_id += 1

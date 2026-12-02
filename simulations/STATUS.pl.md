@@ -53,7 +53,7 @@ Dostępne · `residual-core`
 **Stan dowodów** — brakuje rozstrzygającej obserwacji.
 Mamy nagranie podziału kropli oraz osobne dane o całych studzienkach. W badaniach naturalnego żelu brakuje pomiarów, które łączyłyby konkretną drobinę z jej częściami i pokazywały, czy po kolejnym podziale nadal odtwarzają jej cechę.
 
-Prześledź cechę od rodzica przez dwa kolejne pokolenia po wymianie materiału i porównaj rodziny w tych samych warunkach. [LIFE](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
+Prześledź dwie rodziny w tej samej wodzie przez dwa pokolenia. W każdym rozpoznanym fragmencie zmierz osobno stary materiał, nowo dołączony materiał i samą cechę, np. siłę przyczepności. Sprawdź, ile sygnału może wyjaśnić mały stary rdzeń. [LIFE](../RESEARCH_PROGRAM.md#the-argument-each-case-must-carry)
 
 Metoda · Parent-specific trait transmission against dilution and common-environment nulls
 

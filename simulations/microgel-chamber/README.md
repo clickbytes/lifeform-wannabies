@@ -4,13 +4,16 @@ Can the material that joins a gel acquire something of the mesh it joins? The in
 
 ## Run and inspect
 
-From the repository root, run `python simulations/microgel-chamber/app.py`. The app opens in a browser and prints its local address. It uses Python 3.10+ and the standard library, works offline and stops with Ctrl+C. The two-dimensional field shows particle identities and simulated trajectories. The solvent is spatially uniform. Packing is a unitless proxy for mesh organization. Each gel's displayed area scales with its mass. This is a coarse-grained visualization with illustrative time steps.
+From the repository root, run `python simulations/microgel-chamber/app.py`. The app opens in a browser and prints its local address. It uses Python 3.10+ and the standard library, works offline and stops with Ctrl+C. In the 2D history view, colour identifies each family and area scales with mass. The default bath is uniform. Two additional profiles impose spatial variation in packing preference or reverse it at step 80. Packing is a unitless proxy for mesh organization.
+
+Switch **2D view** to **Resolved camera detections** for the anonymous observation. **Camera & model sensitivity** changes exposure cadence, size threshold, temperature and pH of the size reference, core signal weight and the recruitment exponent. The calibration error, competing residual-core result and highest-priority missing measurements are documented in the [accuracy audit](ACCURACY.md). For a passive old-core example choose seed 26, common-bath founders, constant water and passive replacement.
 
 Change **Water history**, **Bridging ions**, **Shear** or **Polymer exchange**, then select **Run experiment**. The first view shows step 80. Scrub back to zero to see assembly. Select a gel to read its ancestry, packing and fraction of founder material. Set **Founder packing** to **Draw both from the same bath** to test whether incidental differences survive. Switch the replacement rule between passive and feedback while keeping the seed fixed. The plot follows the signed A minus B difference. The endpoint score additionally orients the excess in the direction of the founders' original difference. An unavailable comparison displays a dash. **Export run** saves inputs, the model checksum, all frames, particles, parent and child IDs, and event times.
 
 ```sh
 python simulations/run.py --scenario simulations/microgel-chamber/example.json --json
 python simulations/microgel-chamber/sweep.py --check
+python simulations/microgel-chamber/accuracy.py --check
 ```
 
 For the common-bath run that cleared the target, choose seed 2 and strong feedback in constant water. The founders sampled 0.500 and 0.250. With the same controls, seed 7 sampled 0.375 for both founders and has no initial contrast to follow. After a run, the local address contains the input settings.

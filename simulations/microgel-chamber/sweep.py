@@ -10,7 +10,8 @@ from model import DEFAULTS, PROFILES, TARGET, simulate
 
 def table():
     rows = ["founders\tprofile\tfeedback\truns\teligible\ttarget_hits\tmean_A_minus_B\tmean_passive_A_minus_B\tmean_oriented_excess"]
-    for founders, profile, feedback in product((0, 1), range(len(PROFILES)), (0.0, 0.85)):
+    # Reproduce the original protocol's three water profiles.
+    for founders, profile, feedback in product((0, 1), range(3), (0.0, 0.85)):
         runs = [simulate(**{**DEFAULTS, "founders": founders, "profile": profile, "feedback": feedback, "seed": seed})
                 for seed in range(1, 13)]
         contrasts = [r["qualified_excess"] for r in runs if r["eligible"]]

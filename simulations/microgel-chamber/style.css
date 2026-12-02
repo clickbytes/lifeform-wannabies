@@ -407,3 +407,29 @@ details p {
     width: 100%;
   }
 }
+.view-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.view-mode select {
+  padding: 4px 7px;
+  font-size: 13px;
+  max-width: 100%;
+}
+form details.instrument {
+  margin: 2px 0;
+  padding: 6px 0;
+  font-size: 13px;
+}
+.instrument[open] label {
+  display: block;
+  margin-top: 7px;
+}
+.instrument input {
+  width: 100%;
+}
+[hidden] {
+  display: none !important;
+}

@@ -33,6 +33,15 @@ function field(frame) {
   light.addColorStop(1, "#091d24");
   g.fillStyle = light;
   g.fillRect(0, 0, w, h);
+  if (run.inputs.profile >= 3) {
+    const sign = run.inputs.profile === 4 && step >= 80 ? -1 : 1;
+    for (let i = 0; i < 80; i++) {
+      const shift = sign * Math.sin((2 * Math.PI * (i + 0.5)) / 80);
+      g.fillStyle =
+        shift > 0 ? "rgba(91,192,168," + shift * 0.32 + ")" : "rgba(0,12,22," + -shift * 0.62 + ")";
+      g.fillRect((i * w) / 80, 0, w / 80 + 1, h);
+    }
+  }
   g.strokeStyle = "#86b9ae20";
   g.lineWidth = 1;
   for (let i = 1; i < 10; i++) {
@@ -165,6 +174,35 @@ function chart() {
   g.lineTo(px(step), bottom);
   g.stroke();
 }
+function cameraField(frame) {
+  const { ctx: g, w, h } = surface("field");
+  g.fillStyle = "#091d24";
+  g.fillRect(0, 0, w, h);
+  const [width, height] = run.observation.field_um;
+  const scale = Math.min((w - 26) / width, (h - 46) / height);
+  const x = (w - width * scale) / 2,
+    y = (h - height * scale) / 2;
+  g.strokeStyle = "#678686";
+  g.strokeRect(x, y, width * scale, height * scale);
+  if (frame.spots === null) {
+    g.fillStyle = "#d2e3dc";
+    g.textAlign = "center";
+    g.font = "14px sans-serif";
+    g.fillText("No exposure at this step", w / 2, h / 2);
+    g.textAlign = "left";
+    return;
+  }
+  for (const spot of frame.spots) {
+    g.beginPath();
+    g.arc(x + scale * spot.x_um, y + scale * spot.y_um, (scale * spot.diameter_um) / 2, 0, 2 * Math.PI);
+    g.fillStyle = "#b6d2cb";
+    g.fill();
+  }
+  g.fillStyle = "#d2e3dc";
+  g.fillRect(x + 5, y + height * scale - 8, 5 * scale, 2);
+  g.font = "11px sans-serif";
+  g.fillText("5 µm", x + 5, y + height * scale - 12);
+}
 function render() {
   if (!run) return;
   const f = run.frames[step],
@@ -196,7 +234,14 @@ function render() {
     f.shear.toFixed(2);
   el("clock").textContent = step + " / " + run.steps;
   el("time").value = step;
-  field(f);
+  const useCamera = el("view-mode").value === "camera";
+  el("family-key").hidden = el("inspector").hidden = useCamera;
+  if (useCamera) {
+    const camera = run.observation.frames[step];
+    el("stamp").textContent =
+      camera.spots === null ? "Between exposures" : camera.spots.length + " resolved detections";
+    cameraField(camera);
+  } else field(f);
   chart();
 }
 function stop() {
@@ -217,6 +262,39 @@ function endpoint() {
       : "Insufficient history for a two-family comparison.";
   el("observed").textContent = format(eligible ? s.qualified_contrast : null);
   el("control").textContent = format(eligible ? s.passive_reference : null);
+  const obs = run.observation,
+    audit = obs.frames[run.steps].readout;
+  el("audit-bulk").textContent = format(audit.bulk);
+  el("audit-core").textContent = format(audit.core);
+  el("audit-fresh").textContent = format(audit.fresh_excess);
+  el("audit-count").textContent =
+    "Eligible in both worlds: A " +
+    audit.counts[0] +
+    ", B " +
+    audit.counts[1] +
+    ". Signal weight of protected material: " +
+    obs.conditions.core_weight +
+    "×.";
+  el("camera-result").textContent =
+    obs.bracketed +
+    " of " +
+    obs.splits +
+    " simulated breakups bracketed. " +
+    obs.resolved +
+    " of " +
+    obs.possible +
+    " particle appearances resolved across " +
+    obs.exposures +
+    " exposures.";
+  el("size-reference").textContent =
+    "Equilibrium reference diameter " +
+    obs.reference_um.toFixed(1) +
+    " µm at " +
+    obs.conditions.temperature +
+    " °C, pH " +
+    obs.conditions.ph +
+    ". Within-study held-out error: mean " + obs.size_check.mae_um.toFixed(2) +
+    " µm, largest " + obs.size_check.worst.error.toFixed(2) + " µm.";
   el("excess").textContent = format(eligible ? s.qualified_excess : null);
   el("sample").textContent =
     "Founder packing: A " +
@@ -246,6 +324,7 @@ async function loadRun() {
     if (request !== version) return;
     const first = !run;
     run = data;
+    if (el("view-mode").value === "camera") params.set("view", "camera");
     history.replaceState(null, "", "?" + params.toString());
     step = first ? 80 : Math.min(step, run.steps);
     selected = null;
@@ -253,6 +332,7 @@ async function loadRun() {
     for (const event of run.events)
       if (event.kind === "split") for (const child of event.children) parents.set(child, event.id);
     el("time").disabled = el("play").disabled = el("export").disabled = false;
+    el("export-camera").disabled = false;
     el("status").textContent = "Showing seed " + run.inputs.seed + " · " + run.profiles[run.inputs.profile];
     render();
     endpoint();
@@ -298,7 +378,7 @@ el("particle").addEventListener("change", (e) => {
   render();
 });
 el("field").addEventListener("click", (e) => {
-  if (!run) return;
+  if (!run || el("view-mode").value === "camera") return;
   const r = e.target.getBoundingClientRect(),
     x = e.clientX - r.left,
     y = e.clientY - r.top;
@@ -313,18 +393,42 @@ el("field").addEventListener("click", (e) => {
   }
   render();
 });
-el("export").addEventListener("click", () => {
-  if (!run) return;
-  const url = URL.createObjectURL(new Blob([JSON.stringify(run)], { type: "application/json" }));
+function download(data, name) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: "application/json" }));
   const a = document.createElement("a");
   a.href = url;
-  a.download = "microgel-chamber-seed-" + run.inputs.seed + ".json";
+  a.download = name;
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+el("export").addEventListener("click", () => {
+  if (run) download(run, "microgel-chamber-seed-" + run.inputs.seed + ".json");
+});
+el("export-camera").addEventListener("click", () => {
+  if (!run) return;
+  const o = run.observation;
+  const frames = o.frames.flatMap((f, step) => (f.spots === null ? [] : [{ step, spots: f.spots }]));
+  download(
+    {
+      field_um: o.field_um,
+      cadence: o.conditions.cadence,
+      diameter_floor_um: o.conditions.diameter_floor,
+      frames,
+    },
+    "camera-detections.json",
+  );
 });
 window.addEventListener("resize", render);
+el("view-mode").addEventListener("change", () => {
+  const url = new URL(location.href);
+  if (el("view-mode").value === "camera") url.searchParams.set("view", "camera");
+  else url.searchParams.delete("view");
+  history.replaceState(null, "", url);
+  render();
+});
 // A local run URL restores the controls after a reload or when opened in another tab.
 const requested = new URLSearchParams(location.search);
+if (requested.get("view") === "camera") el("view-mode").value = "camera";
 for (const input of el("settings").elements) {
   if (!input.name || !requested.has(input.name)) continue;
   const prior = input.value;
