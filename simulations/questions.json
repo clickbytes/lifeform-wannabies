@@ -5,6 +5,92 @@
     "plain": "LIFE has images of gel particles (marine microgels) in seawater and, from a separate experiment, a film of a droplet dividing. These are evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
+  "models": {
+    "path-transit": {
+      "settles": "How long a particle moving at constant speed along a fully visible straight path stays in view before it settles.",
+      "histories": ["slow settling, long visible transit", "fast settling, short visible transit"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "It computes one duration rather than separating histories itself; it feeds frame-capture. Its example uses assumed length and speed."
+    },
+    "frame-capture": {
+      "settles": "How often a camera with a given frame interval sees an incoming particle on at least two frames of its path.",
+      "histories": ["arrival with a resolvable path (two or more frames)", "arrival that looks like appearance in place (at most one frame)"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "Only the camera interval is nominal (GelCam, cited in the scenarios); no timestamps from a real sequence have been used."
+    },
+    "tracking-recovery": {
+      "settles": "What fraction of independently known events a reader follows under the right identity, as opposed to mistaking or being unable to score them.",
+      "histories": ["known event followed under the correct identity", "same event mistaken or unscorable, leaving a different apparent history"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "The README states the model for arrivals and applies it to breakup clips, which bear on heredity; the public film has been inventoried (film_inventory.py) but no reader calls have been scored."
+    },
+    "effective-exposure": {
+      "settles": "Whether a null count from a search bounds the rate of an event class, given the volume, time, eligibility and detection efficiency actually searched.",
+      "histories": ["event class absent at the searched rate", "event class present but undetectable because effective exposure is too small"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "Inputs are assumed apart from the nominal camera interval."
+    },
+    "source-attribution": {
+      "settles": "Which source route the observed appearance of a particle favours, given route priors and the likelihood of the same signature under each.",
+      "histories": ["local assembly of the particle", "arrival of an already assembled particle"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "The model has a third route, direct secretion, which takes the remaining prior mass."
+    },
+    "onset-history": {
+      "settles": "Whether a field that read negative and later positive underwent a local transition in between.",
+      "histories": ["recent local transition within the negative-to-positive interval", "earlier competence or an incoming object first detected at the positive read"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "The model weights three routes: recent local transition, earlier local competence that the negative read missed, and an incoming object. The two above are the pair the interval can bracket."
+    },
+    "preservation-null": {
+      "settles": "How often a reference mineral inclusion would receive a biological call in two co-registered sections.",
+      "histories": ["preserved biological structure", "mineral inclusion that sectioning makes look biological"],
+      "stage": "formation",
+      "checked_on": "none",
+      "note": "Radii, registration and classifier performance are assigned, not measured."
+    },
+    "residual-core": {
+      "settles": "Whether the force measured after material exchange exceeds what a bounded residue of old active material could supply.",
+      "histories": ["function persists through exchange", "a small residual old core still supplies the force"],
+      "stage": "maintenance",
+      "checked_on": "none",
+      "note": "All force bounds and the envelope shape are assumed; no natural gel has force, exchange and identity on one particle."
+    },
+    "well-carryover": {
+      "settles": "Whether transferred material alone explains resemblance between wells, or the earlier donor adds prediction after the pre-feed reading is accounted for.",
+      "histories": ["passive carryover of transferred material", "earlier-donor information beyond the transferred material"],
+      "stage": "heredity",
+      "checked_on": "simulations/well-carryover/fr2.csv",
+      "note": "The observed windows are real FR2 readings; the null's retention and noise parameters are assumed and uncalibrated."
+    },
+    "site-memory": {
+      "settles": "Whether a force difference follows the origin of the residue or the site receiving it.",
+      "histories": ["the property follows the transferred residue", "the property follows the substrate site"],
+      "stage": "heredity",
+      "checked_on": "none",
+      "note": "The historical crust images do not supply the four force cell means the model needs."
+    },
+    "descendant-trait": {
+      "settles": "Whether a parent-oriented family difference persists in two physically separate descendant steps beyond the passive envelope of residual core and site.",
+      "histories": ["trait rebuilt in descendants", "passive envelope of residual core plus site difference"],
+      "stage": "heredity",
+      "checked_on": "none",
+      "note": "Two descendant steps make it span heredity and lineage; recorded at the earlier step. Descendant contrasts are assumed."
+    },
+    "microgel-chamber": {
+      "settles": "Whether material joining a gel can acquire the packing of the mesh it joins, so that fragments resemble their founder beyond passive replacement.",
+      "histories": ["passive replacement, fresh polymer takes the packing the shared water favours", "feedback, existing packing recruits further material of the same packing"],
+      "stage": "heredity",
+      "checked_on": "none",
+      "note": "Only the equilibrium size reference (chen-size.tsv) is measured; the lineage comparison and images are numerical experiments. It runs two splits, so it touches lineage."
+    }
+  },
   "questions": [
   {
     "id": "arrival",
