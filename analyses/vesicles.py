@@ -8,21 +8,30 @@ import argparse
 from ast import literal_eval
 from itertools import islice
 from pathlib import Path
+import re
 from statistics import correlation, mean
 
 from openpyxl import load_workbook
 
 
 WELLS = {f'{letter}{number}' for letter in 'ABCDEFGH' for number in range(1, 13)}
+GENERATION_HEADER = re.compile(r"(?:[0-9]+|G1)?G([0-9]+)([DS])")
 
 
-def measurements(sheet, arm, *, allow_missing=False):
+def generation_header(label):
+    match = GENERATION_HEADER.fullmatch(str(label))
+    return (int(match[1]), match[2]) if match else None
+
+
+def measurements(sheet, arm, *, allow_missing=False, generations=range(11)):
     rows = iter(sheet.values)
     header = next(rows)
     columns = {}
-    for generation in range(11):
-        suffix = f'G{generation}{arm}'
-        index, = [i for i, label in enumerate(header) if str(label).endswith(suffix)]
+    for generation in generations:
+        indices = [i for i, label in enumerate(header) if generation_header(label) == (generation, arm)]
+        if len(indices) != 1:
+            raise ValueError(f"{sheet.title}: expected one G{generation}{arm} reading column, found {len(indices)}")
+        index, = indices
         columns[generation] = index
     results = {generation: {} for generation in columns}
     # The first block is the plate for this header (rows 2 through 97).
@@ -38,7 +47,7 @@ def measurements(sheet, arm, *, allow_missing=False):
                     if not allow_missing:
                         raise
                     results[generation][well] = float('nan')
-    if set(results[0]) != WELLS:
+    if any(set(plate) != WELLS for plate in results.values()):
         raise ValueError('Incomplete plate')
     return results
 
@@ -47,8 +56,8 @@ def transfer_map(sheet, generation, arm):
     rows = iter(sheet.values)
     header = next(rows)
     donor_column, = [i for i in range(len(header) - 1)
-                     if str(header[i]).endswith(f'G{generation}{arm}')
-                     and str(header[i + 1]).endswith(f'G{generation + 1}{arm}')]
+                     if generation_header(header[i]) == (generation, arm)
+                     and generation_header(header[i + 1]) == (generation + 1, arm)]
     parents, children = {}, set()
     for row in rows:
         if len(row) <= donor_column or not row[donor_column]:

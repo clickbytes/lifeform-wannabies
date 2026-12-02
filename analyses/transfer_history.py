@@ -9,33 +9,39 @@ from openpyxl import load_workbook
 
 from analysis_tables import write_table
 from transfer_controls import prediction_error
-from vesicles import WELLS, measurements, transfer_map
+from vesicles import WELLS, generation_header, measurements, transfer_map
 
 
 def position(well):
     return ord(well[0]) - ord("A") + 1, int(well[1:])
 
 
-def source_parents(sheet, arm):
-    """Independently read the first ten column pairs as recipient-to-donor lookups."""
-    rows = sheet.iter_rows(min_col=1, max_col=20, values_only=True)
+def source_pair(sheet, arm, gen, column):
+    """Read a specified pair directly, independently of header-based discovery."""
+    rows = sheet.iter_rows(min_col=column, max_col=column + 1, values_only=True)
     headers = next(rows)
-    parents = [{} for _ in range(10)]
-    for gen in range(10):
-        for offset in (0, 1):
-            if not str(headers[2 * gen + offset]).endswith(f"G{gen + offset}{arm}"):
-                raise ValueError(f"{sheet.title}: unexpected header in column {2 * gen + offset + 1}")
-    for row in rows:
-        for gen, lookup in enumerate(parents):
-            donor, recipients = row[2 * gen:2 * gen + 2]
-            if donor is None and recipients is None:
-                continue
-            donor = donor.strip("' ")
-            for well in literal_eval(recipients):
-                if well in lookup or donor not in WELLS:
-                    raise ValueError(f"{sheet.title} G{gen}: invalid source edge {donor} to {well}")
-                lookup[well] = donor
-    return parents
+    for offset, label in enumerate(headers):
+        if generation_header(label) != (gen + offset, arm):
+            raise ValueError(f"{sheet.title}: unexpected header in column {column + offset}")
+    lookup = {}
+    for donor, recipients in rows:
+        if donor is None and recipients is None:
+            continue
+        if not isinstance(donor, str) or not isinstance(recipients, str):
+            raise ValueError(f"{sheet.title} G{gen}: incomplete donor/recipient cell pair")
+        donor = donor.strip("' ")
+        for well in literal_eval(recipients):
+            if well in lookup or donor not in WELLS:
+                raise ValueError(f"{sheet.title} G{gen}: invalid source edge {donor} to {well}")
+            lookup[well] = donor
+    if set(lookup) != WELLS:
+        raise ValueError(f"{sheet.title} G{gen}: incomplete source plate")
+    return lookup
+
+
+def source_parents(sheet, arm):
+    """Independently read the first ten map pairs on the original sheet."""
+    return [source_pair(sheet, arm, gen, 2 * gen + 1) for gen in range(10)]
 
 
 def family_rmse(design, outcome, families):

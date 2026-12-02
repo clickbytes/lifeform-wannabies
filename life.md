@@ -3,14 +3,14 @@ title: "Is life still emerging on Earth?"
 subtitle: "Limits of detecting abiogenesis in contemporary environments and the fossil record"
 date: "2 December 2026"
 lang: en
-version: "0.6.7"
+version: "0.6.8"
 ---
 
-**Project LIFE · version 0.6.7 · research review and detection analysis**
+**Project LIFE · version 0.6.8 · research review and detection analysis**
 
 ## Abstract
 
-Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. Once the absorbance and position of the intermediate well were known, adding the earlier donor improved prediction in 12 of 54 two-transfer windows. [@passowform; @taylorc; @vesselect]
+Can we trace the establishment of a hereditary organization independent of existing life in a contemporary environment? This targeted review compares natural aggregates, model chemical compartments, unusual hereditary elements, and fossil structures. For each observation, we ask which measurements belong to the same object and how long its identity persists in the record. In seawater experiments, gel particles arose from precursors crossing a membrane. A separate experiment detected carbon originating from gels in bacterial RNA. In model vesicle populations, selection by turbidity influenced later transfers. Our reanalysis of three series found differences between selected and control plates of 0.0004–0.0844 absorbance units in the tenth round. The genealogy concerned populations in wells. Once the absorbance and position of the intermediate well were known, adding the earlier donor improved prediction in 12 of 54 two-transfer windows. It improved prediction in only one of 18 later FR1 comparisons. [@passowform; @taylorc; @vesselect]
 
 We identified 1,337 spectral records in public data from the BA3A borehole. In one treatment and time point, 36 filename labels disagreed with the condition column, limiting independent reconstruction of the fraction of active cells. In Mink Mountain chert, tomography of the same field revealed a filament segment invisible in optical images. These cases show how a method can reveal a missed object or change its interpretation. The reviewed material contains no natural case that documents, from the formation of a compartment, transmission of a variable trait, the origin of its transmission mechanism, and the time its lineage began. [@kashyap; @mink; @coutant]
 
@@ -573,6 +573,17 @@ Each prediction concerns the mean absorbance of the two final wells supplied by 
 | FR3 | Selection | −0.00210 | −0.00502 to +0.00102 | 1 |
 
 A benefit in an individual window could arise if two noisy absorbance readings together provide a better estimate of the material carried forward. The transferred amount was unmeasured in this analysis. These windows share ancestors and generations, so the 12 improvements cannot be treated as independent evidence of heredity. [@vesselect]
+
+### Does earlier-donor prediction persist in late FR1? {#late-fr1-transfer-history}
+
+In the late FR1 windows, the earlier donor improved prediction in **one of 18** main comparisons, drift G18–G20. Its RMSE fell from 0.11156 to 0.10642 A₄₀₀. Selection had no improvement, as in the early FR1 windows. The median change was negative in both arms. Both G9–G11 transition windows also worsened with the additional measurement (drift −0.00291, selection −0.00102 A₄₀₀). This supports the earlier, limited conclusion that the earlier donor does not generally improve held-out prediction under these models. [@vesselect]
+
+| FR1 arm | Improved / 9 | Median RMSE reduction (A₄₀₀) | Range (A₄₀₀) | Represented G0 founders |
+|---|---:|---:|---:|---:|
+| Drift | 1 | −0.00246 | −0.00573 to +0.00514 | 12–17 |
+| Selection | 0 | −0.00165 | −0.00479 to −0.00086 | 8–11 |
+
+At G12–G14, the first map ends on the main worksheet and the second begins on the continuation. Joining by the G13 well label agreed with independent back-tracing of all 96 final wells in each arm. Every window had 48 intermediate branches and 32–38 earlier-donor families. Both models withheld all branches of each earlier donor together. The smaller G0 founder counts show that different folds can still share deeper ancestry. Along with overlapping windows and the single FR1 series, this rules out treating 18 comparisons as 18 independent experiments. Whether the result carries to other transfer conditions remains open. [Protocol](iterations/plan-v0.6.8.md) · [Errors, map checks and family counts for all 20 comparisons](iterations/v0.6.8/two-transfers.tsv)
 
 ### Can nearby wells account for the one-transfer advantage?
 
