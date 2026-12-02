@@ -122,6 +122,8 @@ Install the metadata reader dependencies with `python -m pip install -r requirem
 
 [Decision D-0002](decisions/D-0002.md) adds the overlooked-observation card, one file per card under [cards/](cards/), which names two histories that leave the same trace, the measurement that would separate them and whether the deciding record exists. [OC-0001](cards/OC-0001.md) is the first. The schedule arithmetic a card cites is in `tools/observer.py`; run `python tools/observer.py` for its three reference cases, and `python -m unittest tests.test_observer` to check them.
 
+[OC-0002](cards/OC-0002.md) scores the Song supplement. With NumPy and FFmpeg installed and the pinned MP4 downloaded, run `python analyses/film_breakup.py PATH/video_1.mp4 --ffmpeg PATH/ffmpeg --json`; the [saved output](analyses/film_breakup.json) is what the card reports. The film is not in the repository, so there is no unit test for this script.
+
 The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map](migration/coverage.json) and the separate [v0.6.1–v0.6.7 provenance map](migration/later-releases.json). Run `python tools/inventory.py --check` to verify both against the pinned Git history and local release tags.
 
 ## Version history
