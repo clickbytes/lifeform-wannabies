@@ -67,7 +67,7 @@
       "histories": ["passive carryover of transferred material", "earlier-donor information beyond the transferred material"],
       "stage": "heredity",
       "checked_on": "simulations/well-carryover/fr2.csv",
-      "note": "The observed windows are real FR2 readings; the null's retention and noise parameters are assumed and uncalibrated."
+      "note": "The observed windows are real FR2 readings; the null's retention and noise parameters are assumed. A calibration from fr2.csv alone (card OC-0003) could not identify them, because the pre-feed reading carries variation the endpoint does not share."
     },
     "site-memory": {
       "settles": "Whether a force difference follows the origin of the residue or the site receiving it.",
