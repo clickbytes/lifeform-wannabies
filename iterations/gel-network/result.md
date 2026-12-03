@@ -16,9 +16,9 @@ All commands ran in `simulations/microgel-chamber`. The tracker treats gels nucl
 
 | Output | Command after `go run -buildvcs=false ./native/cmd/network-run ensemble --seeds 1-32 --feedback 0,0.85 --founders 0,1 --seconds 600` | SHA-256 of `summary.json` |
 | --- | --- | --- |
-| [comparison](comparison/summary.json) | `--bath-neutral --out DIR` | `44a10a65ab65913cce301cbaaa4afb86eb50551dbfe3a521138fde109e23eca4` |
-| [comparison-tight2](comparison-tight2/summary.json) | `--bath-neutral --tight-strength 2 --out DIR` | `b33698bb705a9f33fe3ea22d8150c23117f4eb82d716c78daf440ebe6887313b` |
-| [comparison-literal](comparison-literal/summary.json) | `--out DIR` | `77a300493cef121e81f53ae59de8e3b40d6735a5b9385f4e9887c86e923abd45` |
+| [comparison](comparison/summary.json) | `--bath-neutral --out DIR` | `44a10a65ab65913cce301cbaaa4afb86eb50551dbfe3a521138fde109e23eca4` <!-- sha256:iterations/gel-network/comparison/summary.json --> |
+| [comparison-tight2](comparison-tight2/summary.json) | `--bath-neutral --tight-strength 2 --out DIR` | `b33698bb705a9f33fe3ea22d8150c23117f4eb82d716c78daf440ebe6887313b` <!-- sha256:iterations/gel-network/comparison-tight2/summary.json --> |
+| [comparison-literal](comparison-literal/summary.json) | `--out DIR` | `77a300493cef121e81f53ae59de8e3b40d6735a5b9385f4e9887c86e923abd45` <!-- sha256:iterations/gel-network/comparison-literal/summary.json --> |
 
 Each directory holds `summary.json`, `runs.tsv` (one row per run), `depth.tsv`, and `splits.tsv.gz` and `sisters.tsv.gz`, compressed with `gzip -n -9`. Each ensemble is 128 runs of 600 simulated seconds and took about 20 minutes on 16 cores.
 

@@ -32,7 +32,7 @@ python tools/records.py                    # validates every record in the check
 python -m unittest tests.test_records      # includes the rejections the validator must make
 ```
 
-The validator rejects, each with a message naming the field: no prediction; a prediction with no date; fewer than two histories; a missing deciding record with no search queries; a result on a card still open; a complete card with no result; an unknown stage; a history naming a model directory that does not exist; a prediction dated after the card; two histories with the same name.
+The validator rejects, each with a message naming the field, at least these: no prediction; a prediction with no date; fewer than two histories; a missing deciding record with no search queries; a result on a card still open; a complete card with no result; an unknown stage; a history naming a model directory that does not exist; a prediction dated after the card; two histories with the same name. It also rejects an empty list of search queries, a reading level other than `full_text`, `abstract` or `secondary`, a `source_id` with no record under `sources/`, and any field the schema does not name.
 
 ## What a card may not say
 
