@@ -1,6 +1,6 @@
 # Project LIFE
 
-**Research status:** working hypothesis and evidence audit; unpublished and not peer reviewed. No contemporary natural origin of an independent hereditary lineage has been established here.
+**Research status:** working hypothesis and evidence audit; unpublished and not peer reviewed. No contemporary natural origin of an independent hereditary lineage has been established here. Work was paused on 3 December 2026; the [checkpoint](TODO.md#resume-here) says where it stands and how to resume.
 
 The [research programme](RESEARCH_PROGRAM.md) defines how case records, source audits, open questions, and decisions will be added to this manuscript. It also explains the relationship to the broader [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) compendium. For citation metadata, see [CITATION.cff](CITATION.cff) and cite the version tag you read.
 
