@@ -1,0 +1,519 @@
+# C1 tuning log. Earlier P0-P2 (old goal metric) are in ..\tuning-invalid-P0-S4.jsonl; S1-S4 there are invalid (argument bug, ran defaults).
+### C1
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  6 fam=[0 0 6 0] blobs=[0 0 66 0] founder=[0 0 4 0] inGel=  66 free= 724 split=2 merge=1 (bath 0, AB 0) assem=133 diss=131
+  seed 101 t=  40 gels=  9 fam=[0 0 9 0] blobs=[0 0 90 0] founder=[0 0 6 0] inGel=  90 free= 643 split=2 merge=1 (bath 0, AB 0) assem=257 diss=252
+  seed 101 t=  60 gels= 11 fam=[0 0 11 0] blobs=[0 0 102 0] founder=[0 0 7 0] inGel= 102 free= 662 split=2 merge=2 (bath 0, AB 0) assem=379 diss=371
+  seed 101 t=  80 gels=  5 fam=[0 0 5 0] blobs=[0 0 43 0] founder=[0 0 6 0] inGel=  43 free= 702 split=3 merge=2 (bath 0, AB 0) assem=507 diss=506
+  seed 101 t= 100 gels=  7 fam=[0 0 7 0] blobs=[0 0 69 0] founder=[0 0 4 0] inGel=  69 free= 633 split=3 merge=2 (bath 0, AB 0) assem=641 diss=638
+  seed 101 t= 120 gels=  7 fam=[0 0 7 0] blobs=[0 0 63 0] founder=[0 0 2 0] inGel=  63 free= 688 split=4 merge=2 (bath 0, AB 0) assem=762 diss=760
+== C1  Dt=0.001 T=120 wall=15s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    7   8.0   12  0.54  0.04 [0 0 7 0]     4     2     0   0     0/0       762  760   15
+eligible 0/1, both families alive 0/1, pooled median gel size 8.0 over 7 gels, median of run medians 8.0
+### C2
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 964 split=2 merge=0 (bath 0, AB 0) assem=15 diss=19
+  seed 101 t=  40 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 962 split=2 merge=0 (bath 0, AB 0) assem=22 diss=26
+  seed 101 t=  60 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 957 split=2 merge=0 (bath 0, AB 0) assem=27 diss=31
+  seed 101 t=  80 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 963 split=2 merge=0 (bath 0, AB 0) assem=34 diss=38
+  seed 101 t= 100 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 970 split=2 merge=0 (bath 0, AB 0) assem=39 diss=43
+  seed 101 t= 120 gels=  1 fam=[0 0 1 0] blobs=[0 0 8 0] founder=[0 0 0 0] inGel=   8 free= 942 split=2 merge=0 (bath 0, AB 0) assem=53 diss=56
+== C2  Dt=0.001 T=120 wall=14s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    1   8.0    8  0.37  0.01 [0 0 1 0]     2     0     0   0     0/0        53   56   14
+eligible 0/1, both families alive 0/1, pooled median gel size 8.0 over 1 gels, median of run medians 8.0
+### C3
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  4 fam=[0 0 4 0] blobs=[0 0 35 0] founder=[0 0 4 0] inGel=  35 free= 704 split=2 merge=0 (bath 0, AB 0) assem=72 diss=74
+  seed 101 t=  40 gels=  3 fam=[0 0 3 0] blobs=[0 0 24 0] founder=[0 0 3 0] inGel=  24 free= 745 split=2 merge=0 (bath 0, AB 0) assem=146 diss=149
+  seed 101 t=  60 gels=  2 fam=[0 0 2 0] blobs=[0 0 16 0] founder=[0 0 1 0] inGel=  16 free= 789 split=2 merge=0 (bath 0, AB 0) assem=211 diss=215
+  seed 101 t=  80 gels=  1 fam=[0 0 1 0] blobs=[0 0 9 0] founder=[0 0 0 0] inGel=   9 free= 716 split=2 merge=0 (bath 0, AB 0) assem=280 diss=285
+  seed 101 t= 100 gels=  4 fam=[0 0 4 0] blobs=[0 0 32 0] founder=[0 0 3 0] inGel=  32 free= 706 split=2 merge=0 (bath 0, AB 0) assem=354 diss=356
+  seed 101 t= 120 gels=  3 fam=[0 0 3 0] blobs=[0 0 28 0] founder=[0 0 2 0] inGel=  28 free= 748 split=2 merge=0 (bath 0, AB 0) assem=429 diss=432
+== C3  Dt=0.001 T=120 wall=15s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    3   9.0   10  0.50  0.02 [0 0 3 0]     2     0     0   0     0/0       429  432   15
+eligible 0/1, both families alive 0/1, pooled median gel size 9.0 over 3 gels, median of run medians 9.0
+### C4
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  3 fam=[0 0 3 0] blobs=[0 0 28 0] founder=[0 0 2 0] inGel=  28 free= 752 split=3 merge=0 (bath 0, AB 0) assem=71 diss=73
+  seed 101 t=  40 gels=  4 fam=[0 0 4 0] blobs=[0 0 34 0] founder=[0 0 1 0] inGel=  34 free= 762 split=3 merge=0 (bath 0, AB 0) assem=140 diss=141
+  seed 101 t=  60 gels=  2 fam=[0 0 2 0] blobs=[0 0 17 0] founder=[0 0 2 0] inGel=  17 free= 780 split=3 merge=0 (bath 0, AB 0) assem=209 diss=212
+  seed 101 t=  80 gels=  3 fam=[0 0 3 0] blobs=[0 0 27 0] founder=[0 0 1 0] inGel=  27 free= 729 split=3 merge=0 (bath 0, AB 0) assem=270 diss=272
+  seed 101 t= 100 gels=  6 fam=[0 0 6 0] blobs=[0 0 56 0] founder=[0 0 5 0] inGel=  56 free= 771 split=4 merge=0 (bath 0, AB 0) assem=336 diss=336
+  seed 101 t= 120 gels=  4 fam=[0 0 4 0] blobs=[0 0 36 0] founder=[0 0 3 0] inGel=  36 free= 754 split=4 merge=0 (bath 0, AB 0) assem=400 diss=402
+== C4  Dt=0.001 T=120 wall=15s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    4   9.0   10  0.50  0.02 [0 0 4 0]     4     0     0   0     0/0       400  402   15
+eligible 0/1, both families alive 0/1, pooled median gel size 9.0 over 4 gels, median of run medians 9.0
+### C5
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels= 41 fam=[3 0 38 0] blobs=[50 0 441 0] founder=[16 0 19 0] inGel= 491 free= 374 split=33 merge=23 (bath 7, AB 0) assem=192 diss=164
+  seed 101 t=  40 gels= 49 fam=[2 0 47 0] blobs=[66 0 502 0] founder=[5 0 41 0] inGel= 568 free= 357 split=63 merge=56 (bath 16, AB 0) assem=375 diss=334
+  seed 101 t=  60 gels= 46 fam=[2 0 44 0] blobs=[20 0 477 0] founder=[2 0 32 0] inGel= 497 free= 388 split=99 merge=80 (bath 23, AB 0) assem=564 diss=537
+  seed 101 t=  80 gels= 37 fam=[1 0 36 0] blobs=[20 0 413 0] founder=[2 0 27 0] inGel= 433 free= 412 split=129 merge=109 (bath 26, AB 0) assem=766 diss=750
+  seed 101 t= 100 gels= 39 fam=[2 0 37 0] blobs=[32 0 423 0] founder=[1 0 32 0] inGel= 455 free= 389 split=150 merge=132 (bath 30, AB 0) assem=988 diss=969
+  seed 101 t= 120 gels= 37 fam=[0 0 37 0] blobs=[0 0 460 0] founder=[0 0 35 0] inGel= 460 free= 407 split=171 merge=155 (bath 31, AB 0) assem=1191 diss=1172
+== C5  Dt=0.001 T=120 wall=18s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    7   0   NaN   37  11.0   35  0.73  0.31 [0 0 37 0]   171   155    31   0   449/0      1191 1172   18
+eligible 0/1, both families alive 0/1, pooled median gel size 11.0 over 37 gels, median of run medians 11.0
+### C6
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels= 36 fam=[0 1 35 0] blobs=[0 19 370 0] founder=[0 8 20 0] inGel= 389 free= 362 split=19 merge=18 (bath 2, AB 0) assem=279 diss=248
+  seed 101 t=  40 gels= 28 fam=[0 0 28 0] blobs=[0 0 389 0] founder=[0 0 32 0] inGel= 389 free= 371 split=48 merge=49 (bath 2, AB 0) assem=541 diss=516
+  seed 101 t=  60 gels= 40 fam=[0 0 40 0] blobs=[0 0 499 0] founder=[0 0 30 0] inGel= 499 free= 371 split=84 merge=88 (bath 2, AB 0) assem=799 diss=756
+  seed 101 t=  80 gels= 34 fam=[0 0 34 0] blobs=[0 0 423 0] founder=[0 0 33 0] inGel= 423 free= 389 split=122 merge=120 (bath 2, AB 0) assem=1034 diss=1006
+  seed 101 t= 100 gels= 40 fam=[0 0 40 0] blobs=[0 0 459 0] founder=[0 0 28 0] inGel= 459 free= 346 split=166 merge=160 (bath 2, AB 0) assem=1290 diss=1260
+  seed 101 t= 120 gels= 39 fam=[0 0 39 0] blobs=[0 0 490 0] founder=[0 0 39 0] inGel= 490 free= 328 split=202 merge=201 (bath 2, AB 0) assem=1516 diss=1483
+== C6  Dt=0.001 T=120 wall=18s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN   39  12.0   39  0.78  0.33 [0 0 39 0]   202   201     2   0    22/0      1516 1483   18
+eligible 0/1, both families alive 0/1, pooled median gel size 12.0 over 39 gels, median of run medians 12.0
+### C7
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  2 fam=[0 0 2 0] blobs=[0 0 20 0] founder=[0 0 3 0] inGel=  20 free= 817 split=1 merge=0 (bath 0, AB 0) assem=27 diss=28
+  seed 101 t=  40 gels=  1 fam=[0 0 1 0] blobs=[0 0 8 0] founder=[0 0 0 0] inGel=   8 free= 783 split=1 merge=0 (bath 0, AB 0) assem=47 diss=49
+  seed 101 t=  60 gels=  2 fam=[0 0 2 0] blobs=[0 0 16 0] founder=[0 0 0 0] inGel=  16 free= 794 split=1 merge=0 (bath 0, AB 0) assem=63 diss=64
+  seed 101 t=  80 gels=  1 fam=[0 0 1 0] blobs=[0 0 8 0] founder=[0 0 2 0] inGel=   8 free= 808 split=1 merge=0 (bath 0, AB 0) assem=98 diss=100
+  seed 101 t= 100 gels=  2 fam=[0 0 2 0] blobs=[0 0 18 0] founder=[0 0 1 0] inGel=  18 free= 785 split=1 merge=0 (bath 0, AB 0) assem=118 diss=119
+  seed 101 t= 120 gels=  0 fam=[0 0 0 0] blobs=[0 0 0 0] founder=[0 0 0 0] inGel=   0 free= 789 split=1 merge=0 (bath 0, AB 0) assem=147 diss=150
+== C7  Dt=0.001 T=120 wall=15s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.47  0.00 [0 0 0 0]     1     0     0   0     0/0       147  150   15
+eligible 0/1, both families alive 0/1, pooled median gel size NaN over 0 gels, median of run medians 0.0
+### C8
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  20 gels=  9 fam=[0 0 9 0] blobs=[0 0 97 0] founder=[0 0 9 0] inGel=  97 free= 689 split=4 merge=0 (bath 0, AB 0) assem=142 diss=140
+  seed 101 t=  40 gels=  9 fam=[0 0 9 0] blobs=[0 0 102 0] founder=[0 0 8 0] inGel= 102 free= 660 split=4 merge=0 (bath 0, AB 0) assem=283 diss=281
+  seed 101 t=  60 gels= 11 fam=[0 0 11 0] blobs=[0 0 118 0] founder=[0 0 12 0] inGel= 118 free= 680 split=5 merge=1 (bath 0, AB 0) assem=439 diss=435
+  seed 101 t=  80 gels=  6 fam=[0 0 6 0] blobs=[0 0 54 0] founder=[0 0 6 0] inGel=  54 free= 647 split=5 merge=2 (bath 0, AB 0) assem=568 diss=568
+  seed 101 t= 100 gels=  8 fam=[0 0 8 0] blobs=[0 0 86 0] founder=[0 0 7 0] inGel=  86 free= 657 split=6 merge=2 (bath 0, AB 0) assem=704 diss=703
+  seed 101 t= 120 gels= 12 fam=[0 0 12 0] blobs=[0 0 115 0] founder=[0 0 7 0] inGel= 115 free= 658 split=8 merge=3 (bath 0, AB 0) assem=829 diss=825
+== C8  Dt=0.001 T=120 wall=16s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN   12   8.5   18  0.56  0.08 [0 0 12 0]     8     3     0   0     0/0       829  825   16
+eligible 0/1, both families alive 0/1, pooled median gel size 8.5 over 12 gels, median of run medians 9.0
+### F-k0.15-off0.5
+F-k0.15-off0.5 BondStiffness=0.15,RepulsionStiffness=0.15,RuptureForce=0.15,Dt=0.001,OffRate=0.5 | gels=23.0 med=55 bound=0.91 splits=0
+### F-k0.15-off1
+F-k0.15-off1 BondStiffness=0.15,RepulsionStiffness=0.15,RuptureForce=0.15,Dt=0.001,OffRate=1 | gels=10.0 med=11 bound=0.30 splits=2
+### F-k0.15-off2
+F-k0.15-off2 BondStiffness=0.15,RepulsionStiffness=0.15,RuptureForce=0.15,Dt=0.001,OffRate=2 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.15-off4
+F-k0.15-off4 BondStiffness=0.15,RepulsionStiffness=0.15,RuptureForce=0.15,Dt=0.001,OffRate=4 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.3-off0.5
+F-k0.3-off0.5 BondStiffness=0.3,RepulsionStiffness=0.3,RuptureForce=0.3,Dt=0.0005,OffRate=0.5 | gels=22.0 med=50 bound=0.81 splits=0
+### F-k0.3-off1
+F-k0.3-off1 BondStiffness=0.3,RepulsionStiffness=0.3,RuptureForce=0.3,Dt=0.0005,OffRate=1 | gels=12.0 med=12 bound=0.12 splits=0
+### F-k0.3-off2
+F-k0.3-off2 BondStiffness=0.3,RepulsionStiffness=0.3,RuptureForce=0.3,Dt=0.0005,OffRate=2 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.3-off4
+F-k0.3-off4 BondStiffness=0.3,RepulsionStiffness=0.3,RuptureForce=0.3,Dt=0.0005,OffRate=4 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.5-off0.5
+F-k0.5-off0.5 BondStiffness=0.5,RepulsionStiffness=0.5,RuptureForce=0.5,Dt=0.0003,OffRate=0.5 | gels=41.5 med=69 bound=0.83 splits=1
+### F-k0.5-off1
+F-k0.5-off1 BondStiffness=0.5,RepulsionStiffness=0.5,RuptureForce=0.5,Dt=0.0003,OffRate=1 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.5-off2
+F-k0.5-off2 BondStiffness=0.5,RepulsionStiffness=0.5,RuptureForce=0.5,Dt=0.0003,OffRate=2 | gels=0.0 med=0 bound=0.00 splits=0
+### F-k0.5-off4
+F-k0.5-off4 BondStiffness=0.5,RepulsionStiffness=0.5,RuptureForce=0.5,Dt=0.0003,OffRate=4 | gels=0.0 med=0 bound=0.00 splits=0
+### D1
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 39 fam=[0 0 31 8] blobs=[0 0 992 409] founder=[0 0 1 92] inGel=1401 free=  35 split=135 merge=161 (bath 5, AB 37) assem=94 diss=20
+  seed 101 t=  60 gels= 40 fam=[0 0 28 12] blobs=[0 0 1020 434] founder=[0 0 0 98] inGel=1454 free=  27 split=262 merge=290 (bath 5, AB 75) assem=106 diss=30
+  seed 101 t=  90 gels= 35 fam=[0 0 25 10] blobs=[0 0 827 606] founder=[0 0 2 97] inGel=1433 free=  31 split=375 merge=411 (bath 5, AB 115) assem=112 diss=35
+  seed 101 t= 120 gels= 35 fam=[0 0 22 13] blobs=[0 0 785 604] founder=[0 0 2 88] inGel=1389 free=  31 split=488 merge=525 (bath 5, AB 170) assem=118 diss=45
+== D1  Dt=0.001 T=120 wall=31s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    8   0   NaN   35  22.0  311  0.98  0.93 [0 0 22 13]   488   525     5 170   136/0       118   45   31
+eligible 0/1, both families alive 0/1, pooled median gel size 22.0 over 35 gels, median of run medians 22.0
+### D2
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 48 fam=[0 0 35 13] blobs=[0 0 976 349] founder=[0 0 0 90] inGel=1325 free=  73 split=154 merge=175 (bath 2, AB 34) assem=96 diss=27
+  seed 101 t=  60 gels= 39 fam=[0 0 19 20] blobs=[0 0 611 761] founder=[0 0 0 96] inGel=1372 free=  57 split=328 merge=358 (bath 2, AB 127) assem=113 diss=41
+  seed 101 t=  90 gels= 51 fam=[0 0 24 27] blobs=[0 0 628 733] founder=[0 0 6 90] inGel=1361 free=  55 split=492 merge=514 (bath 2, AB 220) assem=126 diss=53
+  seed 101 t= 120 gels= 47 fam=[0 0 16 31] blobs=[0 0 411 970] founder=[0 0 2 91] inGel=1381 free=  44 split=667 merge=691 (bath 2, AB 324) assem=137 diss=65
+== D2  Dt=0.001 T=120 wall=30s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    5   0   NaN   47  18.0  152  0.97  0.92 [0 0 16 31]   667   691     2 324    26/0       137   65   30
+eligible 0/1, both families alive 0/1, pooled median gel size 18.0 over 47 gels, median of run medians 18.0
+### D3
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free= 900 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 41 fam=[0 0 35 6] blobs=[0 0 699 201] founder=[0 0 8 88] inGel= 900 free=  44 split=61 merge=68 (bath 5, AB 15) assem=63 diss=15
+  seed 101 t=  60 gels= 40 fam=[0 0 30 10] blobs=[0 0 699 230] founder=[0 0 8 87] inGel= 929 free=  26 split=147 merge=161 (bath 5, AB 36) assem=71 diss=24
+  seed 101 t=  90 gels= 39 fam=[0 0 32 7] blobs=[0 0 667 274] founder=[0 0 10 85] inGel= 941 free=  33 split=231 merge=245 (bath 5, AB 67) assem=73 diss=26
+  seed 101 t= 120 gels= 33 fam=[0 0 26 7] blobs=[0 0 619 325] founder=[0 0 7 91] inGel= 944 free=  23 split=317 merge=336 (bath 5, AB 103) assem=78 diss=32
+== D3  Dt=0.001 T=120 wall=21s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    7   0   NaN   33  17.0  163  0.98  0.94 [0 0 26 7]   317   336     5 103    62/0        78   32   21
+eligible 0/1, both families alive 0/1, pooled median gel size 17.0 over 33 gels, median of run medians 17.0
+### D4
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free= 900 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 45 fam=[0 0 34 11] blobs=[0 0 572 266] founder=[0 0 8 84] inGel= 838 free=  74 split=68 merge=82 (bath 1, AB 19) assem=85 diss=34
+  seed 101 t=  60 gels= 41 fam=[0 0 33 8] blobs=[0 0 577 294] founder=[0 0 11 78] inGel= 871 free=  71 split=163 merge=185 (bath 1, AB 60) assem=102 diss=50
+  seed 101 t=  90 gels= 42 fam=[0 0 25 17] blobs=[0 0 590 321] founder=[0 0 11 78] inGel= 911 free=  57 split=263 merge=299 (bath 1, AB 101) assem=114 diss=61
+  seed 101 t= 120 gels= 37 fam=[0 0 24 13] blobs=[0 0 439 389] founder=[0 0 8 74] inGel= 828 free=  67 split=359 merge=407 (bath 1, AB 162) assem=136 diss=76
+== D4  Dt=0.001 T=120 wall=20s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    6   0   NaN   37  16.0   92  0.93  0.83 [0 0 24 13]   359   407     1 162    12/0       136   76   20
+eligible 0/1, both families alive 0/1, pooled median gel size 16.0 over 37 gels, median of run medians 16.0
+### D5
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free= 600 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 27 fam=[0 2 20 5] blobs=[0 27 404 175] founder=[0 8 1 89] inGel= 606 free=  41 split=31 merge=40 (bath 1, AB 12) assem=44 diss=13
+  seed 101 t=  60 gels= 29 fam=[0 1 22 6] blobs=[0 8 402 195] founder=[0 1 3 93] inGel= 605 free=  40 split=91 merge=94 (bath 1, AB 31) assem=52 diss=23
+  seed 101 t=  90 gels= 29 fam=[0 0 23 6] blobs=[0 0 437 193] founder=[0 0 4 88] inGel= 630 free=  24 split=139 merge=146 (bath 1, AB 55) assem=68 diss=31
+  seed 101 t= 120 gels= 22 fam=[0 0 20 2] blobs=[0 0 417 189] founder=[0 0 8 84] inGel= 606 free=  31 split=192 merge=196 (bath 1, AB 68) assem=73 diss=39
+== D5  Dt=0.001 T=120 wall=15s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN   22  14.5  125  0.96  0.87 [0 0 20 2]   192   196     1  68    14/0        73   39   15
+eligible 0/1, both families alive 0/1, pooled median gel size 14.5 over 22 gels, median of run medians 15.0
+### D6
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free= 600 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 29 fam=[0 0 22 7] blobs=[0 0 441 166] founder=[0 0 0 100] inGel= 607 free=  21 split=23 merge=29 (bath 0, AB 6) assem=42 diss=10
+  seed 101 t=  60 gels= 25 fam=[0 0 18 7] blobs=[0 0 372 271] founder=[0 0 0 99] inGel= 643 free=  18 split=64 merge=76 (bath 0, AB 25) assem=45 diss=13
+  seed 101 t=  90 gels= 23 fam=[0 0 18 5] blobs=[0 0 396 278] founder=[0 0 1 99] inGel= 674 free=  12 split=94 merge=110 (bath 0, AB 35) assem=46 diss=14
+  seed 101 t= 120 gels= 19 fam=[0 0 14 5] blobs=[0 0 402 273] founder=[0 0 1 97] inGel= 675 free=   7 split=125 merge=143 (bath 0, AB 48) assem=47 diss=15
+== D6  Dt=0.001 T=120 wall=16s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   11   0   NaN   19  22.0  163  0.99  0.96 [0 0 14 5]   125   143     0  48     0/0        47   15   16
+eligible 0/1, both families alive 0/1, pooled median gel size 22.0 over 19 gels, median of run medians 22.0
+### D7
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free=1400 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 45 fam=[0 0 41 4] blobs=[0 0 904 291] founder=[0 0 2 91] inGel=1195 free=  99 split=172 merge=202 (bath 4, AB 34) assem=133 diss=64
+  seed 101 t=  60 gels= 50 fam=[0 0 41 9] blobs=[0 0 937 276] founder=[0 0 7 76] inGel=1213 free= 105 split=388 merge=418 (bath 4, AB 76) assem=190 diss=113
+  seed 101 t=  90 gels= 46 fam=[0 0 37 9] blobs=[0 0 954 303] founder=[0 0 15 79] inGel=1257 free=  93 split=581 merge=621 (bath 4, AB 125) assem=226 diss=143
+  seed 101 t= 120 gels= 55 fam=[0 0 45 10] blobs=[0 0 944 300] founder=[0 0 22 63] inGel=1244 free= 122 split=777 merge=821 (bath 4, AB 180) assem=274 diss=189
+== D7  Dt=0.001 T=120 wall=28s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false    3   0   NaN   55  16.0   98  0.92  0.83 [0 0 45 10]   777   821     4 180    45/0       274  189   28
+eligible 0/1, both families alive 0/1, pooled median gel size 16.0 over 55 gels, median of run medians 16.0
+### D8
+  seed 101 t=   0 gels=  2 fam=[1 1 0 0] blobs=[50 50 0 0] founder=[50 50 0 0] inGel= 100 free= 900 split=0 merge=0 (bath 0, AB 0) assem=0 diss=0
+  seed 101 t=  30 gels= 41 fam=[0 0 34 7] blobs=[0 0 506 157] founder=[0 0 4 63] inGel= 663 free= 105 split=78 merge=81 (bath 1, AB 27) assem=105 diss=62
+  seed 101 t=  60 gels= 45 fam=[0 0 38 7] blobs=[0 0 618 206] founder=[0 0 18 69] inGel= 824 free=  99 split=178 merge=186 (bath 1, AB 63) assem=155 diss=103
+  seed 101 t=  90 gels= 43 fam=[0 0 36 7] blobs=[0 0 534 237] founder=[0 0 15 69] inGel= 771 free= 102 split=291 merge=298 (bath 1, AB 100) assem=196 diss=147
+  seed 101 t= 120 gels= 38 fam=[0 0 25 13] blobs=[0 0 480 267] founder=[0 0 16 64] inGel= 747 free= 112 split=399 merge=408 (bath 1, AB 136) assem=217 diss=176
+== D8  Dt=0.001 T=120 wall=19s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN   38  18.5   58  0.89  0.75 [0 0 25 13]   399   408     1 136     9/0       217  176   19
+eligible 0/1, both families alive 0/1, pooled median gel size 18.5 over 38 gels, median of run medians 19.0
+### search1
+SUMMARY R3 | elig 0 both 0 of 2 | median 9.0 gels/run 4.5 | maxGenAB 0 minF NaN | splits 11 assem 589 bathM 0 abM 0 | Dt 0.0005 wall 16 @ Blobs=400,FounderBlobs=33,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.132,OnRate=155,OffRate=3.53,RuptureForce=0.166,ShearRate=4.37,Dt=0.0005
+SUMMARY R6 | elig 0 both 0 of 2 | median 10.0 gels/run 22.5 | maxGenAB 0 minF NaN | splits 237 assem 956 bathM 12 abM 24 | Dt 0.001 wall 17 @ Blobs=795,FounderBlobs=69,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.095,OnRate=30.9,OffRate=1.67,RuptureForce=0.0447,ShearRate=4.9,Dt=0.001
+SUMMARY R7 | elig 0 both 0 of 2 | median 9.0 gels/run 18.0 | maxGenAB 0 minF NaN | splits 64 assem 1070 bathM 1 abM 4 | Dt 0.001 wall 17 @ Blobs=1023,FounderBlobs=60,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.023,OnRate=7.08,OffRate=0.75,RuptureForce=0.271,ShearRate=3.04,Dt=0.001
+SUMMARY R8 | elig 0 both 0 of 2 | median 10.0 gels/run 36.5 | maxGenAB 0 minF NaN | splits 313 assem 1308 bathM 20 abM 74 | Dt 0.001 wall 22 @ Blobs=1022,FounderBlobs=68,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.101,OnRate=71.7,OffRate=3.9,RuptureForce=0.0569,ShearRate=2.02,Dt=0.001
+SUMMARY R4 | elig 0 both 0 of 2 | median 8.0 gels/run 1.5 | maxGenAB 0 minF NaN | splits 5 assem 199 bathM 0 abM 0 | Dt 0.0004 wall 23 @ Blobs=643,FounderBlobs=43,Valence=3,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.090,OnRate=5.77,OffRate=0.3,RuptureForce=0.0686,ShearRate=1.04,Dt=0.0004
+SUMMARY R5 | elig 1 both 0 of 2 | median 13.0 gels/run 40.0 | maxGenAB 11 minF 0.000 | splits 494 assem 291 bathM 13 abM 263 | Dt 0.001 wall 23 @ Blobs=903,FounderBlobs=93,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.094,OnRate=92.7,OffRate=1.41,RuptureForce=0.281,ShearRate=1.4,Dt=0.001
+SUMMARY R2 | elig 0 both 0 of 2 | median 15.0 gels/run 28.0 | maxGenAB 0 minF NaN | splits 388 assem 261 bathM 4 abM 134 | Dt 0.0004 wall 35 @ Blobs=766,FounderBlobs=54,Valence=4,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.027,OnRate=19.7,OffRate=0.316,RuptureForce=0.526,ShearRate=3.9,Dt=0.0004
+SUMMARY R1 | elig 1 both 0 of 2 | median 181.0 gels/run 8.5 | maxGenAB 27 minF 0.000 | splits 231 assem 205 bathM 26 abM 99 | Dt 0.00025 wall 169 @ Blobs=1879,FounderBlobs=44,Valence=5,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.152,OnRate=83.7,OffRate=0.384,RuptureForce=0.646,ShearRate=2.71,Dt=0.00025
+SUMMARY R10 | elig 0 both 0 of 2 | median 11.0 gels/run 22.0 | maxGenAB 0 minF NaN | splits 125 assem 1210 bathM 1 abM 0 | Dt 0.001 wall 29 @ Blobs=776,FounderBlobs=42,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.043,OnRate=93.9,OffRate=2.28,RuptureForce=0.0616,ShearRate=1.85,Dt=0.001
+SUMMARY R14 | elig 0 both 0 of 2 | median 10.0 gels/run 0.5 | maxGenAB 0 minF NaN | splits 4 assem 147 bathM 0 abM 0 | Dt 0.0004 wall 34 @ Blobs=565,FounderBlobs=61,Valence=3,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.087,OnRate=60.1,OffRate=4.96,RuptureForce=0.138,ShearRate=2.89,Dt=0.0004
+SUMMARY R12 | elig 1 both 0 of 2 | median 13.0 gels/run 34.5 | maxGenAB 7 minF 0.000 | splits 928 assem 323 bathM 12 abM 275 | Dt 0.001 wall 43 @ Blobs=993,FounderBlobs=33,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.023,OnRate=117,OffRate=0.679,RuptureForce=0.555,ShearRate=6.45,Dt=0.001
+SUMMARY R13 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 1 assem 0 bathM 0 abM 0 | Dt 0.0005 wall 43 @ Blobs=1136,FounderBlobs=72,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.114,OnRate=5.7,OffRate=4.64,RuptureForce=0.0472,ShearRate=0.313,Dt=0.0005
+SUMMARY R11 | elig 0 both 0 of 2 | median 22.0 gels/run 14.5 | maxGenAB 2 minF 0.714 | splits 11 assem 53 bathM 5 abM 4 | Dt 0.0005 wall 47 @ Blobs=531,FounderBlobs=65,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.022,OnRate=158,OffRate=0.538,RuptureForce=0.122,ShearRate=0.529,Dt=0.0005
+SUMMARY R9 | elig 0 both 0 of 2 | median 11.0 gels/run 29.0 | maxGenAB 17 minF 0.300 | splits 181 assem 486 bathM 18 abM 38 | Dt 0.0005 wall 48 @ Blobs=697,FounderBlobs=78,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.197,OnRate=72.9,OffRate=0.705,RuptureForce=0.138,ShearRate=0.52,Dt=0.0005
+SUMMARY R16 | elig 0 both 0 of 2 | median 11.0 gels/run 35.0 | maxGenAB 0 minF NaN | splits 220 assem 961 bathM 10 abM 33 | Dt 0.0005 wall 57 @ Blobs=960,FounderBlobs=31,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.027,OnRate=12.6,OffRate=0.167,RuptureForce=0.51,ShearRate=2.43,Dt=0.0005
+SUMMARY R15 | elig 1 both 0 of 2 | median 29.0 gels/run 13.0 | maxGenAB 2 minF 0.000 | splits 11 assem 125 bathM 17 abM 3 | Dt 0.0005 wall 82 @ Blobs=1132,FounderBlobs=99,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.082,OnRate=141,OffRate=0.116,RuptureForce=0.302,ShearRate=0.324,Dt=0.0005
+SUMMARY R23 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 0 assem 0 bathM 0 abM 0 | Dt 0.0005 wall 22 @ Blobs=642,FounderBlobs=32,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.024,OnRate=5.19,OffRate=3.39,RuptureForce=0.882,ShearRate=6.61,Dt=0.0005
+SUMMARY R18 | elig 0 both 0 of 2 | median 10.0 gels/run 20.5 | maxGenAB 0 minF NaN | splits 89 assem 439 bathM 6 abM 10 | Dt 0.0005 wall 28 @ Blobs=507,FounderBlobs=39,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.052,OnRate=90.2,OffRate=1.53,RuptureForce=0.0952,ShearRate=0.868,Dt=0.0005
+SUMMARY R17 | elig 0 both 0 of 2 | median 13.5 gels/run 41.0 | maxGenAB 0 minF NaN | splits 313 assem 271 bathM 4 abM 166 | Dt 0.001 wall 30 @ Blobs=1105,FounderBlobs=85,Valence=3,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.029,OnRate=92.3,OffRate=0.0716,RuptureForce=0.927,ShearRate=1.72,Dt=0.001
+SUMMARY R22 | elig 0 both 1 of 2 | median 15.0 gels/run 19.0 | maxGenAB 7 minF 0.350 | splits 85 assem 103 bathM 5 abM 41 | Dt 0.0004 wall 31 @ Blobs=456,FounderBlobs=57,Valence=4,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.029,OnRate=31.9,OffRate=0.372,RuptureForce=0.325,ShearRate=0.603,Dt=0.0004
+SUMMARY R24 | elig 0 both 0 of 2 | median 18.5 gels/run 25.0 | maxGenAB 0 minF NaN | splits 296 assem 62 bathM 1 abM 195 | Dt 0.0005 wall 37 @ Blobs=599,FounderBlobs=58,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.021,OnRate=7.89,OffRate=0.0568,RuptureForce=0.0498,ShearRate=8.94,Dt=0.0005
+SUMMARY R20 | elig 1 both 0 of 2 | median 14.0 gels/run 22.0 | maxGenAB 5 minF 0.051 | splits 100 assem 219 bathM 18 abM 24 | Dt 0.0004 wall 39 @ Blobs=707,FounderBlobs=43,Valence=4,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.068,OnRate=5.36,OffRate=0.0984,RuptureForce=0.219,ShearRate=0.379,Dt=0.0004
+SUMMARY R19 | elig 1 both 0 of 2 | median 124.0 gels/run 11.0 | maxGenAB 13 minF 0.000 | splits 159 assem 180 bathM 24 abM 25 | Dt 0.001 wall 46 @ Blobs=1481,FounderBlobs=30,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.128,OnRate=5.31,OffRate=0.102,RuptureForce=0.305,ShearRate=1.99,Dt=0.001
+SUMMARY R21 | elig 0 both 0 of 2 | median 14.0 gels/run 25.5 | maxGenAB 0 minF NaN | splits 443 assem 239 bathM 0 abM 256 | Dt 0.00025 wall 54 @ Blobs=651,FounderBlobs=72,Valence=5,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.067,OnRate=54,OffRate=1.41,RuptureForce=0.273,ShearRate=4.12,Dt=0.00025
+SUMMARY R25 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 2 assem 16 bathM 0 abM 0 | Dt 0.001 wall 12 @ Blobs=777,FounderBlobs=45,Valence=3,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.085,OnRate=13.5,OffRate=4.26,RuptureForce=0.136,ShearRate=1.1,Dt=0.001
+SUMMARY R27 | elig 2 both 0 of 2 | median 12.0 gels/run 57.5 | maxGenAB 11 minF 0.000 | splits 457 assem 369 bathM 47 abM 115 | Dt 0.001 wall 36 @ Blobs=1396,FounderBlobs=68,Valence=3,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.104,OnRate=146,OffRate=0.168,RuptureForce=0.188,ShearRate=0.421,Dt=0.001
+SUMMARY R31 | elig 0 both 0 of 2 | median 27.0 gels/run 27.0 | maxGenAB 0 minF NaN | splits 251 assem 119 bathM 13 abM 107 | Dt 0.0005 wall 57 @ Blobs=1056,FounderBlobs=83,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.031,OnRate=187,OffRate=0.199,RuptureForce=0.398,ShearRate=1.17,Dt=0.0005
+SUMMARY R28 | elig 0 both 0 of 2 | median 9.5 gels/run 27.0 | maxGenAB 0 minF NaN | splits 59 assem 3266 bathM 3 abM 0 | Dt 0.0005 wall 65 @ Blobs=1817,FounderBlobs=48,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.045,OnRate=45.8,OffRate=3.54,RuptureForce=0.0559,ShearRate=0.698,Dt=0.0005
+SUMMARY R29 | elig 1 both 0 of 2 | median 28.0 gels/run 17.5 | maxGenAB 19 minF 0.000 | splits 501 assem 150 bathM 10 abM 126 | Dt 0.0004 wall 70 @ Blobs=1021,FounderBlobs=33,Valence=4,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.037,OnRate=32.3,OffRate=0.327,RuptureForce=0.982,ShearRate=6.13,Dt=0.0004
+SUMMARY R32 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 0 assem 4 bathM 0 abM 0 | Dt 0.00025 wall 82 @ Blobs=1415,FounderBlobs=46,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.033,OnRate=7.86,OffRate=3.23,RuptureForce=0.0833,ShearRate=1.96,Dt=0.00025
+SUMMARY R30 | elig 0 both 0 of 2 | median 13.0 gels/run 47.0 | maxGenAB 0 minF NaN | splits 1291 assem 1281 bathM 5 abM 402 | Dt 0.00025 wall 118 @ Blobs=1225,FounderBlobs=36,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.037,OnRate=140,OffRate=1.93,RuptureForce=0.0605,ShearRate=6.79,Dt=0.00025
+SUMMARY R26 | elig 0 both 0 of 2 | median 137.0 gels/run 10.5 | maxGenAB 0 minF NaN | splits 211 assem 213 bathM 18 abM 94 | Dt 0.00025 wall 202 @ Blobs=1783,FounderBlobs=88,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.020,OnRate=32,OffRate=0.371,RuptureForce=0.587,ShearRate=1.31,Dt=0.00025
+SUMMARY R34 | elig 0 both 0 of 2 | median 14.0 gels/run 30.0 | maxGenAB 0 minF NaN | splits 447 assem 210 bathM 1 abM 225 | Dt 0.001 wall 33 @ Blobs=666,FounderBlobs=52,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.138,OnRate=32.2,OffRate=1.2,RuptureForce=0.0815,ShearRate=5.05,Dt=0.001
+SUMMARY R39 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 4 assem 25 bathM 0 abM 0 | Dt 0.0004 wall 35 @ Blobs=653,FounderBlobs=42,Valence=3,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.041,OnRate=79.1,OffRate=4.1,RuptureForce=0.0453,ShearRate=0.763,Dt=0.0004
+SUMMARY R37 | elig 0 both 0 of 2 | median 43.0 gels/run 19.5 | maxGenAB 0 minF NaN | splits 78 assem 163 bathM 10 abM 18 | Dt 0.001 wall 51 @ Blobs=1244,FounderBlobs=67,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.063,OnRate=18.1,OffRate=0.108,RuptureForce=0.47,ShearRate=0.639,Dt=0.001
+SUMMARY R33 | elig 0 both 0 of 2 | median 12.0 gels/run 84.5 | maxGenAB 0 minF NaN | splits 1433 assem 1562 bathM 34 abM 687 | Dt 0.001 wall 53 @ Blobs=1918,FounderBlobs=66,Valence=3,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.020,OnRate=24.6,OffRate=0.279,RuptureForce=0.651,ShearRate=1.11,Dt=0.001
+SUMMARY R36 | elig 0 both 0 of 2 | median 30.0 gels/run 29.0 | maxGenAB 0 minF NaN | splits 503 assem 168 bathM 8 abM 112 | Dt 0.001 wall 59 @ Blobs=1466,FounderBlobs=61,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.138,OnRate=103,OffRate=0.613,RuptureForce=0.292,ShearRate=2.81,Dt=0.001
+SUMMARY R38 | elig 0 both 0 of 2 | median 64.5 gels/run 8.0 | maxGenAB 0 minF NaN | splits 67 assem 66 bathM 4 abM 20 | Dt 0.0005 wall 61 @ Blobs=712,FounderBlobs=89,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.182,OnRate=168,OffRate=0.933,RuptureForce=0.449,ShearRate=8.23,Dt=0.0005
+SUMMARY R35 | elig 0 both 0 of 2 | median 24.0 gels/run 11.5 | maxGenAB 0 minF NaN | splits 6 assem 53 bathM 3 abM 12 | Dt 0.00025 wall 67 @ Blobs=548,FounderBlobs=58,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.065,OnRate=13.4,OffRate=0.154,RuptureForce=0.157,ShearRate=0.512,Dt=0.00025
+SUMMARY R40 | elig 0 both 0 of 2 | median 54.0 gels/run 14.0 | maxGenAB 0 minF NaN | splits 398 assem 86 bathM 5 abM 138 | Dt 0.00025 wall 109 @ Blobs=846,FounderBlobs=30,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.023,OnRate=56.7,OffRate=0.325,RuptureForce=0.0958,ShearRate=9.22,Dt=0.00025
+SUMMARY R44 | elig 0 both 0 of 2 | median 8.5 gels/run 3.0 | maxGenAB 0 minF NaN | splits 4 assem 430 bathM 0 abM 0 | Dt 0.0005 wall 45 @ Blobs=1226,FounderBlobs=46,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.033,OnRate=27.2,OffRate=4.17,RuptureForce=0.217,ShearRate=1.24,Dt=0.0005
+SUMMARY R42 | elig 0 both 0 of 2 | median 11.0 gels/run 60.0 | maxGenAB 0 minF NaN | splits 1199 assem 2206 bathM 13 abM 310 | Dt 0.001 wall 47 @ Blobs=1640,FounderBlobs=58,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.032,OnRate=15.7,OffRate=0.71,RuptureForce=0.0352,ShearRate=6.9,Dt=0.001
+SUMMARY R45 | elig 2 both 0 of 2 | median 14.0 gels/run 64.0 | maxGenAB 24 minF 0.000 | splits 878 assem 766 bathM 92 abM 162 | Dt 0.001 wall 54 @ Blobs=1779,FounderBlobs=56,Valence=3,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.157,OnRate=8.14,OffRate=0.103,RuptureForce=0.415,ShearRate=0.352,Dt=0.001
+SUMMARY R41 | elig 0 both 0 of 2 | median 16.0 gels/run 35.5 | maxGenAB 0 minF NaN | splits 835 assem 318 bathM 5 abM 382 | Dt 0.0005 wall 60 @ Blobs=1021,FounderBlobs=54,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.050,OnRate=56.6,OffRate=0.642,RuptureForce=0.499,ShearRate=3.67,Dt=0.0005
+SUMMARY R48 | elig 0 both 0 of 2 | median 61.0 gels/run 7.5 | maxGenAB 0 minF NaN | splits 71 assem 37 bathM 0 abM 36 | Dt 0.00025 wall 74 @ Blobs=478,FounderBlobs=45,Valence=5,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.123,OnRate=97.1,OffRate=0.0796,RuptureForce=0.112,ShearRate=5.08,Dt=0.00025
+SUMMARY R46 | elig 0 both 0 of 2 | median 20.0 gels/run 40.0 | maxGenAB 0 minF NaN | splits 961 assem 164 bathM 7 abM 306 | Dt 0.0005 wall 87 @ Blobs=1072,FounderBlobs=31,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.175,OnRate=111,OffRate=3.63,RuptureForce=0.157,ShearRate=7.63,Dt=0.0005
+SUMMARY R43 | elig 0 both 1 of 2 | median 87.0 gels/run 7.5 | maxGenAB 0 minF NaN | splits 5 assem 66 bathM 9 abM 1 | Dt 0.00025 wall 95 @ Blobs=701,FounderBlobs=67,Valence=6,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.040,OnRate=40.7,OffRate=0.0737,RuptureForce=0.455,ShearRate=1.09,Dt=0.00025
+SUMMARY R47 | elig 0 both 0 of 2 | median 205.0 gels/run 6.5 | maxGenAB 0 minF NaN | splits 58 assem 126 bathM 2 abM 12 | Dt 0.0005 wall 119 @ Blobs=1404,FounderBlobs=57,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.053,OnRate=7.46,OffRate=0.0816,RuptureForce=0.784,ShearRate=7.94,Dt=0.0005
+SUMMARY R56 | elig 1 both 0 of 2 | median 25.0 gels/run 22.5 | maxGenAB 4 minF 0.000 | splits 45 assem 109 bathM 15 abM 10 | Dt 0.001 wall 43 @ Blobs=977,FounderBlobs=71,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.156,OnRate=32.8,OffRate=0.161,RuptureForce=0.416,ShearRate=0.509,Dt=0.001
+SUMMARY R54 | elig 0 both 0 of 2 | median 10.0 gels/run 13.5 | maxGenAB 0 minF NaN | splits 37 assem 1094 bathM 0 abM 1 | Dt 0.0005 wall 46 @ Blobs=1028,FounderBlobs=39,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.027,OnRate=10.2,OffRate=0.887,RuptureForce=0.253,ShearRate=2.72,Dt=0.0005
+SUMMARY R52 | elig 0 both 0 of 2 | median 11.0 gels/run 22.5 | maxGenAB 0 minF NaN | splits 267 assem 799 bathM 6 abM 110 | Dt 0.0004 wall 46 @ Blobs=616,FounderBlobs=77,Valence=3,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.054,OnRate=76.3,OffRate=0.372,RuptureForce=0.117,ShearRate=5.32,Dt=0.0004
+SUMMARY R50 | elig 1 both 0 of 2 | median 19.0 gels/run 16.0 | maxGenAB 7 minF 0.000 | splits 65 assem 88 bathM 14 abM 8 | Dt 0.0005 wall 54 @ Blobs=775,FounderBlobs=77,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.061,OnRate=7.08,OffRate=0.131,RuptureForce=0.826,ShearRate=1.62,Dt=0.0005
+SUMMARY R49 | elig 0 both 0 of 2 | median 24.0 gels/run 28.0 | maxGenAB 0 minF NaN | splits 350 assem 131 bathM 4 abM 111 | Dt 0.0005 wall 54 @ Blobs=852,FounderBlobs=37,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.031,OnRate=196,OffRate=0.284,RuptureForce=0.337,ShearRate=2.99,Dt=0.0005
+SUMMARY R55 | elig 0 both 0 of 2 | median 12.0 gels/run 41.5 | maxGenAB 0 minF NaN | splits 545 assem 1690 bathM 4 abM 110 | Dt 0.0005 wall 55 @ Blobs=1089,FounderBlobs=63,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.032,OnRate=18.6,OffRate=0.265,RuptureForce=0.131,ShearRate=7.76,Dt=0.0005
+SUMMARY R53 | elig 1 both 0 of 2 | median 41.0 gels/run 20.5 | maxGenAB 2 minF 0.000 | splits 22 assem 166 bathM 23 abM 7 | Dt 0.0005 wall 79 @ Blobs=1284,FounderBlobs=67,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.128,OnRate=64,OffRate=0.273,RuptureForce=0.358,ShearRate=0.376,Dt=0.0005
+SUMMARY R51 | elig 0 both 0 of 2 | median 24.0 gels/run 24.5 | maxGenAB 0 minF NaN | splits 308 assem 81 bathM 9 abM 177 | Dt 0.00025 wall 79 @ Blobs=721,FounderBlobs=68,Valence=5,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.095,OnRate=162,OffRate=0.212,RuptureForce=0.0374,ShearRate=2.42,Dt=0.00025
+SUMMARY R63 | elig 0 both 0 of 2 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 0 assem 4 bathM 0 abM 0 | Dt 0.001 wall 15 @ Blobs=1138,FounderBlobs=71,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.041,OnRate=11.4,OffRate=4.46,RuptureForce=0.0473,ShearRate=9.78,Dt=0.001
+SUMMARY R60 | elig 0 both 0 of 2 | median 13.0 gels/run 18.5 | maxGenAB 0 minF NaN | splits 320 assem 363 bathM 0 abM 249 | Dt 0.0005 wall 31 @ Blobs=696,FounderBlobs=87,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.078,OnRate=17.5,OffRate=1.4,RuptureForce=0.531,ShearRate=7.67,Dt=0.0005
+SUMMARY R58 | elig 0 both 0 of 2 | median 15.0 gels/run 20.5 | maxGenAB 0 minF NaN | splits 225 assem 144 bathM 1 abM 123 | Dt 0.0004 wall 32 @ Blobs=541,FounderBlobs=55,Valence=4,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.063,OnRate=37.4,OffRate=0.396,RuptureForce=0.193,ShearRate=2.55,Dt=0.0004
+SUMMARY R59 | elig 0 both 0 of 2 | median 8.0 gels/run 3.0 | maxGenAB 0 minF NaN | splits 5 assem 504 bathM 0 abM 0 | Dt 0.0005 wall 46 @ Blobs=1917,FounderBlobs=77,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.051,OnRate=5.17,OffRate=1.34,RuptureForce=0.124,ShearRate=1.03,Dt=0.0005
+SUMMARY R62 | elig 0 both 0 of 2 | median 11.0 gels/run 72.5 | maxGenAB 0 minF NaN | splits 942 assem 3079 bathM 42 abM 30 | Dt 0.0005 wall 58 @ Blobs=1929,FounderBlobs=58,Valence=3,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.072,OnRate=8.67,OffRate=0.173,RuptureForce=0.0533,ShearRate=1.3,Dt=0.0005
+SUMMARY R61 | elig 1 both 0 of 2 | median 80.5 gels/run 14.0 | maxGenAB 7 minF 0.000 | splits 196 assem 242 bathM 28 abM 34 | Dt 0.0005 wall 77 @ Blobs=1815,FounderBlobs=43,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.051,OnRate=6.1,OffRate=0.134,RuptureForce=0.163,ShearRate=0.874,Dt=0.0005
+SUMMARY R64 | elig 0 both 0 of 2 | median 246.0 gels/run 5.0 | maxGenAB 0 minF NaN | splits 64 assem 146 bathM 10 abM 28 | Dt 0.0005 wall 81 @ Blobs=1457,FounderBlobs=94,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.170,OnRate=54.9,OffRate=0.232,RuptureForce=0.911,ShearRate=4.99,Dt=0.0005
+SUMMARY R57 | elig 2 both 0 of 2 | median 56.5 gels/run 20.0 | maxGenAB 16 minF 0.000 | splits 218 assem 206 bathM 44 abM 87 | Dt 0.00025 wall 113 @ Blobs=1684,FounderBlobs=34,Valence=5,BondStiffness=0.4,RepulsionStiffness=0.4,CaptureGap=0.037,OnRate=162,OffRate=0.153,RuptureForce=0.057,ShearRate=0.804,Dt=0.00025
+### search2
+SUMMARY Q101 | elig 0 both 0 of 4 | median 75.0 gels/run 7.5 | maxGenAB 0 minF NaN | splits 79 assem 148 bathM 12 abM 35 | Dt 0.0008 wall 78 @ Blobs=730,FounderBlobs=73,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.043,OnRate=14.9,OffRate=0.077,RuptureForce=0.37,ShearRate=1.36,Dt=0.0008
+SUMMARY Q104 | elig 0 both 0 of 4 | median 63.5 gels/run 8.5 | maxGenAB 0 minF NaN | splits 101 assem 173 bathM 21 abM 35 | Dt 0.0005 wall 107 @ Blobs=783,FounderBlobs=66,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.073,OnRate=29.6,OffRate=0.127,RuptureForce=0.59,ShearRate=0.511,Dt=0.0005
+SUMMARY Q103 | elig 0 both 0 of 4 | median 54.0 gels/run 7.2 | maxGenAB 0 minF NaN | splits 149 assem 183 bathM 17 abM 68 | Dt 0.0005 wall 119 @ Blobs=910,FounderBlobs=91,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.052,OnRate=92.4,OffRate=0.126,RuptureForce=0.734,ShearRate=1.18,Dt=0.0005
+SUMMARY Q102 | elig 0 both 0 of 4 | median 198.0 gels/run 5.2 | maxGenAB 0 minF NaN | splits 39 assem 242 bathM 32 abM 28 | Dt 0.0005 wall 144 @ Blobs=1061,FounderBlobs=95,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.124,OnRate=30.9,OffRate=0.0624,RuptureForce=0.593,ShearRate=0.439,Dt=0.0005
+SUMMARY Q107 | elig 0 both 0 of 4 | median 28.0 gels/run 12.0 | maxGenAB 0 minF NaN | splits 403 assem 196 bathM 14 abM 174 | Dt 0.0008 wall 110 @ Blobs=903,FounderBlobs=76,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.031,OnRate=21.1,OffRate=0.343,RuptureForce=0.423,ShearRate=1.74,Dt=0.0008
+SUMMARY Q108 | elig 0 both 0 of 4 | median 103.5 gels/run 5.5 | maxGenAB 0 minF NaN | splits 16 assem 126 bathM 18 abM 16 | Dt 0.0005 wall 121 @ Blobs=630,FounderBlobs=63,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.076,OnRate=20.4,OffRate=0.0649,RuptureForce=0.319,ShearRate=0.726,Dt=0.0005
+SUMMARY Q105 | elig 0 both 0 of 4 | median 97.0 gels/run 8.2 | maxGenAB 0 minF NaN | splits 95 assem 237 bathM 21 abM 27 | Dt 0.0008 wall 125 @ Blobs=1030,FounderBlobs=73,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.072,OnRate=20.4,OffRate=0.108,RuptureForce=0.272,ShearRate=0.66,Dt=0.0008
+SUMMARY Q106 | elig 0 both 0 of 4 | median 67.5 gels/run 8.5 | maxGenAB 0 minF NaN | splits 112 assem 171 bathM 16 abM 43 | Dt 0.0005 wall 129 @ Blobs=791,FounderBlobs=71,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.062,OnRate=44.1,OffRate=0.0989,RuptureForce=0.332,ShearRate=0.759,Dt=0.0005
+SUMMARY Q114 | elig 1 both 0 of 4 | median 188.0 gels/run 7.2 | maxGenAB 10 minF 0.000 | splits 305 assem 319 bathM 39 abM 106 | Dt 0.001 wall 167 @ Blobs=1447,FounderBlobs=69,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.042,OnRate=136,OffRate=0.0633,RuptureForce=0.644,ShearRate=1.37,Dt=0.001
+SUMMARY Q115 | elig 1 both 0 of 4 | median 29.0 gels/run 25.8 | maxGenAB 17 minF 0.000 | splits 837 assem 309 bathM 49 abM 307 | Dt 0.0005 wall 233 @ Blobs=1165,FounderBlobs=73,Valence=5,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.031,OnRate=18.5,OffRate=0.237,RuptureForce=0.444,ShearRate=0.587,Dt=0.0005
+SUMMARY Q116 | elig 1 both 0 of 4 | median 177.0 gels/run 5.5 | maxGenAB 7 minF 0.000 | splits 88 assem 218 bathM 36 abM 41 | Dt 0.0005 wall 246 @ Blobs=1070,FounderBlobs=107,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.052,OnRate=12.6,OffRate=0.0782,RuptureForce=0.285,ShearRate=0.711,Dt=0.0005
+SUMMARY Q113 | elig 0 both 0 of 4 | median 38.0 gels/run 18.8 | maxGenAB 0 minF NaN | splits 1027 assem 336 bathM 34 abM 371 | Dt 0.0005 wall 270 @ Blobs=1441,FounderBlobs=102,Valence=5,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.030,OnRate=25.9,OffRate=0.242,RuptureForce=0.477,ShearRate=0.92,Dt=0.0005
+SUMMARY Q119 | elig 0 both 0 of 4 | median 44.0 gels/run 9.5 | maxGenAB 0 minF NaN | splits 218 assem 144 bathM 7 abM 88 | Dt 0.0005 wall 198 @ Blobs=760,FounderBlobs=76,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.040,OnRate=75.5,OffRate=0.314,RuptureForce=0.277,ShearRate=1.34,Dt=0.0005
+SUMMARY Q117 | elig 1 both 1 of 4 | median 114.0 gels/run 9.8 | maxGenAB 3 minF 0.000 | splits 86 assem 324 bathM 49 abM 22 | Dt 0.0008 wall 224 @ Blobs=1320,FounderBlobs=85,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.086,OnRate=107,OffRate=0.197,RuptureForce=0.565,ShearRate=0.303,Dt=0.0008
+SUMMARY Q120 | elig 0 both 0 of 4 | median 167.0 gels/run 4.8 | maxGenAB 0 minF NaN | splits 54 assem 188 bathM 22 abM 29 | Dt 0.0005 wall 233 @ Blobs=920,FounderBlobs=92,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.075,OnRate=23.1,OffRate=0.075,RuptureForce=0.201,ShearRate=0.985,Dt=0.0005
+SUMMARY Q118 | elig 1 both 0 of 4 | median 229.0 gels/run 4.8 | maxGenAB 5 minF 0.000 | splits 169 assem 281 bathM 35 abM 58 | Dt 0.0005 wall 278 @ Blobs=1263,FounderBlobs=63,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.037,OnRate=13.7,OffRate=0.115,RuptureForce=0.376,ShearRate=1.04,Dt=0.0005
+SUMMARY Q125 | elig 1 both 0 of 4 | median 80.0 gels/run 10.2 | maxGenAB 3 minF 0.000 | splits 119 assem 253 bathM 24 abM 43 | Dt 0.001 wall 123 @ Blobs=1055,FounderBlobs=68,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.146,OnRate=23.9,OffRate=0.0704,RuptureForce=0.313,ShearRate=0.407,Dt=0.001
+SUMMARY Q126 | elig 0 both 0 of 4 | median 216.0 gels/run 5.8 | maxGenAB 0 minF NaN | splits 170 assem 262 bathM 20 abM 42 | Dt 0.0008 wall 165 @ Blobs=1209,FounderBlobs=69,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.062,OnRate=24.1,OffRate=0.0838,RuptureForce=0.208,ShearRate=1.76,Dt=0.0008
+SUMMARY Q127 | elig 0 both 0 of 4 | median 64.5 gels/run 10.5 | maxGenAB 0 minF NaN | splits 282 assem 206 bathM 23 abM 127 | Dt 0.0005 wall 174 @ Blobs=970,FounderBlobs=66,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.095,OnRate=116,OffRate=0.306,RuptureForce=0.739,ShearRate=1.01,Dt=0.0005
+SUMMARY Q128 | elig 1 both 0 of 4 | median 159.0 gels/run 7.8 | maxGenAB 3 minF 0.000 | splits 145 assem 326 bathM 48 abM 66 | Dt 0.0005 wall 248 @ Blobs=1394,FounderBlobs=95,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.081,OnRate=31.9,OffRate=0.28,RuptureForce=0.251,ShearRate=0.41,Dt=0.0005
+SUMMARY Q132 | elig 1 both 0 of 4 | median 58.0 gels/run 11.2 | maxGenAB 8 minF 0.000 | splits 226 assem 219 bathM 24 abM 76 | Dt 0.0005 wall 263 @ Blobs=930,FounderBlobs=62,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.062,OnRate=28.6,OffRate=0.317,RuptureForce=0.586,ShearRate=0.882,Dt=0.0005
+SUMMARY Q130 | elig 2 both 0 of 4 | median 49.5 gels/run 14.5 | maxGenAB 23 minF 0.000 | splits 566 assem 289 bathM 57 abM 291 | Dt 0.0005 wall 290 @ Blobs=1209,FounderBlobs=60,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.031,OnRate=117,OffRate=0.296,RuptureForce=0.374,ShearRate=0.93,Dt=0.0005
+SUMMARY Q131 | elig 1 both 0 of 4 | median 238.0 gels/run 5.0 | maxGenAB 8 minF 0.000 | splits 162 assem 257 bathM 36 abM 48 | Dt 0.0005 wall 378 @ Blobs=1199,FounderBlobs=82,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.086,OnRate=23.7,OffRate=0.252,RuptureForce=0.647,ShearRate=1.63,Dt=0.0005
+SUMMARY Q129 | elig 1 both 0 of 4 | median 197.0 gels/run 6.8 | maxGenAB 15 minF 0.000 | splits 210 assem 315 bathM 38 abM 78 | Dt 0.0005 wall 432 @ Blobs=1431,FounderBlobs=86,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.122,OnRate=54,OffRate=0.301,RuptureForce=0.254,ShearRate=1.25,Dt=0.0005
+### search3
+SUMMARY H202 | elig 0 both 0 of 2 | median 18.0 gels/run 45.0 | maxGenAB 0 minF NaN | splits 802 assem 261 bathM 4 abM 416 | Dt 0.001 wall 74 @ Blobs=1264,FounderBlobs=73,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.047,OnRate=2.14,OffRate=0.0898,RuptureForce=0.076,ShearRate=6.5,Dt=0.001
+SUMMARY H207 | elig 0 both 0 of 2 | median 19.0 gels/run 33.5 | maxGenAB 0 minF NaN | splits 755 assem 189 bathM 7 abM 318 | Dt 0.001 wall 80 @ Blobs=1362,FounderBlobs=86,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.045,OnRate=7.58,OffRate=0.0685,RuptureForce=0.159,ShearRate=4.42,Dt=0.001
+SUMMARY H203 | elig 1 both 0 of 2 | median 19.5 gels/run 23.0 | maxGenAB 3 minF 0.000 | splits 282 assem 149 bathM 15 abM 125 | Dt 0.0008 wall 85 @ Blobs=1147,FounderBlobs=81,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.058,OnRate=7.62,OffRate=0.0356,RuptureForce=0.375,ShearRate=1.99,Dt=0.0008
+SUMMARY H204 | elig 0 both 0 of 2 | median 12.0 gels/run 30.5 | maxGenAB 0 minF NaN | splits 225 assem 682 bathM 1 abM 111 | Dt 0.0005 wall 105 @ Blobs=1426,FounderBlobs=68,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.054,OnRate=0.711,OffRate=0.0176,RuptureForce=0.169,ShearRate=4.8,Dt=0.0005
+SUMMARY H205 | elig 0 both 0 of 2 | median 17.0 gels/run 40.5 | maxGenAB 0 minF NaN | splits 973 assem 202 bathM 0 abM 639 | Dt 0.0005 wall 109 @ Blobs=960,FounderBlobs=96,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.118,OnRate=3.55,OffRate=0.0992,RuptureForce=0.0582,ShearRate=7.81,Dt=0.0005
+SUMMARY H201 | elig 0 both 0 of 2 | median 39.5 gels/run 12.0 | maxGenAB 0 minF NaN | splits 19 assem 101 bathM 1 abM 9 | Dt 0.0005 wall 121 @ Blobs=960,FounderBlobs=96,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.134,OnRate=0.932,OffRate=0.0116,RuptureForce=0.593,ShearRate=1.65,Dt=0.0005
+SUMMARY H206 | elig 0 both 0 of 2 | median 17.0 gels/run 12.5 | maxGenAB 0 minF NaN | splits 41 assem 141 bathM 0 abM 19 | Dt 0.0005 wall 124 @ Blobs=1141,FounderBlobs=91,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.049,OnRate=0.996,OffRate=0.027,RuptureForce=0.378,ShearRate=2.92,Dt=0.0005
+SUMMARY H208 | elig 0 both 0 of 2 | median 29.5 gels/run 27.0 | maxGenAB 0 minF NaN | splits 717 assem 126 bathM 3 abM 337 | Dt 0.0005 wall 130 @ Blobs=1216,FounderBlobs=102,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.128,OnRate=4.79,OffRate=0.00686,RuptureForce=0.16,ShearRate=7.82,Dt=0.0005
+SUMMARY H215 | elig 0 both 0 of 2 | median 12.0 gels/run 10.0 | maxGenAB 0 minF NaN | splits 66 assem 132 bathM 0 abM 52 | Dt 0.0005 wall 57 @ Blobs=669,FounderBlobs=61,Valence=5,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.038,OnRate=1.18,OffRate=0.0616,RuptureForce=0.126,ShearRate=8.46,Dt=0.0005
+SUMMARY H210 | elig 0 both 0 of 2 | median 20.0 gels/run 23.5 | maxGenAB 0 minF NaN | splits 216 assem 122 bathM 0 abM 159 | Dt 0.0008 wall 66 @ Blobs=920,FounderBlobs=92,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.055,OnRate=1.02,OffRate=0.0203,RuptureForce=0.0556,ShearRate=5.39,Dt=0.0008
+SUMMARY H213 | elig 0 both 0 of 2 | median 18.5 gels/run 13.0 | maxGenAB 0 minF NaN | splits 13 assem 73 bathM 0 abM 6 | Dt 0.0005 wall 78 @ Blobs=725,FounderBlobs=68,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.092,OnRate=0.861,OffRate=0.00426,RuptureForce=0.158,ShearRate=4.84,Dt=0.0005
+SUMMARY H209 | elig 0 both 0 of 2 | median 17.0 gels/run 26.0 | maxGenAB 0 minF NaN | splits 282 assem 130 bathM 7 abM 142 | Dt 0.0008 wall 79 @ Blobs=1070,FounderBlobs=107,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.031,OnRate=6.13,OffRate=0.00453,RuptureForce=0.164,ShearRate=2.08,Dt=0.0008
+SUMMARY H216 | elig 0 both 0 of 2 | median 68.5 gels/run 9.0 | maxGenAB 0 minF NaN | splits 58 assem 88 bathM 5 abM 12 | Dt 0.0005 wall 95 @ Blobs=806,FounderBlobs=68,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.040,OnRate=2.92,OffRate=0.0145,RuptureForce=0.0941,ShearRate=2.82,Dt=0.0005
+SUMMARY H212 | elig 0 both 0 of 2 | median 15.5 gels/run 20.0 | maxGenAB 0 minF NaN | splits 157 assem 212 bathM 2 abM 101 | Dt 0.0005 wall 96 @ Blobs=1050,FounderBlobs=105,Valence=5,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.143,OnRate=0.96,OffRate=0.0929,RuptureForce=0.16,ShearRate=2.77,Dt=0.0005
+SUMMARY H211 | elig 0 both 0 of 2 | median 71.0 gels/run 8.5 | maxGenAB 0 minF NaN | splits 53 assem 88 bathM 0 abM 22 | Dt 0.0005 wall 100 @ Blobs=962,FounderBlobs=85,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.037,OnRate=1.36,OffRate=0.00695,RuptureForce=0.384,ShearRate=8.42,Dt=0.0005
+SUMMARY H214 | elig 0 both 0 of 2 | median 45.0 gels/run 20.0 | maxGenAB 0 minF NaN | splits 356 assem 104 bathM 0 abM 216 | Dt 0.0005 wall 104 @ Blobs=1040,FounderBlobs=104,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.065,OnRate=4.13,OffRate=0.0066,RuptureForce=0.237,ShearRate=6.21,Dt=0.0005
+SUMMARY H218 | elig 0 both 0 of 2 | median 17.0 gels/run 21.5 | maxGenAB 0 minF NaN | splits 141 assem 160 bathM 0 abM 60 | Dt 0.0008 wall 43 @ Blobs=930,FounderBlobs=93,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.107,OnRate=1.17,OffRate=0.00434,RuptureForce=0.432,ShearRate=2.5,Dt=0.0008
+SUMMARY H224 | elig 0 both 0 of 2 | median 9.5 gels/run 5.0 | maxGenAB 0 minF NaN | splits 23 assem 87 bathM 0 abM 14 | Dt 0.0005 wall 45 @ Blobs=887,FounderBlobs=73,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.041,OnRate=0.829,OffRate=0.0768,RuptureForce=0.317,ShearRate=2.16,Dt=0.0005
+SUMMARY H223 | elig 0 both 0 of 2 | median 10.0 gels/run 15.5 | maxGenAB 0 minF NaN | splits 129 assem 522 bathM 1 abM 73 | Dt 0.0005 wall 50 @ Blobs=989,FounderBlobs=83,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.041,OnRate=1.14,OffRate=0.0493,RuptureForce=0.131,ShearRate=9.48,Dt=0.0005
+SUMMARY H219 | elig 0 both 0 of 2 | median 28.0 gels/run 16.0 | maxGenAB 0 minF NaN | splits 174 assem 151 bathM 10 abM 50 | Dt 0.001 wall 65 @ Blobs=1297,FounderBlobs=82,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.051,OnRate=8.38,OffRate=0.0727,RuptureForce=0.2,ShearRate=2.29,Dt=0.001
+SUMMARY H217 | elig 0 both 0 of 2 | median 17.0 gels/run 57.5 | maxGenAB 0 minF NaN | splits 1402 assem 285 bathM 1 abM 904 | Dt 0.0008 wall 70 @ Blobs=1335,FounderBlobs=97,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.107,OnRate=2.8,OffRate=0.00719,RuptureForce=0.0658,ShearRate=8.07,Dt=0.0008
+SUMMARY H222 | elig 0 both 0 of 2 | median 84.5 gels/run 9.0 | maxGenAB 0 minF NaN | splits 38 assem 87 bathM 5 abM 15 | Dt 0.0005 wall 73 @ Blobs=828,FounderBlobs=81,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.075,OnRate=2.85,OffRate=0.00561,RuptureForce=0.383,ShearRate=1.55,Dt=0.0005
+SUMMARY H221 | elig 0 both 0 of 2 | median 15.0 gels/run 7.5 | maxGenAB 0 minF NaN | splits 25 assem 157 bathM 1 abM 16 | Dt 0.0005 wall 74 @ Blobs=1090,FounderBlobs=109,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.035,OnRate=1.27,OffRate=0.0996,RuptureForce=0.326,ShearRate=3.85,Dt=0.0005
+SUMMARY H220 | elig 0 both 0 of 2 | median 84.0 gels/run 8.5 | maxGenAB 0 minF NaN | splits 59 assem 87 bathM 3 abM 20 | Dt 0.0005 wall 89 @ Blobs=930,FounderBlobs=93,Valence=5,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.062,OnRate=5.95,OffRate=0.0645,RuptureForce=0.25,ShearRate=3.37,Dt=0.0005
+SUMMARY H229 | elig 0 both 0 of 2 | median 53.5 gels/run 10.0 | maxGenAB 0 minF NaN | splits 38 assem 67 bathM 2 abM 8 | Dt 0.001 wall 64 @ Blobs=780,FounderBlobs=78,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.092,OnRate=8.6,OffRate=0.013,RuptureForce=0.399,ShearRate=3.7,Dt=0.001
+SUMMARY H232 | elig 0 both 0 of 2 | median 58.5 gels/run 13.0 | maxGenAB 0 minF NaN | splits 37 assem 93 bathM 4 abM 10 | Dt 0.0008 wall 86 @ Blobs=850,FounderBlobs=79,Valence=6,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.052,OnRate=2.75,OffRate=0.00655,RuptureForce=0.087,ShearRate=1.8,Dt=0.0008
+SUMMARY H230 | elig 0 both 0 of 2 | median 26.0 gels/run 15.5 | maxGenAB 0 minF NaN | splits 202 assem 134 bathM 9 abM 44 | Dt 0.001 wall 96 @ Blobs=1235,FounderBlobs=74,Valence=4,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.146,OnRate=6.45,OffRate=0.00391,RuptureForce=0.198,ShearRate=2.53,Dt=0.001
+SUMMARY H228 | elig 0 both 0 of 2 | median 33.0 gels/run 11.5 | maxGenAB 0 minF NaN | splits 15 assem 105 bathM 1 abM 10 | Dt 0.0005 wall 122 @ Blobs=1020,FounderBlobs=102,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.050,OnRate=0.913,OffRate=0.026,RuptureForce=0.486,ShearRate=2.57,Dt=0.0005
+SUMMARY H227 | elig 0 both 0 of 2 | median 99.0 gels/run 8.5 | maxGenAB 0 minF NaN | splits 70 assem 85 bathM 1 abM 50 | Dt 0.0005 wall 130 @ Blobs=880,FounderBlobs=88,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.105,OnRate=2.77,OffRate=0.0219,RuptureForce=0.172,ShearRate=4.46,Dt=0.0005
+SUMMARY H226 | elig 1 both 0 of 2 | median 103.0 gels/run 6.5 | maxGenAB 2 minF 0.000 | splits 22 assem 86 bathM 6 abM 10 | Dt 0.0005 wall 133 @ Blobs=901,FounderBlobs=78,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.032,OnRate=2.69,OffRate=0.00616,RuptureForce=0.367,ShearRate=4.11,Dt=0.0005
+SUMMARY H225 | elig 0 both 0 of 2 | median 18.0 gels/run 42.5 | maxGenAB 0 minF NaN | splits 964 assem 224 bathM 4 abM 525 | Dt 0.0005 wall 147 @ Blobs=1238,FounderBlobs=88,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.058,OnRate=5.12,OffRate=0.036,RuptureForce=0.104,ShearRate=4.64,Dt=0.0005
+SUMMARY H231 | elig 0 both 0 of 2 | median 48.0 gels/run 22.5 | maxGenAB 0 minF NaN | splits 441 assem 95 bathM 2 abM 223 | Dt 0.0005 wall 159 @ Blobs=1099,FounderBlobs=85,Valence=6,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.064,OnRate=3.68,OffRate=0.00595,RuptureForce=0.0637,ShearRate=5.61,Dt=0.0005
+SUMMARY H240 | elig 0 both 0 of 2 | median 10.0 gels/run 17.5 | maxGenAB 0 minF NaN | splits 81 assem 435 bathM 0 abM 37 | Dt 0.001 wall 44 @ Blobs=1312,FounderBlobs=65,Valence=5,BondStiffness=0.15,RepulsionStiffness=0.15,CaptureGap=0.061,OnRate=0.586,OffRate=0.0516,RuptureForce=0.121,ShearRate=7.71,Dt=0.001
+SUMMARY H235 | elig 0 both 0 of 2 | median 14.0 gels/run 28.5 | maxGenAB 0 minF NaN | splits 226 assem 236 bathM 5 abM 126 | Dt 0.0008 wall 48 @ Blobs=831,FounderBlobs=81,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.090,OnRate=2.25,OffRate=0.0581,RuptureForce=0.198,ShearRate=1.8,Dt=0.0008
+SUMMARY H233 | elig 0 both 0 of 2 | median 11.0 gels/run 12.5 | maxGenAB 0 minF NaN | splits 66 assem 234 bathM 0 abM 42 | Dt 0.0005 wall 71 @ Blobs=1059,FounderBlobs=97,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.034,OnRate=1.14,OffRate=0.0689,RuptureForce=0.456,ShearRate=4.39,Dt=0.0005
+SUMMARY H234 | elig 0 both 0 of 2 | median 32.0 gels/run 17.5 | maxGenAB 0 minF NaN | splits 298 assem 113 bathM 0 abM 180 | Dt 0.0005 wall 80 @ Blobs=910,FounderBlobs=91,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.068,OnRate=2.36,OffRate=0.0705,RuptureForce=0.141,ShearRate=6.01,Dt=0.0005
+SUMMARY H238 | elig 0 both 0 of 2 | median 20.0 gels/run 17.5 | maxGenAB 0 minF NaN | splits 157 assem 200 bathM 0 abM 93 | Dt 0.0005 wall 81 @ Blobs=1177,FounderBlobs=65,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.082,OnRate=0.514,OffRate=0.00762,RuptureForce=0.224,ShearRate=9.75,Dt=0.0005
+SUMMARY H239 | elig 0 both 0 of 2 | median 174.0 gels/run 9.0 | maxGenAB 0 minF NaN | splits 214 assem 152 bathM 6 abM 68 | Dt 0.0008 wall 94 @ Blobs=1479,FounderBlobs=69,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.130,OnRate=2.86,OffRate=0.00321,RuptureForce=0.453,ShearRate=4.65,Dt=0.0008
+SUMMARY H236 | elig 0 both 0 of 2 | median 121.0 gels/run 9.0 | maxGenAB 0 minF NaN | splits 138 assem 101 bathM 0 abM 54 | Dt 0.0005 wall 98 @ Blobs=1017,FounderBlobs=77,Valence=5,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.053,OnRate=3.3,OffRate=0.0068,RuptureForce=0.231,ShearRate=7.81,Dt=0.0005
+SUMMARY H237 | elig 0 both 0 of 2 | median 40.0 gels/run 30.0 | maxGenAB 0 minF NaN | splits 605 assem 113 bathM 5 abM 401 | Dt 0.0005 wall 117 @ Blobs=1163,FounderBlobs=87,Valence=6,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.031,OnRate=9.23,OffRate=0.00493,RuptureForce=0.0677,ShearRate=9.16,Dt=0.0005
+SUMMARY H242 | elig 0 both 0 of 2 | median 17.0 gels/run 17.0 | maxGenAB 0 minF NaN | splits 134 assem 131 bathM 1 abM 68 | Dt 0.0008 wall 49 @ Blobs=714,FounderBlobs=60,Valence=4,BondStiffness=0.2,RepulsionStiffness=0.2,CaptureGap=0.137,OnRate=1.25,OffRate=0.0238,RuptureForce=0.285,ShearRate=3.95,Dt=0.0008
+SUMMARY H246 | elig 0 both 0 of 2 | median 9.0 gels/run 5.5 | maxGenAB 0 minF NaN | splits 28 assem 181 bathM 0 abM 13 | Dt 0.0005 wall 62 @ Blobs=986,FounderBlobs=85,Valence=4,BondStiffness=0.25,RepulsionStiffness=0.25,CaptureGap=0.031,OnRate=0.744,OffRate=0.0343,RuptureForce=0.306,ShearRate=3.52,Dt=0.0005
+### T1
+== T1 H229 600s  Dt=0.001 T=600 wall=176s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    3 201.0  405  1.00  1.00 [0 0 2 1]    26    56     0  12     0/0        35    4  173
+ 102 false(0,0) false(0,0) false,false   -1   0   NaN    4 200.5  275  1.00  1.00 [0 0 3 1]    33    60     2   2    20/0        32    1  176
+ 103 false(0,0) false(0,0) false,false   24   0   NaN    5 153.0  302  1.00  1.00 [0 0 4 1]    20    49     2   5    20/0        38    5  175
+ 104 false(0,0) false(0,0) false,false   -1   0   NaN    5 127.0  323  1.00  1.00 [0 0 4 1]    15    48     1  10    12/0        40    2  171
+ 105 false(0,0) false(0,0) false,false   -1   0   NaN    4 190.5  269  1.00  1.00 [0 0 3 1]    35    63     1   7    11/0        30    1  175
+ 106 false(0,0) false(0,0) false,false   -1   0   NaN    4 171.5  335  1.00  1.00 [0 0 3 1]    28    60     1   8     8/0        36    2  173
+ 107 false(0,0) false(0,0) false,false   -1   0   NaN    5 128.0  361  1.00  1.00 [0 0 3 2]    21    51     1  17    20/0        38    3  173
+ 108 false(0,0) false(0,0) false,false   -1   0   NaN    5 166.0  344  1.00  1.00 [0 0 4 1]    20    43     3   9    57/0        31    3  171
+eligible 0/8, both families alive 0/8, pooled median gel size 155.0 over 35 gels, median of run medians 169.0
+SUMMARY T1 H229 600s | elig 0 both 0 of 8 | median 155.0 gels/run 4.4 | maxGenAB 0 minF NaN | splits 198 assem 280 bathM 11 abM 70 | Dt 0.001 wall 176
+### T1d
+== T1d H229 600s DIAG founders 25um apart  Dt=0.001 T=600 wall=177s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0)  true(1,1) false,false   45  10 0.278    4 208.0  281  1.00  0.99 [1 1 2 0]    37    70    15   0   301/402      39    3  170
+ 102 false(0,0)  true(1,1) false,false   34   5 0.234    5 107.0  333  1.00  1.00 [1 1 3 0]    22    51    12   0   244/383      35    1  173
+ 103  true(1,0)  true(2,1) false,false   35   8 0.000    5 126.0  360  1.00  1.00 [2 1 2 0]    31    63    18   0   417/540      36    1  173
+ 104 false(0,0)  true(1,1) false,false   32  14 0.247    4 187.5  316  1.00  1.00 [1 1 2 0]    33    63    13   0   258/413      36    3  169
+ 105 false(0,0)  true(1,2) false,false   62   6 0.280    6 104.5  279  1.00  1.00 [1 2 3 0]    26    54     9   0   218/344      38    5  172
+ 106 false(0,0)  true(1,1) false,false   94   8 0.268    4 196.0  287  1.00  1.00 [1 1 2 0]    25    58    13   0   292/393      41    6  169
+ 107 false(0,0)  true(1,1) false,false   20   7 0.211    4 201.0  369  1.00  1.00 [1 1 2 0]    23    58    16   0   402/524      37    0  177
+ 108  true(0,1)  true(2,2) false,false   42   7 0.038    5 106.0  321  1.00  1.00 [2 2 1 0]    18    52    14   0   421/529      38    0  175
+eligible 2/8, both families alive 8/8, pooled median gel size 126.0 over 37 gels, median of run medians 157.0
+SUMMARY T1d H229 600s DIAG founders 25um apart | elig 2 both 8 of 8 | median 126.0 gels/run 4.6 | maxGenAB 14 minF 0.000 | splits 215 assem 300 bathM 110 abM 0 | Dt 0.001 wall 177
+### V1
+ 101  true(0,1)  true(1,2) false,false   11  15 0.000    5 172.0  448  1.00  1.00 [1 2 2 0]    62   116    30   0   713/897      60    1  420
+ 102  true(0,2)  true(1,3) false,false   28   6 0.000    6 225.0  290  1.00  1.00 [1 3 2 0]    46    97    17   0   469/644      59    3  406
+ 103  true(1,0)  true(2,1) false,false   14  13 0.000    4 293.0  394  1.00  1.00 [2 1 1 0]    49   105    23   0   720/860      63    4  423
+ 104  true(0,1)  true(1,2) false,false   25   9 0.006    5 204.0  356  1.00  1.00 [1 2 2 0]    48   105    19   0   587/701      63    3  424
+ 105 false(0,0)  true(1,1) false,false   16   7 0.136    5 181.0  440  1.00  1.00 [1 1 3 0]    41    92    18   0   548/725      63    2  409
+ 106  true(0,1)  true(1,2) false,false   23   8 0.005    5 194.0  385  1.00  1.00 [1 2 2 0]    47    94    16   0   557/725      57    3  419
+ 107 false(0,0)  true(1,1) false,false   37  15 0.110    4 241.0  545  1.00  1.00 [1 1 2 0]    45    94    13   0   610/732      58    3  428
+ 108  true(0,1)  true(1,2) false,false   29  21 0.000    4 288.5  508  1.00  1.00 [1 2 1 0]    67   120    20   0   856/965      59    2  417
+SUMMARY V1 DIAG 25um | elig 6 both 8 of 8 | median 212.0 gels/run 4.8 | maxGenAB 21 minF 0.000 | splits 405 assem 482 bathM 156 abM 0 | Dt 0.001 wall 428
+### V2
+ 101  true(1,0)  true(2,1) false,false    7  14 0.000    5 196.0  410  1.00  1.00 [2 1 2 0]    49   100    18   0   591/732      57    1  423
+ 102  true(1,0)  true(2,1) false,false   11  19 0.000    5 170.0  480  1.00  1.00 [2 1 2 0]    57   103    16   0   726/825      58    4  422
+ 103 false(0,0)  true(1,1) false,false   27  13 0.136    5 163.0  441  1.00  1.00 [1 1 3 0]    43    90    16   0   536/662      59    2  425
+ 104 false(0,0)  true(1,1) false,false    9  17 0.122    4 300.0  490  1.00  1.00 [1 1 2 0]    53   111    24   0   685/779      69    4  430
+ 105 false(0,0)  true(1,1) false,false    7  11 0.135    5 173.0  443  1.00  1.00 [1 1 3 0]    51   101    14   0   521/697      61    2  426
+ 106  true(0,1)  true(1,2) false,false   26  19 0.000    5 276.0  377  1.00  0.99 [1 2 2 0]    62   111    16   0   539/675      61    3  420
+ 107 false(0,0)  true(1,1) false,false   29   9 0.142    5 162.0  423  1.00  1.00 [1 1 3 0]    40    88    13   0   555/668      56    1  425
+ 108 false(0,0)  true(1,1) false,false   18  13 0.133    5 209.0  451  1.00  1.00 [1 1 3 0]    42    93    15   0   466/597      57    0  421
+SUMMARY V2 DIAG 25um | elig 3 both 8 of 8 | median 196.0 gels/run 4.9 | maxGenAB 19 minF 0.000 | splits 397 assem 478 bathM 132 abM 0 | Dt 0.001 wall 430
+### V3
+ 101  true(0,1)  true(1,2) false,false   13  20 0.000    4 250.0  515  1.00  1.00 [1 2 1 0]    56   115    25   0   723/895      65    4  416
+ 102 false(0,0)  true(1,1) false,false   23  28 0.120    4 287.0  499  1.00  1.00 [1 1 2 0]    77   121    19   0   507/690      58    5  416
+ 103  true(0,1)  true(1,2) false,false   20  16 0.000    5 180.0  403  1.00  0.99 [1 2 2 0]    49   103    21   0   651/774      63    5  414
+ 104 false(0,0)  true(1,1) false,false   21  26 0.106    3 404.0  564  1.00  1.00 [1 1 1 0]    77   131    22   0   675/848      63    4  417
+ 105 false(0,0)  true(1,1) false,false   41  17 0.122    4 307.5  490  1.00  1.00 [1 1 2 0]    52   104    16   0   618/822      58    1  426
+ 106  true(2,0)  true(3,1) false,false   24  11 0.000    8 146.5  350  1.00  1.00 [3 1 4 0]    51   100    16   0   517/631      61    3  426
+ 107  true(0,1)  true(1,4) false,false   21  16 0.000    7 159.0  325  1.00  1.00 [1 4 2 0]    63   119    18   0   657/749      62    1  419
+ 108  true(0,1)  true(1,2) false,false   11  20 0.000    5 185.0  439  1.00  1.00 [1 2 2 0]    71   128    20   0   718/896      66    4  413
+SUMMARY V3 DIAG 25um | elig 5 both 8 of 8 | median 184.5 gels/run 5.0 | maxGenAB 28 minF 0.000 | splits 496 assem 496 bathM 157 abM 0 | Dt 0.001 wall 426
+### V4
+ 101  true(2,0)  true(3,1) false,false   22  22 0.000    5 206.0  391  1.00  1.00 [3 1 1 0]    62   107    16   0   637/770      49    1  372
+ 102 false(0,0)  true(1,1) false,false   20  14 0.163    4 258.5  368  1.00  1.00 [1 1 2 0]    60   101    15   0   452/541      49    4  362
+ 103  true(1,1)  true(2,2) false,false   35  16 0.000    5 175.0  343  1.00  1.00 [2 2 1 0]    49    95    17   0   680/780      52    2  381
+ 104  true(0,1)  true(1,2) false,false   77   7 0.008    5 213.0  269  1.00  1.00 [1 2 2 0]    42    83    15   0   385/517      50    2  375
+ 105  true(0,1)  true(1,2) false,false   23  16 0.000    5 226.0  307  1.00  1.00 [1 2 2 0]    56   101    17   0   434/531      51    2  364
+ 106  true(1,1)  true(2,2) false,false   16  29 0.000    4 259.5  314  1.00  1.00 [2 2 0 0]    72   115    23   0   753/880      51    3  389
+ 107 false(0,0)  true(1,1) false,false    7  14 0.179    5 163.0  336  1.00  1.00 [1 1 3 0]    47    87    17   0   453/533      48    3  390
+ 108 false(0,0)  true(1,1) false,false   13  15 0.213    5 260.0  282  1.00  1.00 [1 1 3 0]    58   103    16   0   341/442      52    2  367
+SUMMARY V4 DIAG 25um | elig 5 both 8 of 8 | median 214.5 gels/run 4.8 | maxGenAB 29 minF 0.000 | splits 446 assem 402 bathM 136 abM 0 | Dt 0.001 wall 390
+### V5
+ 101  true(2,1)  true(5,4) false,false   13  67 0.000   10 132.0  175  1.00  0.99 [5 4 1 0]   230   283    30   0   933/1064     65    2  342
+ 102  true(0,1)  true(3,3) false,false   15  95 0.089    9 144.0  267  1.00  1.00 [3 3 3 0]   282   327    21   0   523/619      63    2  344
+ 103  true(1,2)  true(3,4) false,false   15  47 0.000    9 124.0  318  1.00  1.00 [3 4 2 0]   192   233    25   0   787/906      65    7  352
+ 104  true(1,1)  true(2,2) false,false   19  66 0.006    8 124.0  407  1.00  1.00 [2 2 4 0]   246   308    23   0   683/788      66    5  352
+ 105  true(2,2)  true(4,4) false,false    8  83 0.000    9 114.0  347  1.00  1.00 [4 4 0 1]   273   323    27   3   894/958      60    2  352
+ 106 false(0,0)  true(2,2) false,false   13  65 0.103    7 214.0  286  1.00  0.99 [2 2 3 0]   253   303    23   0   515/619      60    3  353
+ 107  true(1,3)  true(3,7) false,false   13  75 0.000   10 111.5  276  1.00  1.00 [3 7 0 0]   269   315    26   0  1009/1079     60    3  349
+ 108  true(2,1)  true(3,3) false,false   10  63 0.000    7 181.0  277  1.00  1.00 [3 3 1 0]   218   267    22   0   688/855      59    2  355
+eligible 7/8, both families alive 8/8, pooled median gel size 132.0 over 69 gels, median of run medians 128.0
+SUMMARY V5 DIAG 25um | elig 7 both 8 of 8 | median 132.0 gels/run 8.6 | maxGenAB 95 minF 0.000 | splits 1963 assem 498 bathM 197 abM 3 | Dt 0.001 wall 355
+### V6
+ 101  true(1,0)  true(4,1) false,false    8  66 0.049    6 191.0  410  1.00  1.00 [4 1 1 0]   210   250    17   0   700/880      56    2  364
+ 102  true(3,0)  true(4,2) false,false   14  45 0.000   11 122.0  250  1.00  1.00 [4 2 5 0]   154   205    20   0   534/670      64    2  358
+ 103  true(2,2)  true(5,3) false,false   22  66 0.000    8 176.0  250  1.00  1.00 [5 3 0 0]   191   237    18   0   937/1080     61    1  361
+ 104  true(1,1)  true(2,2) false,false   16  44 0.000    5 260.0  311  1.00  1.00 [2 2 1 0]   197   250    17   0   729/864      60    2  360
+ 105  true(0,1)  true(1,4) false,false    7  88 0.094    7 155.0  309  1.00  0.99 [1 4 2 0]   217   260    11   0   484/626      56    1  363
+ 106  true(1,2)  true(3,3) false,false   14  16 0.000   12  80.5  208  1.00  1.00 [3 3 2 4]   135   175    21  37   733/574      57    2  357
+ 107  true(0,2)  true(3,3) false,false   15  56 0.008    8 130.0  399  1.00  1.00 [3 3 2 0]   189   236    19   0   736/852      57    1  361
+ 108  true(0,1)  true(1,2) false,false    6  35 0.008    7 193.0  249  1.00  1.00 [1 2 1 3]   164   214    23  32   704/481      64    6  365
+eligible 8/8, both families alive 8/8, pooled median gel size 152.0 over 64 gels, median of run medians 165.5
+SUMMARY V6 DIAG 25um | elig 8 both 8 of 8 | median 152.0 gels/run 8.0 | maxGenAB 88 minF 0.000 | splits 1457 assem 475 bathM 146 abM 69 | Dt 0.001 wall 365
+### V7
+ 101  true(3,2)  true(4,5) false,false   11  74 0.000    9  71.0  418  1.00  0.95 [4 5 0 0]   386   424    40   0   915/1021     72   18  314
+ 102  true(0,3) false(0,4) false,false   27  93 0.000   10  49.0  479  1.00  0.97 [0 4 2 4]   347   402    29  11   739/526      69   14  298
+ 103  true(1,0)  true(2,4) false,false   20  80 0.000   12  16.5  554  1.00  0.99 [2 4 6 0]   351   402    31   0   733/825      77   16  321
+ 104  true(10,1)  true(12,2) false,false   15  63 0.000   14  28.0  355  0.99  0.95 [12 2 0 0]   303   348    30   0   980/1025     73   12  305
+ 105  true(3,0) false(5,0) false,false   22  60 0.000    9  31.0  463  1.00  0.98 [5 0 1 3]   321   368    34  90   865/468      68   12  314
+ 106  true(0,2) false(0,2) false,false   25  36 0.040    9  67.0  299  0.99  0.97 [0 2 0 7]   340   404    44  50   965/88       78   10  320
+ 107  true(0,1)  true(2,4) false,false   14  81 0.041    9  74.0  364  1.00  0.97 [2 4 0 3]   322   369    40  55   957/758      76   19  306
+ 108  true(4,5)  true(4,8) false,false   24  60 0.000   16  28.0  346  1.00  0.99 [4 8 0 4]   294   335    38  27   929/838      74   16  311
+eligible 8/8, both families alive 5/8, pooled median gel size 33.0 over 88 gels, median of run medians 40.0
+SUMMARY V7 DIAG 25um | elig 8 both 5 of 8 | median 33.0 gels/run 11.0 | maxGenAB 93 minF 0.000 | splits 2664 assem 587 bathM 286 abM 233 | Dt 0.001 wall 321
+### V8
+ 101  true(1,0)  true(2,1) false,false    9  28 0.005    4 293.0  417  1.00  1.00 [2 1 1 0]    94   148    29   0   695/859      66    6  361
+ 102  true(1,0)  true(2,1) false,false   15  20 0.000    5 247.0  511  1.00  1.00 [2 1 2 0]   102   160    27   0   678/821      58    2  365
+ 103  true(1,0)  true(2,1) false,false   10  20 0.005    4 295.0  416  1.00  0.99 [2 1 1 0]    83   137    23   0   740/867      66    5  363
+ 104  true(2,0)  true(4,1) false,false   10  23 0.000    6 208.5  387  1.00  1.00 [4 1 1 0]    76   135    17   0   759/866      70    5  361
+ 105  true(1,0)  true(2,3) false,false   15  19 0.000    6 188.5  466  1.00  1.00 [2 3 1 0]    86   139    23   0   775/915      62    6  365
+ 106  true(0,1)  true(1,2) false,false    9  23 0.015    4 318.0  377  1.00  1.00 [1 2 1 0]   101   153    20   0   757/893      59    4  363
+ 107  true(1,2)  true(2,3) false,false   13  32 0.000    5 179.0  475  1.00  1.00 [2 3 0 0]    91   139    26   0   914/1077     58    4  365
+ 108 false(0,0)  true(2,2) false,false   11  22 0.122    6 217.5  392  1.00  1.00 [2 2 2 0]    75   124    15   0   508/604      61    4  361
+eligible 7/8, both families alive 8/8, pooled median gel size 216.0 over 40 gels, median of run medians 232.5
+SUMMARY V8 DIAG 25um | elig 7 both 8 of 8 | median 216.0 gels/run 5.0 | maxGenAB 32 minF 0.000 | splits 708 assem 500 bathM 180 abM 0 | Dt 0.001 wall 365
+### T2
+== T2 V5 600s prescribed placement  Dt=0.001 T=600 wall=192s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    6 135.5  449  1.00  1.00 [0 0 5 1]   221   272     1  62    15/0        55    1  191
+ 102 false(0,0) false(0,0) false,false   10   0   NaN    8 112.5  328  1.00  1.00 [0 0 6 2]   220   275     2  69    44/0        59    3  188
+ 103 false(0,0) false(0,0) false,false   11   0   NaN   11  83.0  237  1.00  0.99 [0 0 5 6]   232   275     2 134    34/0        59    4  192
+ 104 false(0,0) false(0,0) false,false   -1   0   NaN    6 198.0  417  1.00  1.00 [0 0 2 4]   230   290     3 135    44/0        66    3  192
+ 105 false(0,0) false(0,0) false,false   -1   0   NaN    9 102.0  314  1.00  1.00 [0 0 5 4]   230   285     2 151    48/0        61    7  191
+ 106 false(0,0) false(0,0) false,false   -1   0   NaN    8 133.5  272  1.00  1.00 [0 0 4 4]   228   273     1 107     8/0        61    4  192
+ 107 false(0,0) false(0,0) false,false   -1   0   NaN    7 160.0  529  1.00  1.00 [0 0 3 4]   205   260     3 122    30/0        63    1  191
+ 108 false(0,0) false(0,0) false,false   -1   0   NaN    7 157.0  376  1.00  0.99 [0 0 5 2]   141   190     1  66    11/0        56    4  189
+eligible 0/8, both families alive 0/8, pooled median gel size 133.0 over 62 gels, median of run medians 135.0
+SUMMARY T2 V5 600s prescribed placement | elig 0 both 0 of 8 | median 133.0 gels/run 7.8 | maxGenAB 0 minF NaN | splits 1707 assem 480 bathM 15 abM 846 | Dt 0.001 wall 192
+### Q1
+== Q1 V5 Ions=0 (qualitative)  Dt=0.001 T=300 wall=49s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   49
+ 102 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   48
+ 103 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   46
+ 104 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   46
+ 105 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   46
+ 106 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   47
+ 107 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   44
+ 108 false(0,0) false(0,0) false,false   -1   0   NaN    0   0.0    0  0.00  0.00 [0 0 0 0]     0     0     0   0     0/0         0    2   46
+eligible 0/8, both families alive 0/8, pooled median gel size NaN over 0 gels, median of run medians 0.0
+SUMMARY Q1 V5 Ions=0 (qualitative) | elig 0 both 0 of 8 | median NaN gels/run 0.0 | maxGenAB 0 minF NaN | splits 0 assem 0 bathM 0 abM 0 | Dt 0.001 wall 49
+### Q2
+== Q2 V5 ShearRate=0 (qualitative)  Dt=0.001 T=300 wall=105s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101 false(0,0)  true(2,2) false,false   -1   2 0.706   32  30.0   89  1.00  0.99 [2 2 28 0]    21    64     4   0    52/66       79    6  102
+ 102 false(0,0)  true(2,1) false,false  272   2 0.323   30  32.0  186  1.00  0.97 [2 1 27 0]    19    63     7   0   134/173      77    4  104
+ 103 false(0,0)  true(1,1) false,false  255   2 0.429   33  30.0  140  1.00  0.99 [1 1 31 0]    27    72     5   0    98/137      78    2  102
+ 104 false(0,0)  true(1,1)  true,false   -1   1   NaN   34  34.0   79  1.00  0.98 [1 1 32 0]    28    64     0   0     0/30       75    7  104
+ 105 false(0,0)  true(1,1) false,false   -1   0   NaN   31  31.0  127  1.00  0.99 [1 1 29 0]    23    63     3   0    48/95       77    8  104
+ 106 false(0,0)  true(1,1) false,false   50   2 0.632   32  32.5   95  1.00  0.98 [1 1 30 0]    21    64     2   0    20/61       77    5  102
+ 107 false(0,0)  true(1,1) false,false   -1   1   NaN   31  25.0  116  1.00  0.97 [1 1 29 0]    19    61     4   0    55/100      79    8  104
+ 108 false(0,0)  true(1,1) false,false   -1   2 0.504   34  28.0  119  1.00  0.99 [1 1 32 0]    27    69     4   0    76/116      77    3  105
+eligible 0/8, both families alive 8/8, pooled median gel size 30.0 over 257 gels, median of run medians 30.5
+SUMMARY Q2 V5 ShearRate=0 (qualitative) | elig 0 both 8 of 8 | median 30.0 gels/run 32.1 | maxGenAB 2 minF 0.323 | splits 185 assem 619 bathM 29 abM 0 | Dt 0.001 wall 105
+== T3 V5 600s founders at H/4 and 3H/4 (place.go)  Dt=0.001 T=600 wall=146s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101  true(1,1)  true(3,3) false,false   10  53 0.000    6 192.5  304  1.00  0.99 [3 3 0 0]   156   209    27   0   956/1073     62    5  139
+ 102  true(1,1)  true(2,2) false,false   20  51 0.000    6 190.5  335  1.00  1.00 [2 2 2 0]   175   235    27   0   618/698      69    5  138
+ 103  true(0,3)  true(1,4) false,false   26  83 0.000    5 207.0  434  1.00  1.00 [1 4 0 0]   217   273    29   0   946/1079     70    5  142
+ 104  true(0,2)  true(3,4) false,false   26  50 0.000    9 115.0  247  1.00  0.99 [3 4 2 0]   196   247    17   0   739/869      64    5  143
+ 105  true(1,2)  true(3,4) false,false    8  59 0.000    9 136.0  313  1.00  1.00 [3 4 0 2]   204   248    27  20   911/788      55    3  146
+ 106  true(3,1)  true(5,1) false,false   12  44 0.000    9 165.0  235  1.00  1.00 [5 1 0 3]   208   268    28  37   957/716      63    0  136
+ 107  true(2,1)  true(4,3) false,false   18  70 0.000    9 143.0  199  1.00  1.00 [4 3 2 0]   208   255    26   0   638/770      62    2  138
+ 108  true(1,0)  true(5,1) false,false   25  55 0.006   11  46.0  381  1.00  1.00 [5 1 5 0]   210   262    19   0   573/658      69    4  137
+eligible 8/8, both families alive 8/8, pooled median gel size 151.0 over 64 gels, median of run medians 154.0
+SUMMARY T3 V5 600s founders at H/4 and 3H/4 (place.go) | elig 8 both 8 of 8 | median 151.0 gels/run 8.0 | maxGenAB 83 minF 0.000 | splits 1574 assem 514 bathM 200 abM 57 | Dt 0.001 wall 146
+== X1 placement H/4,3H/4 RuptureForce=0.12  Dt=0.001 T=600 wall=182s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101  true(5,1)  true(7,4) false,false    7  84 0.000   11 110.0  332  1.00  1.00 [7 4 0 0]   316   363    37   0   895/1078     66    3  178
+ 102  true(5,3)  true(7,6) false,false    7  77 0.000   13  71.0  273  1.00  0.99 [7 6 0 0]   340   388    33   0   936/1074     65    4  182
+ 103  true(5,3)  true(7,5) false,false   21  78 0.000   15  54.0  239  1.00  0.99 [7 5 3 0]   358   411    22   0   768/823      69    6  181
+ 104  true(3,1)  true(7,4) false,false   15  86 0.000   11  62.0  409  1.00  1.00 [7 4 0 0]   388   442    33   0  1036/1080     62    0  181
+ 105  true(1,0) false(3,0) false,false   11  83 0.000   13  79.0  211  1.00  1.00 [3 0 3 7]   316   368    24  40   529/264      64    6  180
+ 106  true(4,2)  true(5,2) false,false   10  54 0.000   13  63.0  301  1.00  1.00 [5 2 0 6]   300   351    33 105   936/512      69    4  177
+ 107  true(1,3)  true(1,6) false,false   11  96 0.000   14  69.5  302  1.00  1.00 [1 6 0 7]   325   376    26  64   912/699      64    1  182
+ 108  true(3,2)  true(5,6) false,false    8  80 0.000   11  90.0  277  0.99  0.98 [5 6 0 0]   318   370    24   0   968/1053     65    8  178
+eligible 8/8, both families alive 7/8, pooled median gel size 71.0 over 101 gels, median of run medians 70.5
+SUMMARY X1 placement H/4,3H/4 RuptureForce=0.12 | elig 8 both 7 of 8 | median 71.0 gels/run 12.6 | maxGenAB 96 minF 0.000 | splits 2661 assem 524 bathM 232 abM 209 | Dt 0.001 wall 182
+== X2 placement H/4,3H/4 RuptureForce=0.10  Dt=0.001 T=600 wall=181s
+seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall
+ 101  true(5,4)  true(7,8) false,false   16 104 0.000   15  77.0  175  1.00  0.99 [7 8 0 0]   441   493    27   0   958/1068     62    1  175
+ 102  true(0,2) false(0,3) false,false   13  96 0.010   10  82.0  369  1.00  1.00 [0 3 0 7]   506   551    30 148   801/472      66    7  176
+ 103  true(1,7)  true(6,8) false,false   11 119 0.000   14  28.0  344  1.00  1.00 [6 8 0 0]   524   578    26   0   984/1079     65    6  178
+ 104  true(3,0) false(6,0) false,false   19 107 0.000   10  68.0  338  1.00  1.00 [6 0 0 4]   552   597    30 176   977/539      65    6  177
+ 105  true(2,7)  true(3,11) false,false   10 105 0.000   17  45.0  200  1.00  0.98 [3 11 0 3]   480   520    26  27   918/780      60    4  172
+ 106  true(6,0) false(13,0) false,false   11  63 0.000   17  48.0  232  1.00  0.99 [13 0 0 4]   485   529    29  89   969/680      65    1  171
+ 107  true(4,1)  true(8,3) false,false    5  93 0.000   13  73.0  325  1.00  0.99 [8 3 0 2]   472   523    30  11  1023/919      63    3  181
+ 108  true(4,2)  true(7,6) false,false   12 115 0.000   13 107.0  219  1.00  1.00 [7 6 0 0]   512   558    29   0  1053/1079     64    7  172
+eligible 8/8, both families alive 5/8, pooled median gel size 63.0 over 109 gels, median of run medians 70.5
+SUMMARY X2 placement H/4,3H/4 RuptureForce=0.10 | elig 8 both 5 of 8 | median 63.0 gels/run 13.6 | maxGenAB 119 minF 0.000 | splits 3972 assem 510 bathM 227 abM 451 | Dt 0.001 wall 181

@@ -1,0 +1,986 @@
+{
+  "protocol": "iterations/plan-gel-network.md",
+  "go_version": "go1.27.0",
+  "platform": "windows/amd64",
+  "params": {
+    "width_um": 80,
+    "height_um": 50,
+    "blobs": 1200,
+    "founder_blobs": 60,
+    "radius_tight_um": 0.2,
+    "radius_loose_um": 0.3,
+    "valence": 5,
+    "temperature_k": 298.15,
+    "viscosity_pn_s_um2": 0.00089,
+    "ions": 0.75,
+    "shear_rate_s": 3.7,
+    "bond_stiffness_pn_um": 0.15,
+    "repulsion_stiffness_pn_um": 0.15,
+    "capture_gap_um": 0.092,
+    "on_rate_s": 8.6,
+    "off_rate_s": 0.013,
+    "off_rate_no_ions_s": 5,
+    "rupture_force_pn": 0.12,
+    "tight_strength": 2,
+    "feedback": 0.85,
+    "cooperativity": 4,
+    "sense_range_um": 1.2,
+    "founders": 0,
+    "seed": 7,
+    "dt_s": 0.001
+  },
+  "params_note": "seed, feedback and founders are set by the grid for each run",
+  "grid": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "feedback": [
+      0,
+      0.85
+    ],
+    "founders": [
+      0,
+      1
+    ],
+    "tight_strength": 2
+  },
+  "seconds": 600,
+  "observe_s": 1,
+  "min_blobs": 8,
+  "bath_neutral": true,
+  "bath_tight_fraction": 0.5249999999999999,
+  "target": 0.2,
+  "readout_weights": [
+    1,
+    10,
+    100
+  ],
+  "bootstrap_seed": 1,
+  "bootstrap_resamples": 10000,
+  "runs": 128,
+  "conditions": [
+    {
+      "founders": 0,
+      "feedback": 0,
+      "tight_strength": 2,
+      "runs": 32,
+      "events": {
+        "assembly": 2038,
+        "split": 9289,
+        "merge": 10973,
+        "dissolution": 107
+      },
+      "median_of_median_gel_blobs": 105.75,
+      "retention_by_position": {
+        "founder_lines": 64,
+        "eligible_gels": 64,
+        "founder_deeper": 46,
+        "share_deeper": 0.71875,
+        "missing": {},
+        "mean_depth_all_minus_founder": 0.09325247041550228,
+        "seeds": {
+          "positive": 26,
+          "negative": 6,
+          "ties": 0,
+          "p": 0.0005350527353584704,
+          "share": 0.8125,
+          "interval": {
+            "low": 0.6356076901358918,
+            "high": 0.9279238345415022,
+            "ok": true
+          },
+          "excludes_half": true
+        },
+        "interior_core_supported": false,
+        "measurement_time_s": {
+          "n": 64,
+          "min": 19,
+          "median": 72,
+          "max": 536
+        },
+        "mergers_before_measurement": {
+          "n": 64,
+          "min": 3,
+          "median": 11,
+          "max": 35
+        }
+      },
+      "partition_at_splits": {
+        "splits": 4487,
+        "seeds": 32,
+        "total_seeds": 32,
+        "observed_variance": 0.04781818627432876,
+        "null_variance": 0.004562830073826757,
+        "ratio": 10.47994019076511,
+        "ok": true,
+        "interval": {
+          "low": 9.310455072581894,
+          "high": 11.745925015797944,
+          "ok": true
+        },
+        "resamples": 10000,
+        "unequal_partition_supported": true
+      },
+      "family_contrast": {
+        "seeds": 32,
+        "eligible_seeds": 23,
+        "tied_founders": 0,
+        "missing": {
+          "mixed ancestry": 2,
+          "no eligible descendants": 7
+        },
+        "target_hits": 0,
+        "target_hit_interval": {
+          "low": 0,
+          "high": 0.14312112541726277,
+          "ok": true
+        },
+        "mean_oriented": 0.003012589891519192,
+        "median_oriented": -0.003875968992248069
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "pairs": 2575,
+          "seeds": 32,
+          "mean_parent": 0.5161791890217374,
+          "mean_rich": 0.5180937110285467,
+          "mean_poor": 0.5082307535792795,
+          "mean_distance_from_parent": 0.08861069828694301,
+          "distance_interval": {
+            "low": 0.08488477526751875,
+            "high": 0.09222041822307968,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.007948435442456707,
+          "mean_shift_toward_bath": -0.023334200075193105,
+          "shift_toward_bath_interval": {
+            "low": -0.02941650129120819,
+            "high": -0.01718229133009441,
+            "ok": true
+          },
+          "pairs_within_0.10": 1733
+        },
+        {
+          "weight": 10,
+          "pairs": 2575,
+          "seeds": 32,
+          "mean_parent": 0.4915104386356281,
+          "mean_rich": 0.4916579651608377,
+          "mean_poor": 0.4853544125970743,
+          "mean_distance_from_parent": 0.1644126838335046,
+          "distance_interval": {
+            "low": 0.1584126147907536,
+            "high": 0.17052518136241387,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.0061560260385527255,
+          "mean_shift_toward_bath": 0.06553053767694542,
+          "shift_toward_bath_interval": {
+            "low": 0.05765294685906561,
+            "high": 0.07307297288723702,
+            "ok": true
+          },
+          "pairs_within_0.10": 841
+        },
+        {
+          "weight": 100,
+          "pairs": 2575,
+          "seeds": 32,
+          "mean_parent": 0.47228507929421815,
+          "mean_rich": 0.4741304569235258,
+          "mean_poor": 0.45985887746422405,
+          "mean_distance_from_parent": 0.2184786763396783,
+          "distance_interval": {
+            "low": 0.20833703463574024,
+            "high": 0.2288920825466851,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.012426201829994274,
+          "mean_shift_toward_bath": 0.0757070592932399,
+          "shift_toward_bath_interval": {
+            "low": 0.06283726248901098,
+            "high": 0.08869357848520883,
+            "ok": true
+          },
+          "pairs_within_0.10": 639
+        }
+      ],
+      "mergers_by_kind": {
+        "founder_with_bath": 832,
+        "a_with_b": 14,
+        "mixed_gel_involved": 374,
+        "bath_only": 2741,
+        "other": 7012
+      },
+      "eligible_gel_splits": {
+        "n": 116,
+        "min": 8,
+        "median": 38,
+        "max": 109
+      },
+      "partition_accounting": {
+        "splits": 9289,
+        "qualifying_splits": 5246,
+        "two_largest": 4928,
+        "further": 268,
+        "lost": 49,
+        "further_and_lost": 1,
+        "with_further_founder_blobs": 269,
+        "used_with_further_founder_blobs": 222,
+        "further_founder_blobs": 1792
+      },
+      "core_poor_sister_records": {
+        "pairs": 2575,
+        "ended_by": {
+          "split": 198,
+          "merge": 2332,
+          "dissolution": 3,
+          "end_of_run": 42
+        },
+        "follow_time_s": {
+          "n": 2575,
+          "min": 0,
+          "median": 6,
+          "max": 248
+        },
+        "read_at_split_observation": 302
+      },
+      "foreign_founder_material": {
+        "gels": 2,
+        "blobs": 2
+      }
+    },
+    {
+      "founders": 0,
+      "feedback": 0.85,
+      "tight_strength": 2,
+      "runs": 32,
+      "events": {
+        "assembly": 2045,
+        "split": 9720,
+        "merge": 11431,
+        "dissolution": 104
+      },
+      "median_of_median_gel_blobs": 102.75,
+      "retention_by_position": {
+        "founder_lines": 64,
+        "eligible_gels": 64,
+        "founder_deeper": 42,
+        "share_deeper": 0.65625,
+        "missing": {},
+        "mean_depth_all_minus_founder": 0.0807097542565587,
+        "seeds": {
+          "positive": 21,
+          "negative": 11,
+          "ties": 0,
+          "p": 0.11018416518345306,
+          "share": 0.65625,
+          "interval": {
+            "low": 0.46806896371971507,
+            "high": 0.8142809082834335,
+            "ok": true
+          },
+          "excludes_half": false
+        },
+        "interior_core_supported": false,
+        "measurement_time_s": {
+          "n": 64,
+          "min": 22,
+          "median": 72,
+          "max": 352
+        },
+        "mergers_before_measurement": {
+          "n": 64,
+          "min": 3,
+          "median": 10,
+          "max": 25
+        }
+      },
+      "partition_at_splits": {
+        "splits": 4470,
+        "seeds": 32,
+        "total_seeds": 32,
+        "observed_variance": 0.04187340931717021,
+        "null_variance": 0.004563831379759231,
+        "ratio": 9.175056182592634,
+        "ok": true,
+        "interval": {
+          "low": 8.055727187992936,
+          "high": 10.326380173723052,
+          "ok": true
+        },
+        "resamples": 10000,
+        "unequal_partition_supported": true
+      },
+      "family_contrast": {
+        "seeds": 32,
+        "eligible_seeds": 19,
+        "tied_founders": 0,
+        "missing": {
+          "mixed ancestry": 4,
+          "no eligible descendants": 9
+        },
+        "target_hits": 0,
+        "target_hit_interval": {
+          "low": 0,
+          "high": 0.16818436536845055,
+          "ok": true
+        },
+        "mean_oriented": 0.011458488553779853,
+        "median_oriented": 0.03831959209171487
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "pairs": 2514,
+          "seeds": 32,
+          "mean_parent": 0.5025639420399154,
+          "mean_rich": 0.5071053959498019,
+          "mean_poor": 0.49210854525099507,
+          "mean_distance_from_parent": 0.09672931577322097,
+          "distance_interval": {
+            "low": 0.0916634120129317,
+            "high": 0.10225212966093199,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.010455396788918978,
+          "mean_shift_toward_bath": -0.01815535766548983,
+          "shift_toward_bath_interval": {
+            "low": -0.027042234729444045,
+            "high": -0.009576384178892873,
+            "ok": true
+          },
+          "pairs_within_0.10": 1605
+        },
+        {
+          "weight": 10,
+          "pairs": 2514,
+          "seeds": 32,
+          "mean_parent": 0.4924924019469354,
+          "mean_rich": 0.4946107356378325,
+          "mean_poor": 0.47663547805368367,
+          "mean_distance_from_parent": 0.1568225357127372,
+          "distance_interval": {
+            "low": 0.14961626434264533,
+            "high": 0.1649770055176306,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.01585692389325289,
+          "mean_shift_toward_bath": 0.05707285531553925,
+          "shift_toward_bath_interval": {
+            "low": 0.048088402786564566,
+            "high": 0.06587652116369086,
+            "ok": true
+          },
+          "pairs_within_0.10": 929
+        },
+        {
+          "weight": 100,
+          "pairs": 2514,
+          "seeds": 32,
+          "mean_parent": 0.4834888684587829,
+          "mean_rich": 0.4853529202938105,
+          "mean_poor": 0.45902795998463536,
+          "mean_distance_from_parent": 0.21056408774462587,
+          "distance_interval": {
+            "low": 0.20287789512550192,
+            "high": 0.2194699784530233,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.024460908474148637,
+          "mean_shift_toward_bath": 0.05298000227799307,
+          "shift_toward_bath_interval": {
+            "low": 0.04183806461932063,
+            "high": 0.06464479715582365,
+            "ok": true
+          },
+          "pairs_within_0.10": 617
+        }
+      ],
+      "mergers_by_kind": {
+        "founder_with_bath": 805,
+        "a_with_b": 12,
+        "mixed_gel_involved": 515,
+        "bath_only": 3098,
+        "other": 7001
+      },
+      "eligible_gel_splits": {
+        "n": 139,
+        "min": 15,
+        "median": 42,
+        "max": 134
+      },
+      "partition_accounting": {
+        "splits": 9720,
+        "qualifying_splits": 5212,
+        "two_largest": 4890,
+        "further": 269,
+        "lost": 47,
+        "further_and_lost": 6,
+        "with_further_founder_blobs": 275,
+        "used_with_further_founder_blobs": 220,
+        "further_founder_blobs": 2154
+      },
+      "core_poor_sister_records": {
+        "pairs": 2514,
+        "ended_by": {
+          "split": 161,
+          "merge": 2307,
+          "dissolution": 5,
+          "end_of_run": 41
+        },
+        "follow_time_s": {
+          "n": 2514,
+          "min": 0,
+          "median": 5,
+          "max": 121
+        },
+        "read_at_split_observation": 315
+      },
+      "foreign_founder_material": {
+        "gels": 6,
+        "blobs": 6
+      }
+    },
+    {
+      "founders": 1,
+      "feedback": 0,
+      "tight_strength": 2,
+      "runs": 32,
+      "events": {
+        "assembly": 2016,
+        "split": 9023,
+        "merge": 10708,
+        "dissolution": 111
+      },
+      "median_of_median_gel_blobs": 100.5,
+      "retention_by_position": {
+        "founder_lines": 64,
+        "eligible_gels": 63,
+        "founder_deeper": 42,
+        "share_deeper": 0.6666666666666666,
+        "missing": {
+          "not diluted": 1
+        },
+        "mean_depth_all_minus_founder": 0.10795756255825252,
+        "seeds": {
+          "positive": 23,
+          "negative": 9,
+          "ties": 0,
+          "p": 0.020061607006937047,
+          "share": 0.71875,
+          "interval": {
+            "low": 0.5325289003570504,
+            "high": 0.862543096704498,
+            "ok": true
+          },
+          "excludes_half": true
+        },
+        "interior_core_supported": false,
+        "measurement_time_s": {
+          "n": 63,
+          "min": 29,
+          "median": 61,
+          "max": 589
+        },
+        "mergers_before_measurement": {
+          "n": 63,
+          "min": 4,
+          "median": 11,
+          "max": 36
+        }
+      },
+      "partition_at_splits": {
+        "splits": 4174,
+        "seeds": 32,
+        "total_seeds": 32,
+        "observed_variance": 0.039653497049465025,
+        "null_variance": 0.0044590827590914464,
+        "ratio": 8.892747498040285,
+        "ok": true,
+        "interval": {
+          "low": 7.302185925880713,
+          "high": 10.64562340110789,
+          "ok": true
+        },
+        "resamples": 10000,
+        "unequal_partition_supported": true
+      },
+      "family_contrast": {
+        "seeds": 32,
+        "eligible_seeds": 19,
+        "tied_founders": 2,
+        "missing": {
+          "mixed ancestry": 2,
+          "no eligible descendants": 10,
+          "tied founders": 1
+        },
+        "target_hits": 0,
+        "target_hit_interval": {
+          "low": 0,
+          "high": 0.16818436536845055,
+          "ok": true
+        },
+        "mean_oriented": -0.00017774358831873505,
+        "median_oriented": 0.020173795265357564
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "pairs": 2402,
+          "seeds": 32,
+          "mean_parent": 0.5247498055318387,
+          "mean_rich": 0.5279186515565659,
+          "mean_poor": 0.5192515923557326,
+          "mean_distance_from_parent": 0.07327868773654701,
+          "distance_interval": {
+            "low": 0.06834563945921789,
+            "high": 0.07863389284683253,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.005498213176107569,
+          "mean_shift_toward_bath": -0.05117397754377638,
+          "shift_toward_bath_interval": {
+            "low": -0.056722899627604094,
+            "high": -0.04623032641324543,
+            "ok": true
+          },
+          "pairs_within_0.10": 1777
+        },
+        {
+          "weight": 10,
+          "pairs": 2402,
+          "seeds": 32,
+          "mean_parent": 0.5309652690071509,
+          "mean_rich": 0.5345841224380048,
+          "mean_poor": 0.5162829137086238,
+          "mean_distance_from_parent": 0.11013401912040535,
+          "distance_interval": {
+            "low": 0.10459685933413033,
+            "high": 0.11577543650645584,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.014682355298529995,
+          "mean_shift_toward_bath": -0.058617856180525986,
+          "shift_toward_bath_interval": {
+            "low": -0.06628857641701914,
+            "high": -0.051135583811442314,
+            "ok": true
+          },
+          "pairs_within_0.10": 1320
+        },
+        {
+          "weight": 100,
+          "pairs": 2402,
+          "seeds": 32,
+          "mean_parent": 0.534628903323817,
+          "mean_rich": 0.5369082779706784,
+          "mean_poor": 0.5071450025777191,
+          "mean_distance_from_parent": 0.1673795566300696,
+          "distance_interval": {
+            "low": 0.15758208357660394,
+            "high": 0.1778494139218622,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.027483900746099306,
+          "mean_shift_toward_bath": -0.09402288632638045,
+          "shift_toward_bath_interval": {
+            "low": -0.10523272346860837,
+            "high": -0.08282787317369365,
+            "ok": true
+          },
+          "pairs_within_0.10": 955
+        }
+      ],
+      "mergers_by_kind": {
+        "founder_with_bath": 830,
+        "a_with_b": 10,
+        "mixed_gel_involved": 343,
+        "bath_only": 2925,
+        "other": 6600
+      },
+      "eligible_gel_splits": {
+        "n": 134,
+        "min": 10,
+        "median": 39,
+        "max": 98
+      },
+      "partition_accounting": {
+        "splits": 9023,
+        "qualifying_splits": 4765,
+        "two_largest": 4508,
+        "further": 205,
+        "lost": 49,
+        "further_and_lost": 3,
+        "with_further_founder_blobs": 208,
+        "used_with_further_founder_blobs": 187,
+        "further_founder_blobs": 1352
+      },
+      "core_poor_sister_records": {
+        "pairs": 2402,
+        "ended_by": {
+          "split": 123,
+          "merge": 2235,
+          "dissolution": 3,
+          "end_of_run": 41
+        },
+        "follow_time_s": {
+          "n": 2402,
+          "min": 0,
+          "median": 6,
+          "max": 300
+        },
+        "read_at_split_observation": 233
+      },
+      "foreign_founder_material": {
+        "gels": 3,
+        "blobs": 5
+      }
+    },
+    {
+      "founders": 1,
+      "feedback": 0.85,
+      "tight_strength": 2,
+      "runs": 32,
+      "events": {
+        "assembly": 2035,
+        "split": 8872,
+        "merge": 10542,
+        "dissolution": 116
+      },
+      "median_of_median_gel_blobs": 103,
+      "retention_by_position": {
+        "founder_lines": 64,
+        "eligible_gels": 64,
+        "founder_deeper": 51,
+        "share_deeper": 0.796875,
+        "missing": {},
+        "mean_depth_all_minus_founder": 0.11597700794692732,
+        "seeds": {
+          "positive": 27,
+          "negative": 5,
+          "ties": 0,
+          "p": 0.00011307420209050076,
+          "share": 0.84375,
+          "interval": {
+            "low": 0.672121234317943,
+            "high": 0.9472494355978658,
+            "ok": true
+          },
+          "excludes_half": true
+        },
+        "interior_core_supported": true,
+        "measurement_time_s": {
+          "n": 64,
+          "min": 21,
+          "median": 66,
+          "max": 430
+        },
+        "mergers_before_measurement": {
+          "n": 64,
+          "min": 5,
+          "median": 11,
+          "max": 28
+        }
+      },
+      "partition_at_splits": {
+        "splits": 4210,
+        "seeds": 32,
+        "total_seeds": 32,
+        "observed_variance": 0.04550933172730475,
+        "null_variance": 0.00441473645975125,
+        "ratio": 10.308504741383587,
+        "ok": true,
+        "interval": {
+          "low": 9.138462135370974,
+          "high": 11.525977533368245,
+          "ok": true
+        },
+        "resamples": 10000,
+        "unequal_partition_supported": true
+      },
+      "family_contrast": {
+        "seeds": 32,
+        "eligible_seeds": 21,
+        "tied_founders": 2,
+        "missing": {
+          "mixed ancestry": 2,
+          "no eligible descendants": 8,
+          "tied founders": 1
+        },
+        "target_hits": 1,
+        "target_hit_interval": {
+          "low": 0.008455769471923318,
+          "high": 0.22669816586235467,
+          "ok": true
+        },
+        "mean_oriented": 0.009878737316316917,
+        "median_oriented": 0.0016558258338529863
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "pairs": 2387,
+          "seeds": 32,
+          "mean_parent": 0.512110732445635,
+          "mean_rich": 0.51655353038071,
+          "mean_poor": 0.497087079014679,
+          "mean_distance_from_parent": 0.09026665232016962,
+          "distance_interval": {
+            "low": 0.08465268518969465,
+            "high": 0.09656271125120283,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.015023653430956798,
+          "mean_shift_toward_bath": -0.06376528957657153,
+          "shift_toward_bath_interval": {
+            "low": -0.07044392267187491,
+            "high": -0.05764529560004255,
+            "ok": true
+          },
+          "pairs_within_0.10": 1579
+        },
+        {
+          "weight": 10,
+          "pairs": 2387,
+          "seeds": 32,
+          "mean_parent": 0.525841382274892,
+          "mean_rich": 0.529700489673638,
+          "mean_poor": 0.49755258611005476,
+          "mean_distance_from_parent": 0.12682658295695343,
+          "distance_interval": {
+            "low": 0.11849789999780157,
+            "high": 0.13549980801591804,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.02828879616483613,
+          "mean_shift_toward_bath": -0.07722310332446435,
+          "shift_toward_bath_interval": {
+            "low": -0.08697982128577854,
+            "high": -0.0674694853411218,
+            "ok": true
+          },
+          "pairs_within_0.10": 1222
+        },
+        {
+          "weight": 100,
+          "pairs": 2387,
+          "seeds": 32,
+          "mean_parent": 0.5323757901226168,
+          "mean_rich": 0.5350010410319723,
+          "mean_poor": 0.49277780934834514,
+          "mean_distance_from_parent": 0.17924305065343896,
+          "distance_interval": {
+            "low": 0.16712137262897173,
+            "high": 0.1920394697524629,
+            "ok": true
+          },
+          "mean_poor_minus_parent": -0.03959798077427003,
+          "mean_shift_toward_bath": -0.10881797565496606,
+          "shift_toward_bath_interval": {
+            "low": -0.12370860576663158,
+            "high": -0.09332246935245658,
+            "ok": true
+          },
+          "pairs_within_0.10": 849
+        }
+      ],
+      "mergers_by_kind": {
+        "founder_with_bath": 779,
+        "a_with_b": 11,
+        "mixed_gel_involved": 422,
+        "bath_only": 2919,
+        "other": 6411
+      },
+      "eligible_gel_splits": {
+        "n": 128,
+        "min": 9,
+        "median": 38,
+        "max": 106
+      },
+      "partition_accounting": {
+        "splits": 8872,
+        "qualifying_splits": 4808,
+        "two_largest": 4539,
+        "further": 217,
+        "lost": 49,
+        "further_and_lost": 3,
+        "with_further_founder_blobs": 220,
+        "used_with_further_founder_blobs": 192,
+        "further_founder_blobs": 1630
+      },
+      "core_poor_sister_records": {
+        "pairs": 2387,
+        "ended_by": {
+          "split": 145,
+          "merge": 2199,
+          "dissolution": 2,
+          "end_of_run": 41
+        },
+        "follow_time_s": {
+          "n": 2387,
+          "min": 0,
+          "median": 6,
+          "max": 309
+        },
+        "read_at_split_observation": 280
+      },
+      "foreign_founder_material": {
+        "gels": 3,
+        "blobs": 3
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "founders": 0,
+      "feedback": 0.85,
+      "passive_feedback": 0,
+      "oriented_excess": {
+        "seeds": 32,
+        "paired_seeds": 16,
+        "paired_target_hits": 0,
+        "paired_target_hit_interval": {
+          "low": 1.1190861872280023e-17,
+          "high": 0.19361341827271994,
+          "ok": true
+        },
+        "paired_mean_excess": 0.02280220063797685,
+        "passive_eligible_seeds": 23,
+        "passive_mean_oriented": 0.003012589891519192,
+        "pooled_seeds": 19,
+        "pooled_target_hits": 0,
+        "pooled_target_hit_interval": {
+          "low": 0,
+          "high": 0.16818436536845055,
+          "ok": true
+        },
+        "pooled_mean_excess": 0.00844589866226066
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "intervals_overlap": true,
+          "passive_falls_toward_bath": false,
+          "feedback_stays_within_0.10": false,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        },
+        {
+          "weight": 10,
+          "intervals_overlap": false,
+          "passive_falls_toward_bath": true,
+          "feedback_stays_within_0.10": false,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        },
+        {
+          "weight": 100,
+          "intervals_overlap": false,
+          "passive_falls_toward_bath": true,
+          "feedback_stays_within_0.10": false,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        }
+      ],
+      "weights_with_overlapping_intervals": [
+        1
+      ],
+      "weights_without_intervals": [],
+      "weights_distinguishable_as_written": []
+    },
+    {
+      "founders": 1,
+      "feedback": 0.85,
+      "passive_feedback": 0,
+      "oriented_excess": {
+        "seeds": 32,
+        "paired_seeds": 14,
+        "paired_target_hits": 0,
+        "paired_target_hit_interval": {
+          "low": 2.1779328009752756e-17,
+          "high": 0.21531701192718142,
+          "ok": true
+        },
+        "paired_mean_excess": -0.0029838893120842486,
+        "passive_eligible_seeds": 19,
+        "passive_mean_oriented": -0.00017774358831873505,
+        "pooled_seeds": 21,
+        "pooled_target_hits": 1,
+        "pooled_target_hit_interval": {
+          "low": 0.008455769471923318,
+          "high": 0.22669816586235467,
+          "ok": true
+        },
+        "pooled_mean_excess": 0.010056480904635654
+      },
+      "core_poor_sisters": [
+        {
+          "weight": 1,
+          "intervals_overlap": false,
+          "passive_falls_toward_bath": false,
+          "feedback_stays_within_0.10": true,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        },
+        {
+          "weight": 10,
+          "intervals_overlap": false,
+          "passive_falls_toward_bath": false,
+          "feedback_stays_within_0.10": true,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        },
+        {
+          "weight": 100,
+          "intervals_overlap": false,
+          "passive_falls_toward_bath": false,
+          "feedback_stays_within_0.10": true,
+          "comparable": true,
+          "distinguishable": false,
+          "distinguishable_as_written": false
+        }
+      ],
+      "weights_with_overlapping_intervals": [],
+      "weights_without_intervals": [],
+      "weights_distinguishable_as_written": []
+    }
+  ]
+}

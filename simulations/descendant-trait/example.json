@@ -25,7 +25,6 @@
   },
   "target": {
     "from": "descendant-trait.joint_margin", "unit": "nN", "at_least": 1,
-    "question": "Do both descendant contrasts exceed the passive-material and site bounds by at least 1 nN?",
-    "question_pl": "Czy w obu pokoleniach różnica między rodzinami przewyższa wkład pozostałego materiału i miejsca o co najmniej 1 nN?"
+    "question": "Do both descendant contrasts exceed the passive-material and site bounds by at least 1 nN?"
   }
 }

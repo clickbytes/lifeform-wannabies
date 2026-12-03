@@ -24,7 +24,6 @@
   },
   "target": {
     "from": "effective-exposure.power", "unit": "1", "at_least": 0.95,
-    "question": "Does this search have at least a 95% chance to detect one arrival at the assumed rate?",
-    "question_pl": "Czy przy zadanej częstości napływu mamy co najmniej 95% szans na wykrycie choć jednego zdarzenia?"
+    "question": "Does this search have at least a 95% chance to detect one arrival at the assumed rate?"
   }
 }

@@ -12,7 +12,6 @@
   },
   "target": {
     "from": "frame-capture.two_frames", "unit": "1", "at_least": 0.8,
-    "question": "Can the camera take at least two pictures on the incoming path for 80% of these simulated arrivals?",
-    "question_pl": "Czy kamera zdąży zrobić co najmniej dwa zdjęcia podczas napływu cząstki w 80% symulowanych przypadków?"
+    "question": "Can the camera take at least two pictures on the incoming path for 80% of these simulated arrivals?"
   }
 }

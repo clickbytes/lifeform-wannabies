@@ -14,10 +14,10 @@ import sys
 ROOT = Path(__file__).resolve().parent
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 FIELD = {
-    "open": ("decisive observation missing", "brakuje rozstrzygającej obserwacji"),
-    "partial": ("some observations available", "mamy część potrzebnych obserwacji"),
-    "observed": ("criterion observed", "kryterium zaobserwowano"),
-    "counterevidence": ("contrary observation recorded", "zapisano obserwację przeciwną"),
+    "open": "decisive observation missing",
+    "partial": "some observations available",
+    "observed": "criterion observed",
+    "counterevidence": "contrary observation recorded",
 }
 
 
@@ -33,7 +33,7 @@ def unique_keys(pairs):
 def load_coverage(root):
     register = json.loads((root / "questions.json").read_bytes(), object_pairs_hook=unique_keys)
     assessment = register["assessment"]
-    for field in ("status", "revision", "plain", "plain_pl", "source"):
+    for field in ("status", "revision", "plain", "source"):
         if not isinstance(assessment[field], str) or not assessment[field].strip():
             raise ValueError(f"programme assessment: missing {field}")
     goals = {}
@@ -47,7 +47,7 @@ def load_coverage(root):
             raise ValueError(f"{key}: expected distinct model folder names")
         if len(planned) != len(set(planned)):
             raise ValueError(f"{key}: duplicate model folder")
-        for field in ("question", "question_pl", "method", "known", "known_pl", "next", "next_pl", "source"):
+        for field in ("question", "method", "known", "next", "source"):
             if not isinstance(record[field], str) or not record[field].strip():
                 raise ValueError(f"{key}: missing {field}")
         if not (root.parent / record["source"].split("#")[0]).is_file():
@@ -110,9 +110,8 @@ def run_scenario(path, goals, available, root=ROOT):
         raise ValueError(f"target unit must be {target_unit}")
     if target_quantity.endswith("_probability") and not 0 <= threshold <= 1:
         raise ValueError("a probability target must be between zero and one")
-    for label in ("question", "question_pl"):
-        if not isinstance(target[label], str) or not target[label].strip():
-            raise ValueError(f"target.{label} is required")
+    if not isinstance(target["question"], str) or not target["question"].strip():
+        raise ValueError("target.question is required")
 
     runs = {}
     for name in TopologicalSorter(dependencies).static_order():
@@ -160,15 +159,11 @@ def run_scenario(path, goals, available, root=ROOT):
             "criterion": {**target, "actual": actual, "quantity": target_quantity, "met_in_model": met}}
 
 
-def print_run(report, pl):
+def print_run(report):
     goal, criterion = report["goal"], report["criterion"]
-    print(criterion["question_pl" if pl else "question"])
-    if pl:
-        verdict = "OSIĄGNIĘTY" if criterion["met_in_model"] else "NIEOSIĄGNIĘTY"
-        print(f"Próg w symulacji: {verdict}")
-    else:
-        verdict = "MET" if criterion["met_in_model"] else "MISSED"
-        print(f"Simulation threshold: {verdict}")
+    print(criterion["question"])
+    verdict = "MET" if criterion["met_in_model"] else "MISSED"
+    print(f"Simulation threshold: {verdict}")
     actual = criterion["actual"]
     if "at_least" in criterion:
         label, threshold = "minimum", criterion["at_least"]
@@ -178,38 +173,33 @@ def print_run(report, pl):
         print(f"{actual:.2%}  ({label} {threshold:.2%})")
     else:
         print(f"{actual:g} {criterion['unit']}  ({label} {threshold:g} {criterion['unit']})")
-    print(("Dowody w badaniu: " if pl else "Empirical evidence: ") + FIELD[goal["field"]][int(pl)])
-    print(goal["next_pl" if pl else "next"])
+    print("Empirical evidence: " + FIELD[goal["field"]])
+    print(goal["next"])
     print(goal["method"])
     for name, model in report["models"].items():
         for key, item in model["inputs"].items():
             if "basis" in item:
-                basis = item["basis"]
-                if pl:
-                    basis = {"assumed": "założenie", "nominal": "nominalne", "measured": "pomiar"}[basis]
                 value = item["value"]
                 display = str(value) if isinstance(value, int) else f"{value:g}"
-                print(f"  {key} = {display} [{item['unit']}] ({basis})")
+                print(f"  {key} = {display} [{item['unit']}] ({item['basis']})")
         for key, output in model["outputs"].items():
             print(f"  {name}.{key} = {output['value']:g} [{output['unit']}]")
 
 
-def print_coverage(report, pl):
+def print_coverage(report):
     assessment = report["assessment"]
-    print("# " + ("Czego szukamy i co już wiemy?" if pl else "What are we looking for and what do we know?"))
+    print("# What are we looking for and what do we know?")
     print()
-    print(assessment["plain_pl" if pl else "plain"], f"[LIFE {assessment['revision']}](../{assessment['source']})")
-    if pl:
-        print("\n[Co to znaczy śledzić jedną drobinę i jej potomków? Przykład i hasła do wyszukania](JAK-CZYTAC.pl.md)")
+    print(assessment["plain"], f"[LIFE {assessment['revision']}](../{assessment['source']})")
+    print("\n[What does it mean to follow one particle and its descendants? An example and search terms](HOW-TO-READ.md)")
     for item in report["questions"]:
-        print("\n## " + item["question_pl" if pl else "question"] + "\n")
-        print(("**Stan dowodów** — " if pl else "**Evidence** — ") + FIELD[item["field"]][int(pl)] + ".")
-        print(item["known_pl" if pl else "known"])
+        print("\n## " + item["question"] + "\n")
+        print("**Evidence** — " + FIELD[item["field"]] + ".")
+        print(item["known"])
         print()
-        print(item["next_pl" if pl else "next"] + f" [LIFE](../{item['source']})")
-        print("\n" + ("Metoda" if pl else "Method") + f" · {item['method']}")
-        for label, key in [(("Dostępne" if pl else "Implemented"), "implemented"),
-                           (("Planowane" if pl else "Planned"), "planned")]:
+        print(item["next"] + f" [LIFE](../{item['source']})")
+        print(f"\nMethod · {item['method']}")
+        for label, key in [("Implemented", "implemented"), ("Planned", "planned")]:
             if item[key]:
                 names = ", ".join(f"`{name}`" for name in item[key])
                 print(f"\n{label} · {names}")
@@ -229,16 +219,12 @@ def run_examples(goals, available):
     return sorted(examples, key=lambda run: order[run["goal"]["id"]])
 
 
-def print_examples(report, pl):
-    print("# " + ("Wyniki scenariuszy LIFE" if pl else "LIFE scenario results") + "\n")
-    print(report["assessment"]["plain_pl" if pl else "plain"])
-    if pl:
-        print("\n[Co nazywamy drobiną, podziałem i dziedziczeniem?](JAK-CZYTAC.pl.md)")
-        print("\nFR2 zestawia odczyty z doświadczenia z modelem biernego transferu. Pozostałe wartości są prognozami dla założeń przykładowych. Progi dotyczą osobnych pytań.")
-        print("\n| Pytanie | Wynik | Próg | Spełniony w scenariuszu |")
-    else:
-        print("\nFR2 compares measured well readings with a passive null. The other results are predictions under illustrative assumptions. Each threshold addresses a separate question.")
-        print("\n| Question | Result | Threshold | Met in scenario |")
+def print_examples(report):
+    print("# LIFE scenario results\n")
+    print(report["assessment"]["plain"])
+    print("\n[What do we mean by a particle, a division and inheritance?](HOW-TO-READ.md)")
+    print("\nFR2 compares measured well readings with a passive null. The other results are predictions under illustrative assumptions. Each threshold addresses a separate question.")
+    print("\n| Question | Result | Threshold | Met in scenario |")
     print("| --- | ---: | ---: | --- |")
     for run in report["scenarios"]:
         c = run["criterion"]
@@ -248,9 +234,9 @@ def print_examples(report, pl):
             value, limit = f"{c['actual']:.2%}", f"{c[bound]:.2%}"
         else:
             value, limit = f"{c['actual']:.6g} {c['unit']}", f"{c[bound]:g} {c['unit']}"
-        passed = ("tak" if pl else "yes") if c["met_in_model"] else ("nie" if pl else "no")
-        print(f"| [{c['question_pl' if pl else 'question']}]({run['file']}) | {value} | {sign} {limit} | {passed} |")
-    print("\n" + ("[Stan obserwacji i brakujące pomiary](STATUS.pl.md)" if pl else "[Evidence and outstanding measurements](questions.json)"))
+        passed = "yes" if c["met_in_model"] else "no"
+        print(f"| [{c['question']}]({run['file']}) | {value} | {sign} {limit} | {passed} |")
+    print("\n[Evidence and outstanding measurements](STATUS.md)")
 
 
 def main():
@@ -259,10 +245,8 @@ def main():
     mode.add_argument("--scenario", type=Path, help="scenario JSON (default: arrival-example.json)")
     mode.add_argument("--coverage", action="store_true", help="show current evidence and missing models")
     mode.add_argument("--all", action="store_true", help="run every checked-in example scenario")
-    parser.add_argument("--lang", choices=("en", "pl"), default="en")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
-    pl = args.lang == "pl"
     try:
         assessment, goals, available = load_coverage(ROOT)
         if args.coverage:
@@ -279,11 +263,11 @@ def main():
     if args.json:
         print(json.dumps(report, indent=2, allow_nan=False))
     elif args.coverage:
-        print_coverage(report, pl)
+        print_coverage(report)
     elif args.all:
-        print_examples(report, pl)
+        print_examples(report)
     else:
-        print_run(report, pl)
+        print_run(report)
 
 
 if __name__ == "__main__":

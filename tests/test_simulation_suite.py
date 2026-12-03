@@ -117,6 +117,6 @@ class SimulationSuiteTests(unittest.TestCase):
         self.assertEqual(by_file["microgel-chamber/example.json"]["goal"]["id"], "heredity")
         self.assertEqual(by_goal["carryover"]["models"]["well-carryover"]["dependency_sha256"].keys(),
                          {"simulations/well-carryover/fr2.csv", "analyses/family_prediction.py"})
-        output = subprocess.check_output([sys.executable, str(ROOT / "run.py"), "--all", "--lang", "pl"],
+        output = subprocess.check_output([sys.executable, str(ROOT / "run.py"), "--all"],
                                          encoding="utf-8")
-        self.assertEqual(output, (ROOT / "RESULTS.pl.md").read_text(encoding="utf-8"))
+        self.assertEqual(output, (ROOT / "RESULTS.md").read_text(encoding="utf-8"))

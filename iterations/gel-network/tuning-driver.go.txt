@@ -1,0 +1,369 @@
+// Command tuning runs the mechanics-only tuning step of
+// iterations/plan-gel-network.md: passive recruitment, seeds 101-108, no
+// packing readout. It never runs seeds 1-32 and never reads tight fractions.
+package main
+
+import (
+	"encoding/json"
+	"flag"
+	"fmt"
+	"math"
+	"os"
+	"reflect"
+	"sort"
+	"strconv"
+	"strings"
+	"sync"
+	"time"
+
+	"github.com/clickbytes/lifeform-wannabies/simulations/microgel-chamber/native/network"
+	"github.com/clickbytes/lifeform-wannabies/simulations/microgel-chamber/native/network/analysis"
+	"github.com/clickbytes/lifeform-wannabies/simulations/microgel-chamber/native/network/lineage"
+)
+
+type seedResult struct {
+	Seed uint64 `json:"seed"`
+	// Goal parts, bath-neutral tracker, at the last observation.
+	Eligible   bool    `json:"eligible"`     // some live gel is analysis.Eligible
+	BothAlive  bool    `json:"both_alive"`   // live unmixed gels of family A and of family B
+	EligA      int     `json:"elig_a"`       // eligible gels of family A
+	EligB      int     `json:"elig_b"`       //
+	AliveA     int     `json:"alive_a"`      // live gels of family A
+	AliveB     int     `json:"alive_b"`      //
+	EverTime   float64 `json:"ever_time"`    // first observation with an eligible gel, -1 never
+	MaxGenAB   int     `json:"max_gen_ab"`   //
+	MinShareG2 float64 `json:"min_share_g2"` // lowest founder share among A/B gels of generation >= 2 at the end
+	// Literal tracker (every bath gel a family), for the sensitivity report.
+	LitBothAlive bool `json:"literal_both_alive"`
+	LitEligible  bool `json:"literal_eligible"`
+	// Gels at the end.
+	Gels       int     `json:"gels"`
+	MedianSize float64 `json:"median_size"`
+	Largest    int     `json:"largest"`
+	Sizes      []int   `json:"sizes"`
+	Families   [4]int  `json:"families"` // live gels A, B, new, mixed
+	Bound      float64 `json:"bound_fraction"`
+	InGels     float64 `json:"in_gel_fraction"`
+	// Events, bath-neutral tracker.
+	Events       map[string]int `json:"events"`
+	BathMerges   int            `json:"bath_merges"`    // mergers of an A or B gel with a bath gel
+	ABMerges     int            `json:"ab_merges"`      // mergers involving A and B, or a mixed gel
+	BathMerged   int            `json:"bath_merged"`    // blobs brought into A/B lineages by bath-gel mergers
+	ABNonFounder int            `json:"ab_non_founder"` // non-founder blobs in live A/B gels at the end
+	BondsFormed  int64          `json:"bonds_formed"`
+	BondsRupt    int64          `json:"bonds_ruptured"`
+	Wall         float64        `json:"wall_s"`
+}
+
+type record struct {
+	Label  string         `json:"label"`
+	Params network.Params `json:"params"`
+	T      float64        `json:"duration_s"`
+	Seeds  []seedResult   `json:"seeds"`
+	Wall   float64        `json:"wall_s"`
+}
+
+func setField(p *network.Params, kv string) error {
+	k, v, ok := strings.Cut(kv, "=")
+	if !ok {
+		return fmt.Errorf("bad override %q", kv)
+	}
+	f := reflect.ValueOf(p).Elem().FieldByName(strings.TrimSpace(k))
+	if !f.IsValid() {
+		return fmt.Errorf("no field %q", k)
+	}
+	v = strings.TrimSpace(v)
+	switch f.Kind() {
+	case reflect.Float64:
+		x, err := strconv.ParseFloat(v, 64)
+		if err != nil {
+			return err
+		}
+		f.SetFloat(x)
+	case reflect.Int:
+		x, err := strconv.Atoi(v)
+		if err != nil {
+			return err
+		}
+		f.SetInt(int64(x))
+	default:
+		return fmt.Errorf("field %q not settable here", k)
+	}
+	return nil
+}
+
+var traceEvery = 0
+var shiftY = 0.0
+
+func isAB(f int) bool { return f == lineage.FamilyA || f == lineage.FamilyB }
+
+func run(p network.Params, T float64) seedResult {
+	start := time.Now()
+	w, err := network.New(p)
+	if err != nil {
+		panic(err)
+	}
+	tr := lineage.NewTracker(8)
+	tr.SetBathNeutral(true)
+	lit := lineage.NewTracker(8)
+	per := int(math.Round(1 / p.Dt))
+	r := seedResult{Seed: p.Seed, EverTime: -1, MinShareG2: math.NaN(), Events: map[string]int{}}
+	var snap network.Snapshot
+	for s := 0; s <= int(T); s++ {
+		if s > 0 {
+			w.Advance(per)
+		}
+		w.Fill(&snap)
+		// Families of the gels before this observation, for classifying mergers.
+		before := map[int]int{}
+		for _, g := range tr.Gels() {
+			before[g.ID] = g.Family
+		}
+		events := tr.Observe(snap)
+		lit.Observe(snap)
+		for _, e := range events {
+			r.Events[e.Kind]++
+			if e.Kind != lineage.Merge {
+				continue
+			}
+			var fam [4]int
+			bath := 0
+			for _, part := range e.Before {
+				f := before[part.ID]
+				fam[f]++
+				if f == lineage.FamilyNew {
+					bath += part.Blobs
+				}
+			}
+			switch {
+			case fam[lineage.FamilyMixed] > 0 || (fam[0] > 0 && fam[1] > 0):
+				r.ABMerges++
+				if traceEvery > 0 && r.ABMerges <= 5 {
+					fmt.Printf("    t=%.0f AB/mixed merger:", snap.Time)
+					for _, part := range e.Before {
+						fmt.Printf(" [id %d fam %d n %d founder %v]", part.ID, before[part.ID], part.Blobs, part.Founder)
+					}
+					fmt.Println()
+				}
+			case fam[lineage.FamilyNew] > 0 && fam[0]+fam[1] > 0:
+				r.BathMerges++
+				r.BathMerged += bath
+			}
+		}
+		if traceEvery > 0 && s%traceEvery == 0 {
+			var fam, nb, fb [4]int
+			in := 0
+			for _, g := range tr.Gels() {
+				fam[g.Family]++
+				fb[g.Family] += g.Founder[0] + g.Founder[1]
+				nb[g.Family] += len(g.Blobs)
+				in += len(g.Blobs)
+			}
+			free := 0
+			for _, b := range snap.Blobs {
+				if b.Bonds == 0 {
+					free++
+				}
+			}
+			fmt.Printf("  seed %d t=%4.0f gels=%3d fam=%v blobs=%v founder=%v inGel=%4d free=%4d split=%d merge=%d (bath %d, AB %d) assem=%d diss=%d\n",
+				p.Seed, snap.Time, len(tr.Gels()), fam, nb, fb, in, free, r.Events["split"], r.Events["merge"], r.BathMerges, r.ABMerges, r.Events["assembly"], r.Events["dissolution"])
+		}
+		if r.EverTime < 0 {
+			for _, g := range tr.Gels() {
+				if analysis.Eligible(g) {
+					r.EverTime = snap.Time
+					break
+				}
+			}
+		}
+	}
+	gels := tr.Gels()
+	inGel := 0
+	for _, g := range gels {
+		r.Sizes = append(r.Sizes, len(g.Blobs))
+		r.Families[g.Family]++
+		inGel += len(g.Blobs)
+		if !isAB(g.Family) {
+			continue
+		}
+		f := g.Founder[0] + g.Founder[1]
+		r.ABNonFounder += len(g.Blobs) - f
+		r.MaxGenAB = max(r.MaxGenAB, g.Generation)
+		if g.Generation >= 2 {
+			share := float64(f) / float64(len(g.Blobs))
+			if math.IsNaN(r.MinShareG2) || share < r.MinShareG2 {
+				r.MinShareG2 = share
+			}
+		}
+		if g.Family == lineage.FamilyA {
+			r.AliveA++
+		} else {
+			r.AliveB++
+		}
+		if analysis.Eligible(g) {
+			r.Eligible = true
+			if g.Family == lineage.FamilyA {
+				r.EligA++
+			} else {
+				r.EligB++
+			}
+		}
+	}
+	r.BothAlive = r.AliveA > 0 && r.AliveB > 0
+	var la, lb bool
+	for _, g := range lit.Gels() {
+		la = la || g.Family == lineage.FamilyA
+		lb = lb || g.Family == lineage.FamilyB
+		r.LitEligible = r.LitEligible || analysis.Eligible(g)
+	}
+	r.LitBothAlive = la && lb
+	sort.Ints(r.Sizes)
+	r.Gels = len(gels)
+	if r.Gels > 0 {
+		r.MedianSize = median(r.Sizes)
+		r.Largest = r.Sizes[len(r.Sizes)-1]
+	}
+	bound := 0
+	for _, b := range snap.Blobs {
+		if b.Bonds > 0 {
+			bound++
+		}
+	}
+	r.Bound = float64(bound) / float64(len(snap.Blobs))
+	r.InGels = float64(inGel) / float64(len(snap.Blobs))
+	r.BondsFormed, r.BondsRupt = snap.Counters.BondsFormed, snap.Counters.BondsRuptured
+	r.Wall = time.Since(start).Seconds()
+	return r
+}
+
+func median(s []int) float64 {
+	n := len(s)
+	if n == 0 {
+		return math.NaN()
+	}
+	if n%2 == 1 {
+		return float64(s[n/2])
+	}
+	return 0.5 * float64(s[n/2-1]+s[n/2])
+}
+
+func main() {
+	set := flag.String("set", "", "comma-separated Field=value overrides of DefaultParams")
+	T := flag.Float64("T", 600, "simulated seconds")
+	label := flag.String("label", "", "label for the log")
+	logPath := flag.String("log", "", "append a JSON line here")
+	seedList := flag.String("seeds", "101:108", "tuning seeds, a:b or a list joined by +")
+	shift := flag.Float64("shift", 0, "DIAGNOSTIC: move founders apart in y by 2*shift (not the protocol placement)")
+	trace := flag.Int("trace", 0, "print a trace line every this many seconds")
+	flag.Parse()
+	if flag.NArg() > 0 {
+		fmt.Fprintln(os.Stderr, "unexpected arguments:", flag.Args())
+		os.Exit(2)
+	}
+	traceEvery = *trace
+	if *shift != 0 {
+		fmt.Fprintln(os.Stderr, "-shift needs the removed diagnostic helper")
+		os.Exit(2)
+	}
+
+	p := network.DefaultParams()
+	p.Feedback = 0
+	if *set != "" {
+		for _, kv := range strings.Split(*set, ",") {
+			if err := setField(&p, kv); err != nil {
+				fmt.Fprintln(os.Stderr, err)
+				os.Exit(2)
+			}
+		}
+	}
+	if p.Feedback != 0 {
+		fmt.Fprintln(os.Stderr, "tuning uses passive recruitment only")
+		os.Exit(2)
+	}
+	var seeds []uint64
+	if a, b, ok := strings.Cut(*seedList, ":"); ok {
+		lo, _ := strconv.ParseUint(a, 10, 64)
+		hi, _ := strconv.ParseUint(b, 10, 64)
+		for s := lo; s <= hi; s++ {
+			seeds = append(seeds, s)
+		}
+	} else {
+		for _, s := range strings.Split(*seedList, "+") {
+			v, _ := strconv.ParseUint(strings.TrimSpace(s), 10, 64)
+			seeds = append(seeds, v)
+		}
+	}
+	for _, s := range seeds {
+		if s <= 32 {
+			fmt.Fprintln(os.Stderr, "seeds 1-32 are reserved; refusing", s)
+			os.Exit(2)
+		}
+	}
+	if _, err := network.New(p); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(2)
+	}
+
+	start := time.Now()
+	res := make([]seedResult, len(seeds))
+	var wg sync.WaitGroup
+	for i, s := range seeds {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			q := p
+			q.Seed = s
+			res[i] = run(q, *T)
+		}()
+	}
+	wg.Wait()
+	rec := record{Label: *label, Params: p, T: *T, Seeds: res, Wall: time.Since(start).Seconds()}
+
+	elig, both, all := 0, 0, []int{}
+	fmt.Printf("== %s  Dt=%g T=%g wall=%.0fs\n", *label, p.Dt, *T, rec.Wall)
+	fmt.Println("seed elig(eA,eB) both(A,B) lit:both,elig ever  gen minF  gels med  max  bound inGel fam[A B N M]  split merge bathM abM bathBlobs/nonF  assem diss wall")
+	for _, r := range res {
+		if r.Eligible {
+			elig++
+		}
+		if r.BothAlive {
+			both++
+		}
+		all = append(all, r.Sizes...)
+		fmt.Printf("%4d %5v(%d,%d) %5v(%d,%d) %5v,%-5v %4.0f %3d %5.3f %4d %5.1f %4d %5.2f %5.2f %v %5d %5d %5d %3d %5d/%-5d %5d %4d %4.0f\n",
+			r.Seed, r.Eligible, r.EligA, r.EligB, r.BothAlive, r.AliveA, r.AliveB, r.LitBothAlive, r.LitEligible, r.EverTime,
+			r.MaxGenAB, r.MinShareG2, r.Gels, r.MedianSize, r.Largest, r.Bound, r.InGels, r.Families,
+			r.Events["split"], r.Events["merge"], r.BathMerges, r.ABMerges, r.BathMerged, r.ABNonFounder, r.Events["assembly"], r.Events["dissolution"], r.Wall)
+	}
+	sort.Ints(all)
+	medians := []int{}
+	for _, r := range res {
+		medians = append(medians, int(math.Round(r.MedianSize)))
+	}
+	sort.Ints(medians)
+	fmt.Printf("eligible %d/%d, both families alive %d/%d, pooled median gel size %.1f over %d gels, median of run medians %.1f\n",
+		elig, len(res), both, len(res), median(all), len(all), median(medians))
+	var gelsSum, genMax, abm, bm, spl, asm int
+	minF := math.NaN()
+	for _, r := range res {
+		gelsSum += r.Gels
+		genMax = max(genMax, r.MaxGenAB)
+		abm += r.ABMerges
+		bm += r.BathMerges
+		spl += r.Events["split"]
+		asm += r.Events["assembly"]
+		if !math.IsNaN(r.MinShareG2) && (math.IsNaN(minF) || r.MinShareG2 < minF) {
+			minF = r.MinShareG2
+		}
+	}
+	fmt.Printf("SUMMARY %s | elig %d both %d of %d | median %.1f gels/run %.1f | maxGenAB %d minF %.3f | splits %d assem %d bathM %d abM %d | Dt %g wall %.0f\n",
+		*label, elig, both, len(res), median(all), float64(gelsSum)/float64(len(res)), genMax, minF, spl, asm, bm, abm, p.Dt, rec.Wall)
+	if *logPath != "" {
+		f, err := os.OpenFile(*logPath, os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0o644)
+		if err == nil {
+			b, _ := json.Marshal(rec)
+			f.Write(append(b, '\n'))
+			f.Close()
+		}
+	}
+}

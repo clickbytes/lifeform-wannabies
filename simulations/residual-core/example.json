@@ -11,7 +11,6 @@
   },
   "target": {
     "from": "residual-core.excess", "unit": "nN", "at_least": 1,
-    "question": "Does adhesion exceed the old-core and background bound by at least 1 nN?",
-    "question_pl": "Czy siła przyczepności przewyższa wkład starego rdzenia i otoczenia o co najmniej 1 nN?"
+    "question": "Does adhesion exceed the old-core and background bound by at least 1 nN?"
   }
 }

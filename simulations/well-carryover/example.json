@@ -14,7 +14,6 @@
   },
   "target": {
     "from": "well-carryover.above_p95", "unit": "A400", "at_least": 0,
-    "question": "Does the observed PM-adjusted gain reach the 95th percentile of this passive-transfer null?",
-    "question_pl": "Czy po uwzględnieniu odczytu sprzed zasilenia zysk z informacji o wcześniejszym dawcy w G5–G7 sięga progu biernego transferu? Wynik podaje różnicę względem 95. percentyla modelu."
+    "question": "After adjusting for the pre-feed reading, does the gain from knowing the earlier donor in G5–G7 reach the 95th percentile of this passive-transfer null? The result is the difference from that percentile."
   }
 }

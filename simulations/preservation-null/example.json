@@ -12,7 +12,6 @@
   },
   "target": {
     "from": "preservation-null.false_positive", "unit": "1", "at_most": 0.05,
-    "question": "Is the false-call probability per intersected mineral inclusion at most 5%?",
-    "question_pl": "Czy prawdopodobieństwo błędnego rozpoznania przeciętej struktury mineralnej wynosi najwyżej 5%?"
+    "question": "Is the false-call probability per intersected mineral inclusion at most 5%?"
   }
 }

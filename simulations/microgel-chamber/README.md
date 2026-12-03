@@ -18,6 +18,61 @@ python simulations/microgel-chamber/accuracy.py --check
 
 For the common-bath run that cleared the target, choose seed 2 and strong feedback in constant water. The founders sampled 0.500 and 0.250. With the same controls, seed 7 sampled 0.375 for both founders and has no initial contrast to follow. After a run, the local address contains the input settings.
 
+## Run the native chamber
+
+A Go port runs the same model in a desktop window. It needs Go 1.27 or later and no C compiler on Windows. The first build downloads Ebitengine 2.10.6 and debugui 0.3.1, which are pinned in `go.mod`. From this folder:
+
+```sh
+go build -o chamber.exe ./native/cmd/chamber
+./chamber.exe
+```
+
+If Go reports `error obtaining VCS status`, add `-buildvcs=false` to the build command. The export then omits the repository revision.
+
+The window shows the particle field, the camera detections, the packing plot, the endpoint readouts and the old-core audit with the labels of the browser view. **Run experiment** computes all 160 steps. Space plays and pauses, the arrow keys step, and a click on a gel shows its ancestry. **Export run** writes the same JSON layout as the browser view, with an added `implementation` entry.
+
+Tick **Live changes** to advance the run with playback and move bridging ions, shear, polymer exchange or the replacement rule while it runs. A change applies from the next step and is saved in the export as a `schedule`. A run with a schedule is exploratory. The Python model takes one set of conditions for a whole run, so the sweep and the accuracy report cannot reproduce it. `chamber-run run --schedule FILE` replays it in Go.
+
+`./chamber.exe --help` lists the flags. Every model and camera input has one. `--screenshot FILE.png --step N` renders the window once and exits, and `--fixture PATH` opens a recorded run.
+
+### Is the port the same model?
+
+`model.py` and `observation.py` remain the reference for every saved result. The port is checked against them:
+
+```sh
+python simulations/microgel-chamber/parity.py --check
+go run ./native/cmd/chamber-run sweep --check
+go test ./...
+```
+
+Run the first command from the repository root and the other two from this folder. The comparison covers 1,592 runs: five water profiles, both founder preparations, four feedback strengths and seeds 1–32, the four recruitment exponents, the limits of each input and the camera settings of the accuracy report. Particle IDs, families, events, eligibility counts, founder packing and camera detections must match exactly. Floating-point values must agree within 1e-9. On Windows with Python 3.14.7 and Go 1.27.0, no run differed in a discrete value and the largest floating-point difference was 2.84e-14. A further 49 invalid requests (out of range, wrong type, wrong case or a repeated key) were rejected by both programs. The native sweep reproduces [sweep.tsv](sweep.tsv) byte for byte.
+
+The two programs are not identical in the last binary digit. Go and the C library behind Python compute sine, cosine and powers with different routines. The port reproduces Python's random number generator, its compensated summation and its exact means, so the same seed gives the same sequence of events.
+
+`native/testdata` holds five recorded Python runs for the Go tests. After a change to `model.py`, `observation.py`, `chen-size.tsv` or `accuracy.json`, regenerate them with `python simulations/microgel-chamber/parity.py --write-golden` and rerun both checks. A test in `tests/test_chamber_native.py` fails while the fixtures are stale.
+
+## Run the gel network
+
+The chamber above describes a gel by one packing value. A second model, written in Go only, gives a gel an interior: each gel is a bonded network of polymer blobs that move by Brownian motion in a shear flow, form bonds at a rate set by bridging ions and break them under tension. A gel is a connected group of at least eight blobs. Splits, mergers and the share of founder material in each fragment follow from the dynamics. The [protocol](../../iterations/plan-gel-network.md) states the model, the tuning rules and the frozen inputs, and the [result](../../iterations/gel-network/result.md) reports the one comparison run with them.
+
+```sh
+go build -o network.exe ./native/cmd/network
+./network.exe
+```
+
+The window draws every gel as a soft outline around its mesh of bonds, in the colour of its family. The colour of a blob shows its origin (founder A, founder B or bath polymer), its packing state, the time since it joined a gel, or its family. Bridging ions, shear rate and the recruitment rule change while the model runs. Founder preparation, seed, blob count and the assumed rates apply at the next restart. A click on a gel shows its ancestry and composition. `--seconds 120` computes two simulated minutes before the window opens, `--svg FILE.svg` writes the field as a vector drawing, and `./network.exe --help` lists every flag.
+
+Water temperature and viscosity are measured values and set the drag and Brownian motion of a blob. Blob size and number, bond rates and forces, the capture range, the valence and the recruitment rule are assumptions. Simulated seconds are therefore not durations in natural water, and a blob is a parcel of polymer, not a molecule.
+
+The model has no Python reference. It is checked against physical laws instead: free diffusion against the Stokes–Einstein value, the thermal spread of a bonded pair, exact advection in shear, bond lifetimes under fixed tension, and unchanged results when the time step is halved.
+
+```sh
+go test ./native/network/... ./native/cmd/network-run/ ./native/netui/...
+go run ./native/cmd/network-run run --seed 900 --seconds 60
+```
+
+The engine tests take about two minutes, or half a minute with `-short`. `network-run ensemble` runs many seeds in parallel and writes the tables behind the result. The exact commands are in the result file.
+
 ## Which processes have an observational basis?
 
 | Material studied | Observation used here | What is an assumption in the chamber? |

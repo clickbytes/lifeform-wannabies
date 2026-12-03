@@ -1,3 +1,6 @@
 /life.html
 /build/
 __pycache__/
+*.exe
+microgel-chamber-seed-*.json
+camera-detections.json

@@ -17,7 +17,6 @@
   },
   "target": {
     "from": "tracking-recovery.recovered", "unit": "1", "at_least": 0.5,
-    "question": "Can at least half the eligible events be followed and correctly identified?",
-    "question_pl": "Czy można prześledzić i poprawnie rozpoznać co najmniej połowę zdarzeń?"
+    "question": "Can at least half the eligible events be followed and correctly identified?"
   }
 }
