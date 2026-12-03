@@ -76,6 +76,26 @@ Not found, and reported as not found by these searches only: a numeric upper bou
 
 The ratings rest on search results and abstracts. Each of the findings above names work that has not been read here in full, and none is a source record. Reading the works behind the two lowered ratings is the first thing a later session should do before either question is reworded.
 
+## Extension to cards and owner items, 3 December 2026
+
+The owner decided (W-07) that cards and the items of [WAITING.md](../WAITING.md) carry the same three axes. The anchors below were written and committed before any card or item was rated. The letters keep their meaning: F is how firmly the thing stands, D is whether what it names could settle it, L is what settling it would change. No search is needed for these ratings; each is read from what the card or the row already records, and a rating that cannot be read from there is a fault in the card or the row.
+
+| Axis, for a card | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **Foundation** | The observation cannot be reproduced from anything kept here. | The observation rests on a secondary reading or on material with no checksum. | The observation is on pinned material, and one history has no model that runs on the card's own data. | The observation is on pinned material and both histories name a model that runs. |
+| **Decidability**, of the deciding record | No record is known that could separate the histories. | The separating measurement is defined, and nobody is known to have made it. | It was made and is not public: a request is needed. | It is public. |
+| **Leverage** | Changes nothing the manuscript claims. | Calibrates an instrument or a null. | Gates a central claim in one system. | Decides a central claim in one system. |
+
+A card's decidability is rated as it stands after its result: a card closed as `no_record` because the deciding material is held by its authors is a 2, and one whose deciding measurement nobody is known to have made is a 1.
+
+| Axis, for an owner item | 0 | 1 | 2 | 3 |
+| --- | --- | --- | --- | --- |
+| **Foundation**, of the ask | It contradicts a rule of this repository. | It is speculative: nothing invites it. | It is reasonable and uninvited. | It is invited by a public statement of the party asked, or lies wholly within the owner's own repository. |
+| **Decidability**, of a yes | A yes settles nothing. | A yes only opens further work. | A yes settles the matter if another party holds the material and agrees. | The owner's answer settles it by itself. |
+| **Leverage** | Housekeeping. | It changes how work is done or ordered. | It would close a card or move a question's evidence. | It bears on one of the four central claims. |
+
+Where the rating lives: in a card's front matter as `rating`, with the three integers, a one-sentence `basis` and a `date`, required by the schema; in WAITING.md as a `Rating` column written `F3 D2 L2`, whose basis is the row's own "Why it matters". The README's open threads show the stamp and order each group by decidability and then leverage.
+
 ## What the rating cannot say
 
 That a question is important in any sense beyond this manuscript's argument, or that a high decidability means the answer will be favourable. And it is one reviewer's reading of search results on one day.
