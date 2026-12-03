@@ -35,6 +35,12 @@ deciding_record:  # Either state: available (set reference) or state: missing (s
 prediction:  # Required always. Written before the deciding record is read.
   text: Replace with what each history predicts the deciding record will show.  # The commitment.
   date: '2000-01-01'  # Date the prediction was registered; not later than the card date.
+rating:  # Required. Anchors in iterations/plan-question-ratings.md; re-rate with a new date when the result arrives.
+  foundation: 0  # 0 to 3: how firmly the observation and its two histories stand.
+  decidability: 0  # 0 to 3: whether the deciding record exists and is public.
+  leverage: 0  # 0 to 3: what settling the card would change.
+  basis: Replace with one sentence that gives the reason for the three numbers.
+  date: '2000-01-01'  # Date of the rating.
 # result:  # Add when status becomes complete; it must be absent while the card is open.
 #   outcome: no_record  # distinguishes, does_not_distinguish or no_record.
 #   text: Replace with what the deciding record showed against the prediction.  # The outcome in words.

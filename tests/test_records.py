@@ -156,7 +156,13 @@ class OverlookedCards(unittest.TestCase):
         def late_prediction(v): v["prediction"]["date"] = "2000-01-02"
         def same_name(v): v["histories"][1]["name"] = v["histories"][0]["name"]
         def bad_level(v): v["observation"]["reading_level"] = "skimmed"
+        def no_rating(v): del v["rating"]
+        def rating_out_of_range(v): v["rating"]["decidability"] = 4
+        def rating_without_basis(v): del v["rating"]["basis"]
         cases = [
+            (no_rating, "'rating' is a required property"),
+            (rating_out_of_range, "rating.decidability: 4 is greater than the maximum of 3"),
+            (rating_without_basis, "rating: 'basis' is a required property"),
             (drop_prediction, "'prediction' is a required property"),
             (drop_date, "prediction: 'date' is a required property"),
             (one_history, "histories: .* is too short"),

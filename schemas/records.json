@@ -1586,6 +1586,40 @@
             "text"
           ],
           "additionalProperties": false
+        },
+        "rating": {
+          "type": "object",
+          "properties": {
+            "foundation": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "decidability": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "leverage": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "basis": {
+              "$ref": "#/$defs/text"
+            },
+            "date": {
+              "$ref": "#/$defs/date"
+            }
+          },
+          "required": [
+            "foundation",
+            "decidability",
+            "leverage",
+            "basis",
+            "date"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -1601,7 +1635,8 @@
         "observer",
         "earliest_divergence",
         "deciding_record",
-        "prediction"
+        "prediction",
+        "rating"
       ],
       "additionalProperties": false,
       "allOf": [

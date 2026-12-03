@@ -91,6 +91,32 @@ class SimulationRunnerTests(unittest.TestCase):
             self.assertEqual(set(item["implemented"]), self.available.intersection(item["models"]))
         self.assertEqual(report["assessment"], expected_assessment)
 
+    def test_register_rejects_a_question_without_a_usable_rating(self):
+        base = json.loads((ROOT / "questions.json").read_bytes())
+        faults = [
+            (lambda r: r.pop("rating"), "missing rating"),
+            (lambda r: r["rating"].update(decidability=4), "decidability must be an integer from 0 to 3"),
+            (lambda r: r["rating"].update(leverage=True), "leverage must be an integer"),
+            (lambda r: r["rating"].update(answered_elsewhere="maybe"), "answered_elsewhere"),
+            (lambda r: r["rating"].update(basis=" "), "rating missing basis"),
+            (lambda r: r["rating"].update(date="3 December"), "YYYY-MM-DD"),
+            (lambda r: r["rating"].update(sources=[], queries=[]), "a source or a recorded query"),
+        ]
+        for change, message in faults:
+            with self.subTest(message=message), tempfile.TemporaryDirectory() as folder:
+                records = copy.deepcopy(base)
+                root = Path(folder) / "simulations"
+                root.mkdir()
+                (root.parent / "source.md").touch()
+                for entry in records["questions"]:
+                    entry["source"] = "source.md"
+                    entry["models"] = []
+                records["assessment"]["source"] = "source.md"
+                change(records["questions"][0])
+                (root / "questions.json").write_text(json.dumps(records), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, message):
+                    load_coverage(root)
+
     def test_report_names_the_model_threshold_and_field_gap(self):
         args = [sys.executable, str(ROOT / "run.py")]
         output = subprocess.check_output(args).decode("utf-8")
