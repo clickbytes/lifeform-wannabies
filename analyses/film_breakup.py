@@ -299,6 +299,9 @@ def main():
     parser.add_argument("--ffmpeg", default="ffmpeg")
     parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
+    # Python on Windows would write CRLF, and the saved output is committed with LF, so the
+    # same command would give a different SHA-256 on each platform. Write LF everywhere.
+    sys.stdout.reconfigure(newline="\n")
 
     section = decode(args.movie, args.ffmpeg)
     panels = panel_columns(section)

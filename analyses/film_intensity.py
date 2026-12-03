@@ -269,6 +269,9 @@ def main():
     parser.add_argument("--check", action="store_true",
                         help="run the synthetic conservation check alone and exit")
     args = parser.parse_args()
+    # Python on Windows would write CRLF, and the saved output is committed with LF, so the
+    # same command would give a different SHA-256 on each platform. Write LF everywhere.
+    sys.stdout.reconfigure(newline="\n")
 
     if args.check:
         check = conservation_check()
