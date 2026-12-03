@@ -33,7 +33,7 @@
 
 Choose checks that exercise the files changed. The [README](README.md) lists the available reproduction commands and dependency versions. For Markdown handoffs, run `python tools/consistency.py`, which resolves the relative links, the heading anchors and the citation keys for you, and then verify task status against the linked artifacts by reading them. For Python changes, run the relevant reproduction and `python -m unittest discover -s tests -v`. Use `python tools/records.py` for record and card changes, `python tools/inventory.py --check` for migration maps, and `pandoc --defaults=pandoc.yaml life.md -o life.html` for manuscript changes. Each migration packet also has its own acceptance checks.
 
-At interruption, completion or a change of priority, update the affected entry in [TODO.md](TODO.md). Give the next agent enough to resume without the conversation:
+At interruption, completion or a change of priority, update the affected entry in [TODO.md](TODO.md). The README's “Open threads” section is generated from `WAITING.md`, the cards and the question register: after changing any of them run `python tools/threads.py`, and never edit that section by hand. Give the next agent enough to resume without the conversation:
 
 | Record | What to leave |
 | --- | --- |
