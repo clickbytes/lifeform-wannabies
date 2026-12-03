@@ -36,15 +36,22 @@ def first_sentence(text, limit=230):
 
 
 def waiting(root):
-    """Rows of the Open table of WAITING.md as (id, what is asked)."""
+    """Rows of the Open table of WAITING.md as (id, what is asked, rating), most decidable first."""
     lines = (root / "WAITING.md").read_text(encoding="utf-8").splitlines()
     rows, inside = [], False
-    for line in lines:
+    for number, line in enumerate(lines, 1):
         if line.startswith("## "):
             inside = line.strip() == "## Open"
         elif inside and (m := re.match(r"\|\s*(W-\d+)\s*\|\s*(.*?)\s*\|", line)):
-            rows.append((m[1], first_sentence(m[2])))
-    return rows
+            rating = line.rstrip().rstrip("|").rsplit("|", 1)[-1].strip()
+            if not RATING.fullmatch(rating):
+                raise SystemExit(f"WAITING.md:{number}: RATING: {m[1]} needs a last column like F3 D2 L1")
+            rows.append((m[1], first_sentence(m[2]), rating))
+    # Decidability, then leverage; the sort is stable, so ties keep the file's order.
+    return sorted(rows, key=lambda row: (-int(row[2][4]), -int(row[2][7])))
+
+
+RATING = re.compile(r"F[0-3] D[0-3] L[0-3]")
 
 
 def cards(root):
@@ -71,26 +78,30 @@ def stamp(rating):
 def render(root=ROOT):
     out = []
     owner = waiting(root)
+    out.append("Every entry carries a rating from 0 to 3 on three separate axes, fixed in "
+               "[the rating protocol](iterations/plan-question-ratings.md): F, how firmly it is founded; "
+               "D, whether what it names could settle it; L, what settling it would change. "
+               "Each group is ordered by D and then L, the order in which work can be started.\n")
     out.append("**Waiting on the owner** ([WAITING.md](WAITING.md)). Nothing here is done on anyone's behalf.\n")
-    out += [f"- {wid}: {text}" for wid, text in owner] or ["- None."]
+    out += [f"- {wid} ({rating}): {text}" for wid, text, rating in owner] or ["- None."]
 
     threads = []
-    for name, card in cards(root):
+    ordered = sorted(cards(root), key=lambda item: (-item[1]["rating"]["decidability"], -item[1]["rating"]["leverage"]))
+    for name, card in ordered:
         status = card["status"]
         outcome = (card.get("result") or {}).get("outcome")
+        mark = "F{foundation} D{decidability} L{leverage}".format(**card["rating"])
         if status != "complete":
-            threads.append(f"- [{card['id']}](cards/{name}), {card['title']}: {status.replace('_', ' ')}, no result yet.")
+            threads.append(f"- [{card['id']}](cards/{name}), {card['title']} ({mark}): {status.replace('_', ' ')}, no result yet.")
         elif outcome in UNRESOLVED:
             label = "no record" if outcome == "no_record" else "does not distinguish"
-            threads.append(f"- [{card['id']}](cards/{name}), {card['title']}: closed as {label}; "
+            threads.append(f"- [{card['id']}](cards/{name}), {card['title']} ({mark}): closed as {label}; "
                            "the card names the record that would settle it.")
     out.append("\n**Trails and incomplete investigations** ([cards](cards/README.md)): histories that left the same trace and were not separated.\n")
     out += threads or ["- None."]
 
-    out.append("\n**Research questions not yet answered** ([register](simulations/STATUS.md)), most decidable first. "
-               "Each is rated from 0 to 3 on three separate axes fixed in [the rating protocol](iterations/plan-question-ratings.md): "
-               "F, how well founded it is in published work; D, whether a measurement that exists or is public could decide it; "
-               "L, what an answer would change. The register gives the basis and sources of each rating.\n")
+    out.append("\n**Research questions not yet answered** ([register](simulations/STATUS.md)). "
+               "The register gives the basis and sources of each rating.\n")
     out += [f"- {q['id']} ({q['field']}; {stamp(q['rating'])}): {first_sentence(q['question'], 120)} "
             f"Next: {first_sentence(q['next'], 170)}" for q in questions(root)]
     return "\n".join(out) + "\n"

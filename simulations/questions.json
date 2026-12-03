@@ -182,11 +182,11 @@
   },
   {
     "id": "persistence",
-    "question": "Does one gel still adhere after the material that gave it adhesion is replaced?",
+    "question": "After a gel has exchanged its polymers with the surrounding water, does its adhesion still differ from that of a freshly assembled gel of the same composition?",
     "method": "Material turnover and a residual-core upper bound on adhesion",
     "models": ["residual-core"],
     "field": "open",
-    "known": "The reviewed natural-gel records lack a joined record of force, exchange and particle identity.",
+    "known": "The reviewed natural-gel records lack a joined record of force, exchange and particle identity. Three reviews read in full report no rate at which an assembled gel exchanges polymers with the dissolved pool, and one states that no direct measurement of stickiness exists for natural gels, so both halves of the comparison are unmeasured.",
     "next": "Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle.",
     "source": "TODO.md#5-find-a-natural-gel-with-measured-function-across-material-exchange",
     "rating": {
@@ -194,29 +194,28 @@
       "decidability": 1,
       "leverage": 3,
       "answered_elsewhere": "no",
-      "basis": "Its parts are established separately: marine gels assemble reversibly from dissolved polymers, and stickiness is measured in bulk and with magnetic tweezers. No work was found that asks whether one particle keeps its adhesion while its material is replaced, so these searches cannot tell a real gap from a question the field has no reason to ask.",
+      "basis": "Three reviews of marine gels read in full do not ask whether a property of one gel persists while its material is replaced. They report no rate of polymer exchange between an assembled gel and the dissolved pool, and one states that no direct measurement of stickiness exists for natural gels. The reworded question is a comparison with a fresh control, which is well posed; whether anyone outside this repository has reason to ask it is still not shown.",
       "sources": [
-        "https://ideas.repec.org/a/nat/nature/v391y1998i6667d10.1038_35345.html",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293255",
-        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00405",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3384133"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8482078",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00405/full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293255"
       ],
       "queries": [
         "marine microgel polymer exchange turnover single particle adhesion force atomic force microscopy transparent exopolymer particles stickiness",
         "hydrogel polymer exchange retains adhesion after network replaced isotope label single particle microgel turnover measured with adhesion"
       ],
-      "depth": "search results and abstracts; no full text read",
+      "depth": "three reviews read in full through a fetch agent, quotations in iterations/plan-question-ratings.md; everything else search results and abstracts",
       "date": "2026-12-03"
     }
   },
   {
     "id": "heredity",
     "question": "Do physically separate descendants rebuild a parent's distinctive property when they receive new material?",
-    "method": "Parent-specific trait transmission against dilution and common-environment nulls",
+    "method": "Parent-specific trait transmission against dilution, common-environment and producer-identity nulls",
     "models": ["descendant-trait", "microgel-chamber"],
     "field": "open",
     "known": "A filmed division and a genealogy of wells are available at different observational scales. Natural-gel studies lack measurements that link one particle to its parts and show whether the parts still rebuild its trait after a further division.",
-    "next": "Follow two families through two generations in shared water. On each identified fragment measure the old carrier, newly incorporated material and the property itself (for example adhesion force). Test how much of the signal a small surviving core could supply.",
+    "next": "Follow two families through two generations in shared water. On each identified fragment measure the old carrier, newly incorporated material and the property itself (for example adhesion force). Test how much of the signal a small surviving core could supply, and whether two families differ only because different organisms released their polymers.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
     "rating": {
       "foundation": 3,
@@ -267,11 +266,11 @@
   },
   {
     "id": "independence",
-    "question": "Could an existing organism or its products account for the object? Could a living cell have made the gel, and where did the material it formed from come from?",
+    "question": "Where the material of an object comes from existing organisms, could its capacity to transmit a trait still have arisen without descending from one?",
     "method": "Source attribution under competing provenance models",
     "models": ["source-attribution"],
     "field": "open",
-    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. The origin of an independent hereditary mechanism is unresolved.",
+    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. For marine gels the material itself is biological by the field's own account: three reviews read in full derive the gel-forming polymers from phytoplankton and microbial exudates, and none names an abiotic source. The origin of an independent hereditary mechanism is unresolved.",
     "next": "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
     "rating": {
@@ -279,11 +278,11 @@
       "decidability": 1,
       "leverage": 3,
       "answered_elsewhere": "partly",
-      "basis": "For marine gels half of the question is answered by the field itself: the gels assemble without cells, but from polymers that phytoplankton and bacteria release, so their building material is biogenic. What stays open is the other half, whether a capacity to transmit a trait could arise independently of existing organisms; the shadow-biosphere literature poses it, and no agreed test was found.",
+      "basis": "The material half is answered for marine gels: three reviews read in full state that the gel-forming polymers are biological products, and none names an abiotic source. The half that remains, whether a capacity to transmit a trait could arise independently of existing organisms, is posed by the shadow-biosphere literature, read only as search results, and no agreed test was found.",
       "sources": [
-        "https://ideas.repec.org/a/nat/nature/v391y1998i6667d10.1038_35345.html",
-        "https://wpd.ugr.es/~ireche/wp-content/uploads/Reche-et-al-2025-Biogeochemistry.pdf",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC8482078",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00405/full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293255",
         "https://www.mso.anu.edu.au/%7Echarley/papers/DaviesetalShadow.pdf",
         "https://researchportalplus.anu.edu.au/en/publications/finding-a-second-sample-of-life-on-earth/"
       ],
@@ -291,7 +290,7 @@
         "shadow biosphere second genesis contemporary abiogenesis would new life be consumed by existing organisms test proposals",
         "abiotic formation marine gels from dissolved organic matter spontaneous assembly biogenic source of polymers Verdugo provenance"
       ],
-      "depth": "search results and abstracts; no full text read",
+      "depth": "three reviews read in full through a fetch agent, quotations in iterations/plan-question-ratings.md; everything else search results and abstracts",
       "date": "2026-12-03"
     }
   },

@@ -96,6 +96,28 @@ A card's decidability is rated as it stands after its result: a card closed as `
 
 Where the rating lives: in a card's front matter as `rating`, with the three integers, a one-sentence `basis` and a `date`, required by the schema; in WAITING.md as a `Rating` column written `F3 D2 L2`, whose basis is the row's own "Why it matters". The README's open threads show the stamp and order each group by decidability and then leverage.
 
+### Ratings given under the extension
+
+Committed after the anchors, in a separate commit. Cards: OC-0001 F3 D2 L1, OC-0002 F3 D1 L1, OC-0003 F2 D1 L2, each with its basis in the card's front matter. Owner items: W-01 and W-02 F3 D2 L2, W-03 F3 D3 L0, W-04 F3 D3 L1, W-05 F3 D3 L2, W-06 F2 D2 L2. W-06 has the only foundation below 3 among the owner items: the two letters already drafted answer an invitation in each article's data statement, and no such statement has been read for the vesicle study.
+
+## Reading for the two lowered ratings, 3 December 2026
+
+The owner decided (W-08) that `independence` and `persistence` be reworded, after the works behind their ratings were read in full. Five were requested through a fetch agent, which returns its report and not the page; three loaded and were read whole except their reference lists, and two returned a browser check instead of the article. The quotations below are as the agent reported them, with the section it named.
+
+| Work | Read | On the source of gel-forming polymers | On exchange of a gel's material | On adhesion |
+| --- | --- | --- | --- | --- |
+| Hansell and Orellana 2021, *Gels* 7(3):128 | in full | "assemble spontaneously from marine dissolved biopolymers" (Introduction); "freshly produced, phytoplankton-derived DOM" (section 7). No abiotic source named. | "reversible volume phase transitions" (section 8), which concerns volume; the review itself asks "what are the kinetics of polymer assembly, in situ?" No exchange rate. | nothing |
+| Engel and colleagues 2020, *Frontiers in Marine Science* 7:405 | in full | "The origin of the polysaccharides contributing to TEP formation is biological production." (Introduction) No abiotic source named. | Fragmentation and dispersion are named as reducing gel size. No equilibrium and no turnover time. | Stickiness enters as a parameter of coagulation; it is not measured. |
+| Santschi and colleagues 2021, *Gels* 7(3):83 | in full | "Exopolymeric substances (EPS) from various marine microbes are one of the major sources for marine microgels." (Abstract) Terrestrial humic substances are named as components of natural organic matter, not as forming gels abiotically. | Dispersants can disperse existing microgels; cation exchange across a gel is described, polymer exchange is not. | The protein-to-carbohydrate ratio is "an indicator of attachment propensity"; section 1 states that "there is no available direct measurement for these properties for natural EPS gels." |
+| Bar-Zeev and colleagues 2012, *PNAS* (PMC3384133) | **not read**: the page returned a browser check | | | |
+| Chen and colleagues 2015, *PLoS ONE* (PMC4340923) | **not read**: the page returned a browser check | | | |
+
+One correction to the first pass: the third work was recorded there as a study of stickiness. It is a review of how marine gels interact with pollutants; it cites the magnetic-tweezers method and reports no measurement of its own.
+
+None of the three asks whether a property of one gel persists while its material is replaced, and none uses the words memory, template or inheritance of a gel.
+
+**What changed in the register.** `independence` now asks whether a capacity to transmit a trait could arise without descending from an organism where the material is already biological; its `known` field records the three reviews. Its rating is unchanged at foundation 2, now on a full reading for the material half. `persistence` now asks whether a gel that has exchanged its polymers still differs in adhesion from a freshly assembled gel of the same composition, which is a comparison with a control and is the test the manuscript already proposed. Its foundation stays at 1: the question is well posed as reworded, and the reading found that neither half of the comparison has been measured for a natural gel, and found nobody asking it. Both ratings carry a new depth statement. Chin and colleagues 1998 and the two unread works remain to be read; no source record under `sources/` was created from this reading.
+
 ## What the rating cannot say
 
 That a question is important in any sense beyond this manuscript's argument, or that a high decidability means the answer will be favourable. And it is one reviewer's reading of search results on one day.
