@@ -70,8 +70,34 @@ def panel_columns(section):
     return [(a, b) for a, b in panels if (brightest[a:b] >= 32).any()]
 
 
+def runs_of(mask):
+    """Every maximal true run of every row, in row-major order.
+
+    Returns the row, the first column and the column after the last of each run.
+    A column of background is inserted on both sides of every row before the rows
+    are laid end to end, so one difference over the whole panel finds all the
+    boundaries at once and no run can straddle two rows. This visits the runs
+    rather than all 960 columns of every row, and it does so in one pass per
+    panel instead of one per row: the runs, and their order, are unchanged.
+    """
+    rows, cols = mask.shape
+    padded = np.zeros((rows, cols + 2), dtype=np.int8)
+    padded[:, 1:cols + 1] = mask
+    edges = np.diff(padded.ravel())
+    stride = cols + 2
+    start = np.flatnonzero(edges == 1) + 1
+    end = np.flatnonzero(edges == -1) + 1
+    return start // stride, start % stride - 1, end % stride - 1
+
+
 def components(mask):
-    """Label 4-connected components by runs, then merge with union-find. Returns a label image."""
+    """Label 4-connected components by runs, then merge with union-find. Returns a label image.
+
+    Every row is read left to right and every run is given the smallest label it
+    touches in the row above, the others being merged into it. The order of those
+    operations fixes the numbering, so it is preserved exactly: the two saved
+    measurements in cards/OC-0002.md reproduce their recorded SHA-256.
+    """
     rows, cols = mask.shape
     parent = [0]
     labels = np.zeros(mask.shape, dtype=np.int32)
@@ -87,21 +113,19 @@ def components(mask):
         if ra != rb:
             parent[max(ra, rb)] = min(ra, rb)
 
+    run_row, run_start, run_end = runs_of(mask)
+    bounds = np.searchsorted(run_row, np.arange(rows + 1)).tolist()
+    run_start, run_end = run_start.tolist(), run_end.tolist()
+
     previous = []
     for y in range(rows):
-        row = mask[y]
         current = []
-        x = 0
-        while x < cols:
-            if not row[x]:
-                x += 1
-                continue
-            start = x
-            while x < cols and row[x]:
-                x += 1
-            touching = [labels[y - 1, i] for a, b, _ in previous if not (b <= start or a >= x)
-                        for i in range(max(a, start), min(b, x))]
-            touching = sorted({t for t in touching if t})
+        for k in range(bounds[y], bounds[y + 1]):
+            start, x = run_start[k], run_end[k]
+            # Every column of a run in the row above carries that run's own label,
+            # so the labels the run touches are the labels of the runs it overlaps.
+            touching = sorted({label for a, b, label in previous
+                               if not (b <= start or a >= x)})
             if touching:
                 label = touching[0]
                 for other in touching[1:]:

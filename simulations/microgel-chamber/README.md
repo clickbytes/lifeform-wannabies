@@ -73,6 +73,14 @@ go run ./native/cmd/network-run run --seed 900 --seconds 60
 
 The engine tests take about two minutes, or half a minute with `-short`. `network-run ensemble` runs many seeds in parallel and writes the tables behind the result. The exact commands are in the result file.
 
+### How much of the machine an ensemble takes
+
+`-workers` defaults to three quarters of the logical processors, which leaves part of the machine to its user. Measured on a 12th-generation Intel i5-12600K with six performance cores, four efficiency cores and sixteen threads, on 48 runs of 15 simulated seconds: 10 s on all 16 workers, 12 s on 12, and 17 s on 6. The default gives up about a fifth of the throughput, which is roughly what the four efficiency cores were contributing, and in exchange leaves them free. Pass `-workers 16` for the whole machine.
+
+Lowering the process priority instead is the obvious alternative and on this processor it is a trap. The scheduler reads a low priority as licence to move the work onto the efficiency cores, and the same 48 runs took 36 s with the machine otherwise idle, four times the wall clock. `-background` is therefore off by default; it is kept for a processor whose cores are all alike, where it costs nothing.
+
+Neither setting can change a result, and the measurements above confirm it rather than assume it: the runs are independent, each carries its own seed, and the tables are written in grid order whatever the scheduling. Every worker count and both priorities above wrote a byte-identical `summary.json`.
+
 ## Which processes have an observational basis?
 
 | Material studied | Observation used here | What is an assumption in the chamber? |
