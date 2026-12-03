@@ -120,9 +120,13 @@ The table gives the checksum for the downloaded Verdugo Fig. 6 image. For Bar-Ze
 
 Install the metadata reader dependencies with `python -m pip install -r requirements-build.txt` and run `python tools/records.py`. Use the [record templates](templates/) to create a record. The [M02 handoff](migration/handoffs/M02.md) describes the checks currently implemented.
 
-[Decision D-0002](decisions/D-0002.md) adds the overlooked-observation card, one file per card under [cards/](cards/), which names two histories that leave the same trace, the measurement that would separate them and whether the deciding record exists. [OC-0001](cards/OC-0001.md) is the first. The schedule arithmetic a card cites is in `tools/observer.py`; run `python tools/observer.py` for its three reference cases, and `python -m unittest tests.test_observer` to check them.
+[Decision D-0002](decisions/D-0002.md) adds the overlooked-observation card, one file per card under [cards/](cards/README.md), which names two histories that leave the same trace, the measurement that would separate them and whether the deciding record exists. [OC-0001](cards/OC-0001.md) is the first. The schedule arithmetic a card cites is in `tools/observer.py`; run `python tools/observer.py` for its three reference cases, and `python -m unittest tests.test_observer` to check them.
 
-[OC-0002](cards/OC-0002.md) scores the Song supplement. With NumPy and FFmpeg installed and the pinned MP4 downloaded, run `python analyses/film_breakup.py PATH/video_1.mp4 --ffmpeg PATH/ffmpeg --json`; the [saved output](analyses/film_breakup.json) is what the card reports. The film is not in the repository, so there is no unit test for this script.
+[OC-0002](cards/OC-0002.md) scores the Song supplement. With NumPy and FFmpeg installed and the pinned MP4 downloaded, run `python analyses/film_breakup.py PATH/video_1.mp4 --ffmpeg PATH/ffmpeg --json`; the [saved output](analyses/film_breakup.json) is what the card reports. The film is not in the repository, so there is no unit test for this script. The [second measurement](analyses/film_intensity.py), total brightness with no threshold, runs the same way and checks itself first with `python analyses/film_intensity.py --check`, which needs no film.
+
+### Versions used for the current checks
+
+Reproductions were last run on a Windows workstation with Pandoc 3.9, FFmpeg N-129461 (2 December 2026), and Python 3.14.7 in a virtual environment holding [requirements-build.txt](requirements-build.txt) (PyYAML and jsonschema), NumPy 2.5.5 and openpyxl. Pillow is needed by `analyses/boundary_controls.py`, `droplet_film.py`, `four_questions.py` and `soil_crust_registration.py`; nothing here needs SciPy or scikit-image. A Python missing `jsonschema`, NumPy or openpyxl loads fewer tests rather than failing, so check the reported count: the current suite is 64 tests.
 
 The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map](migration/coverage.json) and the separate [v0.6.1–v0.6.7 provenance map](migration/later-releases.json). Run `python tools/inventory.py --check` to verify both against the pinned Git history and local release tags.
 

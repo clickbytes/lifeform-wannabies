@@ -1,5 +1,6 @@
 import copy
 import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
@@ -90,6 +91,7 @@ class OverlookedCards(unittest.TestCase):
     def card(self):
         value = read_record(ROOT / "templates" / "overlooked.md")[0]
         value["id"] = "OC-0001"
+        value["observation"]["source_id"] = "SRC-crustwet"
         return value
 
     def write(self, directory, value, name="OC-0001.md"):
@@ -102,14 +104,37 @@ class OverlookedCards(unittest.TestCase):
     def test_valid_card_in_checkout(self):
         with tempfile.TemporaryDirectory() as tmp:
             (Path(tmp) / "cards").mkdir()
+            (Path(tmp) / "sources").mkdir()
+            shutil.copy(ROOT / "sources/crustwet.md", Path(tmp) / "sources")
             (Path(tmp) / "simulations/residual-core").mkdir(parents=True)
             (Path(tmp) / "simulations/onset-history").mkdir()
             self.write(Path(tmp) / "cards", self.card())
-            self.assertEqual(validate_checkout(Path(tmp))["overlooked"], 1)
+            counts = validate_checkout(Path(tmp))
+            self.assertEqual((counts["overlooked"], counts["source"]), (1, 1))
             self.assertEqual(read_record(Path(tmp) / "cards" / "OC-0001.md", root=Path(tmp))[0]["stage"],
                              "formation")
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(validate_checkout(Path(tmp))["overlooked"], 0)
+
+    def test_source_link(self):
+        value = self.card()
+        value["observation"]["source_id"] = "SRC-nothing"
+        with self.assertRaisesRegex(
+                RecordError, "observation.source_id: no source record sources/nothing.md"):
+            validate(value, "overlooked")
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "cards").mkdir()
+            (Path(tmp) / "simulations/residual-core").mkdir(parents=True)
+            (Path(tmp) / "simulations/onset-history").mkdir()
+            self.write(Path(tmp) / "cards", self.card())
+            with self.assertRaisesRegex(RecordError, "source_id: no source record sources/crustwet.md"):
+                validate_checkout(Path(tmp))
+        for name in ("crustwet", "songbreakup"):
+            with self.subTest(source=name):
+                record = read_record(ROOT / "sources" / f"{name}.md")[0]
+                self.assertEqual(record["id"], "SRC-" + name)
+                self.assertNotEqual(record["read_depth"], "full_text")
+        self.assertGreaterEqual(validate_checkout()["source"], 2)
 
     def test_available_and_complete_cards(self):
         value = self.card()

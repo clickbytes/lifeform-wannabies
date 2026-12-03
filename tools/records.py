@@ -65,7 +65,7 @@ def validator(kind):
     )
 
 
-def validate(value, kind, root=ROOT):
+def validate(value, kind, root=ROOT, links=True):
     json_types(value)
     if kind not in (*DIRECTORIES, *MANIFESTS):
         raise RecordError(f"kind: unknown record type {kind!r}")
@@ -87,6 +87,12 @@ def validate(value, kind, root=ROOT):
         # The schema cannot compare two dates or look at the filesystem.
         if value["prediction"]["date"] > value["date"]:
             raise RecordError("prediction.date: later than the card date")
+        source_id = value["observation"]["source_id"]
+        # A source record is filed under its bibliography key, as migration/id-map.json
+        # reserves the path, and its id is that key with SRC- in front.
+        stem = source_id[len("SRC-"):]
+        if links and not (root / "sources" / f"{stem}.md").is_file():
+            raise RecordError(f"observation.source_id: no source record sources/{stem}.md")
         names = set()
         for index, history in enumerate(value["histories"]):
             if history["name"] in names:
@@ -107,7 +113,9 @@ def read_record(path, kind=None, root=ROOT):
         value = yaml.load("".join(lines[1:end]), Loader=RecordLoader)
         if not isinstance(value, dict):
             raise RecordError("front matter: expected mapping")
-        validate(value, kind or value.get("kind"), root)
+        # A template carries a placeholder source id that has no record.
+        links = (root / "templates").resolve() not in path.resolve().parents
+        validate(value, kind or value.get("kind"), root, links)
         return value, "".join(lines[end + 1:])
     except (ValueError, yaml.YAMLError) as exc:
         raise RecordError(f"{path}: {exc}") from exc
@@ -116,7 +124,7 @@ def read_record(path, kind=None, root=ROOT):
 def validate_checkout(root=ROOT):
     counts = {}
     for kind, directory in DIRECTORIES.items():
-        paths = sorted((root / directory).glob("*.md"))
+        paths = sorted(p for p in (root / directory).glob("*.md") if p.name != "README.md")
         for path in paths:
             read_record(path, kind, root)
         counts[kind] = len(paths)
