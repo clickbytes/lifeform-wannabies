@@ -4,7 +4,7 @@
 
 The [research programme](RESEARCH_PROGRAM.md) defines how case records, source audits, open questions, and decisions will be added to this manuscript. It also explains the relationship to the broader [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) compendium. For citation metadata, see [CITATION.cff](CITATION.cff) and cite the version tag you read.
 
-To resume interrupted work, open the [current checkpoint and research queue](TODO.md). The [agent guide](AGENTS.md) explains how to verify a result and leave the next session a reproducible handoff.
+To resume interrupted work, open the [current checkpoint and research queue](TODO.md). The [agent guide](AGENTS.md) explains how to verify a result and leave the next session a reproducible handoff. What only the owner can decide or do, such as writing to a study's authors, is collected in [WAITING.md](WAITING.md).
 
 Models live under [simulations/](simulations/README.md). Run `python simulations/catalog.py` from the repository root to see which simulations are committed on each local or remote-tracking branch. You can inspect another branch while staying on `main`.
 
