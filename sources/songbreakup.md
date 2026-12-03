@@ -28,6 +28,12 @@ reading_log:
     extent: partial
     locator: "Supplementary video 1, diatom section, frames 163 to 703, decoded with analyses/film_breakup.py; saved output analyses/film_breakup.json"
     outcome: "Frame-level measurement of projected area across the first eligible transition in each of five panels. Four panels held an eligible transition. The area ratio fell below the event-free null in all four, so projected area does not separate a breakup from an apparent separation (card OC-0002). The rest of the film, including the polystyrene sequence, was not measured."
+  - date: "2026-12-03"
+    reader: "Claude session working in this repository"
+    component: data
+    extent: partial
+    locator: "BCO-DMO publication page https://www.bco-dmo.org/publication/917048, read after the card OC-0002 had closed; the affiliations on the Frontiers page of the article"
+    outcome: "The page lists two datasets as results of this article, BCO-DMO 917040 (Odontella aurita) and 924936 (Skeletonema grethae), licence CC-BY-4.0, principal investigator Matthew Rau, data manager Amber D. York. Their abstracts say they hold particle aggregate size, morphology and fragmentation statistics. Both pages read Data not available and not validated, and neither listed any file. Not read: the full dataset pages, their Methods and Data Processing sections, the project page 875305, and the article's data-availability statement verbatim, which the reader's tool returned only as a summary. Not examined: whether either dataset covers the five panels of the film, which are not stated to be from the same runs."
 linked_data: []
 identity_notes: "Song, Burd and Rau, Frontiers in Marine Science 10, 1224518 (2023), DOI 10.3389/fmars.2023.1224518. The film states its own rate as 1/15 x real speed; this is the only statement of experimental timing in the public material. The supplementary video is the film of card OC-0002; the card's reading level of full text refers to that film, not to the article."
 ---
