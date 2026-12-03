@@ -1,0 +1,226 @@
+{
+  "checksum": "61187555a5caea7bf3f46e7b59ab30182006c578c0833c87d5ff33b7b8c56033",
+  "section_frames": [
+    163,
+    703
+  ],
+  "resolution": [
+    960,
+    540
+  ],
+  "band_rows": [
+    80,
+    300
+  ],
+  "windows": {
+    "before": 20,
+    "after": 10
+  },
+  "null": {
+    "draws": 100,
+    "seed": 20261203,
+    "limit_percent": 10.0
+  },
+  "transitions_from": "film_breakup.json",
+  "conservation_check": {
+    "carried_brightness": 20000.0,
+    "pixels_before": 100,
+    "pixels_after": 250,
+    "area_threshold": 119.5,
+    "minimum_accepted_area": 50,
+    "total_excess_ratio": 0.998377,
+    "area_ratio": 0.0,
+    "clipped_total_excess_ratio": 0.996325,
+    "clipping_shifts_ratio_percent": -0.2055,
+    "tolerance": 0.02,
+    "passed": true
+  },
+  "panels": [
+    {
+      "panel": "a",
+      "columns": [
+        0,
+        246
+      ],
+      "threshold": 65.0,
+      "frames_with_one": 438,
+      "steady_runs": 3,
+      "transition": {
+        "excess_before": 570168.5,
+        "excess_after": 519753.5,
+        "ratio": 0.9116,
+        "null_draws": 100,
+        "null_5th": 0.9641,
+        "null_95th": 1.1,
+        "null_width_percent": 6.79,
+        "position": "below",
+        "frame_in_section": 491,
+        "frame_in_film": 654,
+        "background": {
+          "median_level_min": 0.0,
+          "median_level_max": 0.0,
+          "fraction_below_background_max": 0.0,
+          "mass_below_background_max": -0.0,
+          "mass_below_background_max_percent": -0.0
+        },
+        "clipped": {
+          "excess_before": 570168.5,
+          "excess_after": 519753.5,
+          "ratio": 0.9116,
+          "null_draws": 100,
+          "null_5th": 0.9641,
+          "null_95th": 1.1,
+          "null_width_percent": 6.79,
+          "position": "below"
+        },
+        "clipping_shifts_ratio_percent": 0.0,
+        "clipping_shifts_excess_before_percent": 0.0
+      }
+    },
+    {
+      "panel": "b",
+      "columns": [
+        246,
+        393
+      ],
+      "threshold": 116.0,
+      "frames_with_one": 274,
+      "steady_runs": 3,
+      "transition": {
+        "excess_before": 429959.5,
+        "excess_after": 421131.0,
+        "ratio": 0.9795,
+        "null_draws": 100,
+        "null_5th": 1.0136,
+        "null_95th": 1.0759,
+        "null_width_percent": 3.12,
+        "position": "below",
+        "frame_in_section": 91,
+        "frame_in_film": 254,
+        "background": {
+          "median_level_min": 0.0,
+          "median_level_max": 0.0,
+          "fraction_below_background_max": 0.0,
+          "mass_below_background_max": -0.0,
+          "mass_below_background_max_percent": -0.0
+        },
+        "clipped": {
+          "excess_before": 429959.5,
+          "excess_after": 421131.0,
+          "ratio": 0.9795,
+          "null_draws": 100,
+          "null_5th": 1.0136,
+          "null_95th": 1.0759,
+          "null_width_percent": 3.12,
+          "position": "below"
+        },
+        "clipping_shifts_ratio_percent": 0.0,
+        "clipping_shifts_excess_before_percent": 0.0
+      }
+    },
+    {
+      "panel": "c",
+      "columns": [
+        393,
+        567
+      ],
+      "threshold": 126.5,
+      "frames_with_one": 461,
+      "steady_runs": 1,
+      "transition": {
+        "excess_before": 778004.5,
+        "excess_after": 771630.5,
+        "ratio": 0.9918,
+        "null_draws": 100,
+        "null_5th": 0.9867,
+        "null_95th": 1.0026,
+        "null_width_percent": 0.79,
+        "position": "inside",
+        "frame_in_section": 451,
+        "frame_in_film": 614,
+        "background": {
+          "median_level_min": 0.0,
+          "median_level_max": 0.0,
+          "fraction_below_background_max": 0.0,
+          "mass_below_background_max": -0.0,
+          "mass_below_background_max_percent": -0.0
+        },
+        "clipped": {
+          "excess_before": 778004.5,
+          "excess_after": 771630.5,
+          "ratio": 0.9918,
+          "null_draws": 100,
+          "null_5th": 0.9867,
+          "null_95th": 1.0026,
+          "null_width_percent": 0.79,
+          "position": "inside"
+        },
+        "clipping_shifts_ratio_percent": 0.0,
+        "clipping_shifts_excess_before_percent": 0.0
+      }
+    },
+    {
+      "panel": "d",
+      "columns": [
+        567,
+        799
+      ],
+      "threshold": 80.0,
+      "frames_with_one": 464,
+      "steady_runs": 3,
+      "transition": null
+    },
+    {
+      "panel": "e",
+      "columns": [
+        799,
+        960
+      ],
+      "threshold": 127.0,
+      "frames_with_one": 414,
+      "steady_runs": 2,
+      "transition": {
+        "excess_before": 582381.0,
+        "excess_after": 585929.5,
+        "ratio": 1.0061,
+        "null_draws": 100,
+        "null_5th": 1.001,
+        "null_95th": 1.0524,
+        "null_width_percent": 2.57,
+        "position": "inside",
+        "frame_in_section": 200,
+        "frame_in_film": 363,
+        "background": {
+          "median_level_min": 0.0,
+          "median_level_max": 0.0,
+          "fraction_below_background_max": 0.0,
+          "mass_below_background_max": -0.0,
+          "mass_below_background_max_percent": -0.0
+        },
+        "clipped": {
+          "excess_before": 582381.0,
+          "excess_after": 585929.5,
+          "ratio": 1.0061,
+          "null_draws": 100,
+          "null_5th": 1.001,
+          "null_95th": 1.0524,
+          "null_width_percent": 2.57,
+          "position": "inside"
+        },
+        "clipping_shifts_ratio_percent": 0.0,
+        "clipping_shifts_excess_before_percent": 0.0
+      }
+    }
+  ],
+  "scored": "a",
+  "outcome": "does_not_distinguish",
+  "rule": 3,
+  "reason": "the measure is usable and the ratio lies below the null, so light is leaving the panel rather than merely dimming",
+  "directions": {
+    "a": "below",
+    "b": "below",
+    "c": "inside",
+    "d": null,
+    "e": "inside"
+  }
+}

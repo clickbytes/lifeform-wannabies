@@ -176,6 +176,10 @@
       "type": "string",
       "pattern": "^A-[0-9]{3}$"
     },
+    "overlookedId": {
+      "type": "string",
+      "pattern": "^OC-[0-9]{4}$"
+    },
     "datasetId": {
       "type": "string",
       "pattern": "^DATA-[0-9]{3}$"
@@ -1355,6 +1359,278 @@
         }
       ]
     },
+    "overlooked": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "type": "integer"
+        },
+        "kind": {
+          "const": "overlooked"
+        },
+        "id": {
+          "$ref": "#/$defs/overlookedId"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "stage": {
+          "enum": [
+            "formation",
+            "maintenance",
+            "heredity",
+            "lineage"
+          ]
+        },
+        "status": {
+          "enum": [
+            "prediction_registered",
+            "complete"
+          ]
+        },
+        "observation": {
+          "type": "object",
+          "properties": {
+            "statement": {
+              "$ref": "#/$defs/text"
+            },
+            "source_id": {
+              "$ref": "#/$defs/sourceId"
+            },
+            "locator": {
+              "$ref": "#/$defs/text"
+            },
+            "reading_level": {
+              "enum": [
+                "full_text",
+                "abstract",
+                "secondary"
+              ]
+            },
+            "found_in_source": {
+              "type": "boolean"
+            },
+            "reading_note": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "statement",
+            "source_id",
+            "locator",
+            "reading_level",
+            "found_in_source"
+          ],
+          "additionalProperties": false
+        },
+        "histories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "description": {
+                "$ref": "#/$defs/text"
+              },
+              "model": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "required": [
+              "name",
+              "description",
+              "model"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        },
+        "observer": {
+          "type": "object",
+          "properties": {
+            "moments": {
+              "$ref": "#/$defs/text"
+            },
+            "depths": {
+              "$ref": "#/$defs/text"
+            },
+            "fractions": {
+              "$ref": "#/$defs/text"
+            },
+            "channels": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "moments",
+            "depths",
+            "fractions",
+            "channels"
+          ],
+          "additionalProperties": false
+        },
+        "earliest_divergence": {
+          "$ref": "#/$defs/text"
+        },
+        "deciding_record": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "enum": [
+                "available",
+                "missing"
+              ]
+            },
+            "reference": {
+              "$ref": "#/$defs/text"
+            },
+            "missing": {
+              "$ref": "#/$defs/text"
+            },
+            "search_queries": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "state"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "available"
+                  }
+                },
+                "required": [
+                  "state"
+                ]
+              },
+              "then": {
+                "required": [
+                  "reference"
+                ],
+                "properties": {
+                  "missing": false,
+                  "search_queries": false
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "missing"
+                  }
+                },
+                "required": [
+                  "state"
+                ]
+              },
+              "then": {
+                "required": [
+                  "missing",
+                  "search_queries"
+                ],
+                "properties": {
+                  "reference": false
+                }
+              }
+            }
+          ]
+        },
+        "prediction": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/text"
+            },
+            "date": {
+              "$ref": "#/$defs/date"
+            }
+          },
+          "required": [
+            "text",
+            "date"
+          ],
+          "additionalProperties": false
+        },
+        "result": {
+          "type": "object",
+          "properties": {
+            "outcome": {
+              "enum": [
+                "distinguishes",
+                "does_not_distinguish",
+                "no_record"
+              ]
+            },
+            "text": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "outcome",
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "id",
+        "title",
+        "date",
+        "stage",
+        "status",
+        "observation",
+        "histories",
+        "observer",
+        "earliest_divergence",
+        "deciding_record",
+        "prediction"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "complete"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "result"
+            ]
+          },
+          "else": {
+            "properties": {
+              "result": {
+                "not": {}
+              }
+            }
+          }
+        }
+      ]
+    },
     "run": {
       "type": "object",
       "properties": {
@@ -2207,6 +2483,9 @@
     },
     {
       "$ref": "#/$defs/analysis"
+    },
+    {
+      "$ref": "#/$defs/overlooked"
     },
     {
       "$ref": "#/$defs/ledger"

@@ -12,6 +12,7 @@ import (
 	"sync"
 	"time"
 
+	"github.com/clickbytes/lifeform-wannabies/simulations/microgel-chamber/native/background"
 	"github.com/clickbytes/lifeform-wannabies/simulations/microgel-chamber/native/network"
 )
 
@@ -49,6 +50,26 @@ func (g grid) params() []network.Params {
 		}
 	}
 	return out
+}
+
+// defaultWorkers leaves part of the machine to its user.
+//
+// Three quarters of the logical processors, measured on a 12th-generation Intel
+// i5-12600K with six performance cores, four efficiency cores and sixteen
+// threads: 48 runs of 15 simulated seconds took 9 s on all 16, 11 s on 12, 12 s
+// on 10 and 17 s on 6. Twelve is 82 per cent of the throughput of sixteen, which
+// is what the four efficiency cores were contributing, and it leaves them for
+// everything else. Every one of those settings wrote a byte-identical
+// summary.json, as it must: the runs are independent and the tables are written
+// in grid order.
+//
+// Lowering the process priority instead is the obvious move and it is wrong
+// here. On that hybrid CPU the scheduler reads a low priority as licence to park
+// the work on the efficiency cores, and the same 48 runs took 36 s, four times
+// the wall clock, with the machine idle. -background is kept for a processor
+// whose cores are all alike, where it costs nothing, and is off by default.
+func defaultWorkers() int {
+	return max(1, runtime.NumCPU()*3/4)
 }
 
 // runGrid runs every cell with the given number of workers, one world to a
@@ -125,7 +146,8 @@ func ensembleCommand(args []string, stdout, stderr io.Writer, world factory) int
 	fs.IntVar(&pl.MinBlobs, "min-blobs", pl.MinBlobs, "smallest connected component that counts as a gel")
 	fs.BoolVar(&pl.BathNeutral, "bath-neutral", false, "a gel nucleated from the bath does not make a merger mixed (default: it does, as the protocol reads)")
 	out := fs.String("out", "", "`directory` for runs.tsv, splits.tsv, depth.tsv, sisters.tsv and summary.json (required)")
-	workers := fs.Int("workers", runtime.NumCPU(), "runs computed at the same time")
+	workers := fs.Int("workers", defaultWorkers(), "runs computed at the same time")
+	nice := fs.Bool("background", false, "lower the process priority; on a hybrid CPU this is a trap, see defaultWorkers")
 	force := fs.Bool("force", false, "write into a directory that is not empty")
 	bootSeed := fs.Uint64("bootstrap-seed", 1, "seed of the bootstrap resampling over seeds")
 	resamples := fs.Int("resamples", 10000, "bootstrap resamples for each interval")
@@ -155,6 +177,15 @@ func ensembleCommand(args []string, stdout, stderr io.Writer, world factory) int
 	}
 	if err := prepareDir(*out, *force); err != nil {
 		return fail(stderr, err)
+	}
+	// Scheduling only. The runs are independent and the tables are written in
+	// grid order, so this cannot reach a number; it is reported, not silent.
+	if *nice && background.Supported() {
+		if err := background.Lower(); err != nil {
+			fmt.Fprintf(stderr, "could not lower the process priority: %v\n", err)
+		} else if !*quiet {
+			fmt.Fprintln(stderr, "running at below-normal priority; pass -background=false to compete for the cores")
+		}
 	}
 
 	started := time.Now()

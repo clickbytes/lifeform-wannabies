@@ -10,3 +10,7 @@ simulations/microgel-chamber/accuracy.json text eol=lf
 simulations/microgel-chamber/sweep.tsv text eol=lf
 simulations/STATUS.md text eol=lf
 simulations/RESULTS.md text eol=lf
+
+# gofmt writes LF and reports a file with CRLF as unformatted, so a Go file checked out
+# on Windows with core.autocrlf would fail `gofmt -l` without any change to its content.
+*.go text eol=lf
