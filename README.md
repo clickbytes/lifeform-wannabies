@@ -33,6 +33,9 @@ What is unfinished, in one place: decisions only the owner can take, leads that 
 - W-04: Compact [TODO.md](TODO.md): move the closed entries to `iterations/` and leave two sentences each.
 - W-05: Decide whether, when and from which account to send W-01, W-02 and W-06.
 - W-06: Ask the authors of the vesicle-population study (Sokolskyi and Baum, Langmuir 2026) how the pre-feed reading was taken and whether repeated optical readings of the same well exist.
+- W-07: Decide whether cards and the items of this list should carry the same three-axis rating as the research questions.
+- W-08: Decide whether to reword the questions `independence` and `persistence` after their foundation ratings fell to 2 and 1.
+- W-09: Decide what microgels are for in this project: a test bed for the methods of persistence and heredity, or a candidate for independent origin.
 
 **Trails and incomplete investigations** ([cards](cards/README.md)): histories that left the same trace and were not separated.
 
