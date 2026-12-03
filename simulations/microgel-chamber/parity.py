@@ -393,12 +393,53 @@ def python_document(case):
     return document(case.changes, case.optics)
 
 
-def judge(report, case, answer):
-    """Compare one native answer with the Python reference for the same request."""
+def reference(case):
+    """The Python reference for one case, in a form that can cross a process boundary.
+
+    Returns ("doc", document) or ("error", message). A case that carries a raw query goes through
+    app.py's own server and is left to the calling process, so this returns None for it.
+    """
+    if case.raw is not None:
+        return None
+    try:
+        return "doc", document(case.changes, case.optics)
+    except ValueError as error:
+        return "error", str(error)
+
+
+def references(cases):
+    """reference(case) for every case, computed side by side.
+
+    The reference runs are independent: each call of the chamber builds its own generator from the
+    seed in its inputs and reads nothing another run wrote. They used to be computed one after
+    another in this process and took 53 of the 57 seconds of a full check, against 3 seconds for
+    all the native runs. Three quarters of the logical processors are used, for the reason given
+    in the README section on how much of the machine an ensemble takes. The answers are the same
+    documents, and the native command they are compared with is the independent witness of that.
+    """
+    import os
+    from concurrent.futures import ProcessPoolExecutor
+
+    workers = max(1, (os.cpu_count() or 1) * 3 // 4)
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(reference, cases, chunksize=8))
+
+
+def judge(report, case, answer, known=None):
+    """Compare one native answer with the Python reference for the same request.
+
+    known is the outcome of reference(case) when it was computed beforehand; without it the
+    reference is computed here.
+    """
     where = label(case)
     refused = isinstance(answer, dict) and answer.keys() == {"error"}
     try:
-        doc = python_document(case)
+        if known is None:
+            doc = python_document(case)
+        elif known[0] == "error":
+            raise ValueError(known[1])
+        else:
+            doc = known[1]
     except ValueError as error:
         if not case.invalid:
             raise
@@ -517,16 +558,18 @@ def check(quick):
                 stderr = (folder / f"{detail}.stderr.txt").read_text(encoding="utf-8", errors="replace")
                 sys.exit(f"parity.py: chamber-run batch --detail {detail} exited with {batch.returncode}\n{stderr}")
         clock.append(time.perf_counter())
+        # The quick matrix is about twenty runs, fewer than it costs to start the worker processes.
+        known = {detail: [None] * len(group) if quick else references(group) for detail, group in groups.items()}
         for detail, group in groups.items():
             with (folder / f"{detail}.answers.jsonl").open(encoding="utf-8") as answers:
-                for case, line in zip_longest(group, answers):
+                for index, (case, line) in enumerate(zip_longest(group, answers)):
                     if case is None:
                         report.note(f"{detail} batch", (), "more answers than requests")
                         break
                     if line is None:
                         report.note(label(case), (), "no answer")
                         continue
-                    judge(report, case, json.loads(line))
+                    judge(report, case, json.loads(line), known[detail][index])
         check_command_line(report, exe, folder)
         check_sweep(report, exe)
         clock.append(time.perf_counter())
@@ -571,7 +614,11 @@ def served(queries):
             pass
 
     with ThreadingHTTPServer(("127.0.0.1", 0), Quiet) as server:
-        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        # serve_forever looks for a shutdown request once per poll interval, and shutdown()
+        # waits for it to look. At the default half second, the self-test's 35 servers spent
+        # 18 of its 22 seconds waiting to be allowed to stop. The interval changes when the
+        # loop notices the request and nothing about what the server answers.
+        thread = threading.Thread(target=server.serve_forever, kwargs=dict(poll_interval=0.01), daemon=True)
         thread.start()
         try:
             for query in queries:

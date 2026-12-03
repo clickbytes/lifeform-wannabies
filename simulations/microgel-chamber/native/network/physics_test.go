@@ -74,6 +74,12 @@ func freeMSD(t *testing.T, dt, duration float64, seed uint64) (msdX, msdY float6
 	return msdX / float64(p.Blobs), msdY / float64(p.Blobs), p.Blobs
 }
 
+// slowTests: the seven statistical tests of this file that take more than two
+// seconds each call t.Parallel. Each builds its own worlds, a world owns its two
+// generators, and nothing here is package-level state, so running them side by
+// side cannot change what any of them measures. Sequentially they took 28 of
+// the 32 seconds of a -short run.
+
 // A free blob diffuses with <dx² + dy²> = 4 D t, D = kT / (6 pi eta r) for
 // the unbound (loose) radius.
 //
@@ -83,6 +89,7 @@ func freeMSD(t *testing.T, dt, duration float64, seed uint64) (msdX, msdY float6
 // The Euler step is exact for free diffusion, so there is no step-size bias.
 // Tolerance: 4 standard errors = 2%, and 2.8% (4 sqrt(2/N)) for one component.
 func TestFreeDiffusionMatchesStokesEinstein(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	const duration = 1.0
 	p := physicsParams()
 	want := 4 * diffusion(p, p.RadiusLoose) * duration
@@ -107,6 +114,7 @@ func TestFreeDiffusionMatchesStokesEinstein(t *testing.T) {
 // their ratio has relative standard error sqrt(2)/sqrt(N) = 0.71%.
 // Tolerance: 4 standard errors = 2.8%.
 func TestHalvingStepLeavesDiffusion(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	const duration = 1.0
 	p := physicsParams()
 	want := 4 * diffusion(p, p.RadiusLoose) * duration
@@ -133,6 +141,7 @@ func TestHalvingStepLeavesDiffusion(t *testing.T) {
 // the Euler scheme: 1/(1 - a/2) with a = Dt k (1/drag_T + 1/drag_L) = 0.0124,
 // that is +0.6%. Tolerance: 4 standard errors + bias = 3.2%.
 func TestBondedPairEquipartition(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	p := physicsParams()
 	p.Width, p.Height = 400, 200
 	const pairs = 4000
@@ -274,6 +283,7 @@ func TestReflectFoldsIntoField(t *testing.T) {
 // clamped or held blobs would pile them up in the outer tenths.
 // Tolerance on each outer tenth: 4 sqrt(0.1 * 0.9 / N) = 0.0085.
 func TestWallsReflectAndKeepDensityUniform(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	p := physicsParams()
 	p.Width, p.Height = 2000, 4
 	p.Blobs = 20000
@@ -360,6 +370,7 @@ func heldPairs(t *testing.T, p Params, pairs int, extension float64, tight bool)
 // mean of an exponential lifetime is 1/sqrt(20000) = 0.71%.
 // Tolerance: 4 standard errors = 2.8%.
 func TestBondLifetime(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	const pairs = 20000
 	tol := 4 / math.Sqrt(pairs)
 	cases := []struct {
@@ -408,6 +419,7 @@ func TestBondLifetime(t *testing.T) {
 // The expected shift from the step size itself is Dt k / 4 = 0.45%.
 // Tolerance: 4 standard errors = 4%.
 func TestHalvingStepLeavesBondLifetime(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	const pairs = 20000
 	p := physicsParams()
 	p.OffRate, p.Ions = 4, 1
@@ -442,6 +454,7 @@ func TestBellExponentCapped(t *testing.T) {
 // Pairs held just outside the gap never bond.
 // Tolerance: 4 standard errors of an exponential mean = 2.8% for 20000 pairs.
 func TestBondFormationRate(t *testing.T) {
+	t.Parallel() // its own worlds and generators; see the note on slowTests
 	const pairs = 20000
 	p := physicsParams()
 	p.Width, p.Height = 400, 200

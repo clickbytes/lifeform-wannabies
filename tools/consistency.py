@@ -8,6 +8,9 @@ Checks (error unless noted):
 * link-missing, link-absolute, link-ignored (note): relative links must point
   at an existing path. An absolute path is never portable. A missing target
   that git ignores (build output such as ``life.html``) is only a note.
+* link-case: the target exists only because this file system ignores case.
+  Windows and macOS resolve ``Cards/oc-0001.md``; GitHub and Linux do not, so
+  a link checked on a workstation can still be broken where it is read.
 * anchor-missing: a ``#fragment`` must match a heading of the target Markdown
   file. Documents here are read both on GitHub and through Pandoc
   (``pandoc.yaml`` says ``from: markdown``, not ``gfm``), and the two rules
@@ -39,6 +42,7 @@ import argparse
 import fnmatch
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -220,7 +224,12 @@ class Repo:
     def is_ignored(self, rel):
         if self.use_git:
             try:
-                return self.git("check-ignore", "-q", "--", rel).returncode == 0
+                # 0 means ignored and 1 means not. Anything else is git failing,
+                # for instance refusing a checkout it does not trust, and that
+                # is not an answer: fall back to reading .gitignore.
+                code = self.git("check-ignore", "-q", "--", rel).returncode
+                if code in (0, 1):
+                    return code == 0
             except OSError:
                 pass
         return ignored_by_patterns(rel, self.patterns)
@@ -254,6 +263,7 @@ class Checker:
         self.root = self.repo.root
         self.findings = []
         self.ids_cache = {}
+        self.listings = {}
         bib = self.root / "references.bib"
         self.bib_keys = set(BIB_KEY.findall(read(bib))) if bib.is_file() else None
 
@@ -306,6 +316,12 @@ class Checker:
                 if not target.exists():
                     self.missing(rel, line, dest, target)
                     continue
+                differs = self.wrong_case(target)
+                if differs:
+                    self.add(rel, line, "link-case", "error",
+                             f"{dest!r} names {differs[0]!r} but the stored name is "
+                             f"{differs[1]!r}; this resolves only where case is ignored")
+                    continue
             fragment = unquote(fragment)
             if fragment and target.is_file() and target.suffix.lower() == ".md":
                 ids = self.ids_of(target)
@@ -313,6 +329,31 @@ class Checker:
                     self.add(rel, line, "anchor-missing", "error",
                              f"no heading matches #{fragment} in "
                              f"{path_part or 'this file'}")
+
+    def wrong_case(self, target):
+        """The first component of an existing target that is spelled in another case.
+
+        Each component is looked up in a listing of its directory, which gives
+        the names as they are stored. Returns (written, stored), or None when
+        every component matches or the target lies outside the repository.
+        """
+        try:
+            parts = Path(os.path.normpath(target)).relative_to(os.path.normpath(self.root)).parts
+        except ValueError:
+            return None
+        directory = Path(os.path.normpath(self.root))
+        for part in parts:
+            if directory not in self.listings:
+                try:
+                    self.listings[directory] = set(os.listdir(directory))
+                except OSError:
+                    return None
+            names = self.listings[directory]
+            if part not in names:
+                stored = next((n for n in names if n.lower() == part.lower()), None)
+                return (part, stored) if stored else None
+            directory = directory / part
+        return None
 
     def missing(self, rel, line, dest, target):
         try:

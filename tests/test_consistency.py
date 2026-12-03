@@ -58,6 +58,26 @@ class FaultTests(unittest.TestCase):
         self.assertEqual(tree(a_md="[x](/etc/passwd)\n").codes(), ["link-absolute"])
         self.assertEqual(tree(a_md="[x](C:\\Users\\me\\f.md)\n").codes(), ["link-absolute"])
 
+    def test_wrong_case_is_never_silent(self):
+        """A link spelled in another case must fail on every file system.
+
+        Where case is ignored the target resolves, and only link-case can catch
+        it; where case matters the target is simply absent. Either way the link
+        is an error, and it is the first of those that a Windows or macOS
+        workstation would otherwise let through to a reader on GitHub.
+        """
+        t = tree(a_md="[x](Real.md) and [y](real.md)\n", Real_md="# Real\n")
+        found = [f for f in t.findings() if f.severity == "error"]
+        self.assertEqual(len(found), 1)
+        self.assertIn(found[0].code, ("link-case", "link-missing"))
+        self.assertIn("real.md", found[0].message)
+
+    def test_wrong_case_in_a_directory_name(self):
+        t = tree(a_md="[x](Sub/b.md)\n", sub__b_md="# B\n")
+        found = [f for f in t.findings() if f.severity == "error"]
+        self.assertEqual(len(found), 1)
+        self.assertIn(found[0].code, ("link-case", "link-missing"))
+
     def test_missing_same_file_anchor(self):
         self.assertEqual(tree(a_md="# Real\n[x](#absent)\n").codes(), ["anchor-missing"])
 
