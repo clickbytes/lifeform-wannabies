@@ -10,6 +10,7 @@ A card is not a place to argue. It is a place to make one unresolved thing count
 | --- | --- | --- | --- | --- |
 | [OC-0001](OC-0001.md) | A bright structure in rewetted soil crust with no counterpart in the dry panel | maintenance | The per-slice stack behind a published projection | no record |
 | [OC-0002](OC-0002.md) | One aggregate becomes two in a published display film | formation | The film's own frames | does not distinguish |
+| [OC-0003](OC-0003.md) | Three FR2 windows exceed a null whose four parameters were assumed | heredity | The well readings, if they can calibrate the null | no record |
 
 ## How to write one
 

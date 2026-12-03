@@ -8,9 +8,16 @@ simulations/microgel-chamber/observation.py text eol=lf
 simulations/microgel-chamber/chen-size.tsv text eol=lf
 simulations/microgel-chamber/accuracy.json text eol=lf
 simulations/microgel-chamber/sweep.tsv text eol=lf
+simulations/COVERAGE.md text eol=lf
 simulations/STATUS.md text eol=lf
 simulations/RESULTS.md text eol=lf
 
 # gofmt writes LF and reports a file with CRLF as unformatted, so a Go file checked out
 # on Windows with core.autocrlf would fail `gofmt -l` without any change to its content.
 *.go text eol=lf
+
+# Saved outputs whose SHA-256 is bound in a card. Python on Windows writes CRLF, so without this
+# the hash recorded on one platform is not the hash of the file checked out on another.
+analyses/film_breakup.json text eol=lf
+analyses/film_intensity.json text eol=lf
+analyses/fr2_calibration.json text eol=lf
