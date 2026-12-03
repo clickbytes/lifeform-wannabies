@@ -45,6 +45,37 @@ Prediction: the search moves no foundation rating down, finds no question `answe
 
 Each question in `simulations/questions.json` gets a `rating` object: the three integers, `answered_elsewhere`, a one-sentence `basis`, the `sources` it rests on as URLs, the `queries` run, the reading `depth` and the `date`. The register loader rejects a question without one, an axis outside 0 to 3, and a rating with neither a source nor a query. The generated [status report](../simulations/STATUS.md) prints it, and the README's open-threads list orders the questions by decidability and then leverage, which is the order in which work can be started. A rating is revised, with a new date, when the question's `known` or `next` field changes.
 
+## Result, 3 December 2026
+
+Twenty searches were run after this protocol was committed in `3969e5c`: the nineteen recorded per question in the register, and one to identify a paper on measuring heredity. The ratings, their basis and their sources are in `simulations/questions.json`; the table gives the prior beside the outcome.
+
+| Question | Foundation | Decidability | Leverage | Answered elsewhere |
+| --- | --- | --- | --- | --- |
+| arrival | 3 | 2 | 1 | no |
+| identity | 3 | 2 to **3** | 1 | partly |
+| carryover | 3 | 2 | 2 | partly |
+| persistence | 2 to **1** | 1 | 3 | no |
+| heredity | 3 | 1 | 3 | partly |
+| site | 3 | 1 | 1 | partly |
+| independence | 3 to **2** | 1 | 3 | partly |
+| timing | 2 | 1 | 3 | no |
+| frequency | 3 | 1 | 2 | no |
+| preservation | 3 | 2 | 1 | no |
+
+**The prediction was wrong on foundation.** It said no foundation rating would move down; two did. It held on the rest: no question is answered elsewhere outright, and one decidability rating moved, upward.
+
+What the search found, the most consequential first:
+
+- **Independence is half answered for marine gels, against the case.** The field's own account is that these gels assemble without cells from polymers that phytoplankton and bacteria release. The building material is therefore biogenic, and a marine gel cannot carry the claim of independent origin of material. Only the narrower question survives, whether a capacity to transmit a trait could arise independently, and for that no agreed test was found, which is why foundation fell to 2.
+- **Persistence is asked by nobody that these searches found.** Reversible assembly of gels and measurement of stickiness are each established; the joined question, adhesion of one particle across replacement of its material, was not found anywhere. Foundation fell to 1, the value that means a gap and an ill-posed question cannot yet be told apart. It is also one of the four central claims, so the lowest foundation sits on the highest leverage.
+- **Heredity is not exotic.** Inheritance of structure without genes is documented in living cells, in the ciliate cortex and in prions, and chemical systems have a published heredity metric and a theory of when composition is inherited under serial dilution. What was not found is a measured parent-specific inheritance in an abiotic compartment.
+- **Carryover has its control in the same laboratory's later work.** A 2024 preprint by the FR2 study's group compares transfer vials with no-transfer controls, the comparison whose absence closed card OC-0003 as `no_record`. That sharpens W-06 in [WAITING.md](../WAITING.md) and does not replace it. No treatment of physically transferred material as a confound of parent-offspring regression was found in the community-selection literature.
+- **Identity can be started now, on other specimens.** The tracking benchmarks publish annotated ground truth with divisions. A blinded comparison against known events needs none of the film's missing answer key if it is run on those data first.
+
+Not found, and reported as not found by these searches only: a numeric upper bound on a present-day rate of abiogenesis, a blinded false-positive rate for fossils against abiotic look-alikes, a study separating first appearance from first detectability in serial-transfer chemistry, and a public image sequence showing particles on their way into a gel trap.
+
+The ratings rest on search results and abstracts. Each of the findings above names work that has not been read here in full, and none is a source record. Reading the works behind the two lowered ratings is the first thing a later session should do before either question is reworded.
+
 ## What the rating cannot say
 
 That a question is important in any sense beyond this manuscript's argument, or that a high decidability means the answer will be favourable. And it is one reviewer's reading of search results on one day.

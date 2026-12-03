@@ -13,6 +13,8 @@ Count known arrivals with a visible path in one timestamped sequence. Retain the
 
 Method · Residence time and phase-averaged sampling probability
 
+Rating · foundation 3, decidability 2, leverage 1 of 3; answered elsewhere: no (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Imaging particles as they settle into a gel trap is established practice, so the question is well posed. No public sequence with per-particle arrival paths was found: the GelCam record names a SeaBASS deposit whose content was not opened, and at a 20-minute cadence a path may not be recorded at all.
+
 Implemented · `path-transit`, `frame-capture`
 
 ## Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears?
@@ -23,6 +25,8 @@ The public shear supplement shows five diatom panels and one polystyrene sequenc
 Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length. [LIFE](../simulations/tracking-recovery/README.md#what-the-public-film-contains)
 
 Method · Trajectory censoring and split–merge classification
+
+Rating · foundation 3, decidability 3, leverage 1 of 3; answered elsewhere: partly (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Following objects through occlusion and division is a benchmarked problem with public annotated ground truth, the particle tracking competition of 2014 and the Cell Tracking Challenge, so a blinded comparison against known events can be run now on those data. They score algorithms on cells and synthetic particles, not readers on sheared aggregates; for those the only keyed events found are the authors' own tracked fragmentations, in a deposit that reads as not available.
 
 Implemented · `tracking-recovery`
 
@@ -35,6 +39,8 @@ Calibrate optical measurement error and transfer variability, then test on an in
 
 Method · Carryover null with measurement error and whole-family holdout
 
+Rating · foundation 3, decidability 2, leverage 2 of 3; answered elsewhere: partly (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors.
+
 Implemented · `well-carryover`
 
 ## Does one gel still adhere after the material that gave it adhesion is replaced?
@@ -45,6 +51,8 @@ The reviewed natural-gel records lack a joined record of force, exchange and par
 Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle. [LIFE](../TODO.md#5-find-a-natural-gel-with-measured-function-across-material-exchange)
 
 Method · Material turnover and a residual-core upper bound on adhesion
+
+Rating · foundation 1, decidability 1, leverage 3 of 3; answered elsewhere: no (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Its parts are established separately: marine gels assemble reversibly from dissolved polymers, and stickiness is measured in bulk and with magnetic tweezers. No work was found that asks whether one particle keeps its adhesion while its material is replaced, so these searches cannot tell a real gap from a question the field has no reason to ask.
 
 Implemented · `residual-core`
 
@@ -57,6 +65,8 @@ Follow two families through two generations in shared water. On each identified 
 
 Method · Parent-specific trait transmission against dilution and common-environment nulls
 
+Rating · foundation 3, decidability 1, leverage 3 of 3; answered elsewhere: partly (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture.
+
 Implemented · `descendant-trait`, `microgel-chamber`
 
 ## Does a recurring property return with transferred material, or in the same place after rewetting?
@@ -67,6 +77,8 @@ Images of fixed soil crust show some of the same structures before and after wet
 Swap residues of material between sites and test what the property follows. Compare crossed residue and substrate histories against fresh controls, with independent landmarks for registration. [LIFE](../life.md#between-rainfall-events)
 
 Method · Reciprocal substrate–residue contrasts and registration uncertainty
+
+Rating · foundation 3, decidability 1, leverage 1 of 3; answered elsewhere: partly (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Reciprocal transplants with a common garden are the standard design, and one biocrust study found that soil bacteria keep fidelity to their source while the visible community follows the new site. Nothing found crosses residue with substrate for a structure that reappears on rewetting, so the measurement is defined and has not been made.
 
 Implemented · `site-memory`
 
@@ -79,6 +91,8 @@ Link object, producer history and material provenance in the same record. Trace 
 
 Method · Source attribution under competing provenance models
 
+Rating · foundation 2, decidability 1, leverage 3 of 3; answered elsewhere: partly (2026-12-03, [scale](../iterations/plan-question-ratings.md)). For marine gels half of the question is answered by the field itself: the gels assemble without cells, but from polymers that phytoplankton and bacteria release, so their building material is biogenic. What stays open is the other half, whether a capacity to transmit a trait could arise independently of existing organisms; the shadow-biosphere literature poses it, and no agreed test was found.
+
 Implemented · `source-attribution`
 
 ## Did the capacity to transmit a trait arise during observation, or was it first noticed then?
@@ -89,6 +103,8 @@ The four-group microgel audit found no accessible free-gel trajectory spanning a
 Compare the same particle before and after the change. Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence. [LIFE](../life.md#natural-microgel-history)
 
 Method · Interval-censored onset against entry, activation and detection-threshold crossing
+
+Rating · foundation 2, decidability 1, leverage 3 of 3; answered elsewhere: no (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Telling an onset from a first detection is ordinary interval censoring, and serial-transfer chemistry reports dynamics that it reads as emergence. The search found no study that separates first appearance from first detectability in such a system, so there is no agreed method to adopt.
 
 Implemented · `onset-history`
 
@@ -101,6 +117,8 @@ Define the event and independent opportunities. Record how long and where the se
 
 Method · Effective volume–time exposure with survival, recovery and classification uncertainty
 
+Rating · foundation 3, decidability 1, leverage 2 of 3; answered elsewhere: no (2026-12-03, [scale](../iterations/plan-question-ratings.md)). The rate of abiogenesis is treated as a Poisson rate in a line of Bayesian papers, one of which proposes bounding it from above with laboratory null results, which is this question's design. No numeric upper bound on a present-day rate on Earth was found, and none can be derived here until the event and the exposure are defined.
+
 Implemented · `effective-exposure`
 
 ## Could preparation, sectioning or minerals produce a fossil-like image?
@@ -111,5 +129,7 @@ LIFE has compared selected microscopy panels and specimen locators. A calibrated
 Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods. [LIFE](../life.md#could-unrecognized-forms-already-be-in-collections)
 
 Method · Taphonomic and stereological nulls with same-specimen registration
+
+Rating · foundation 3, decidability 2, leverage 1 of 3; answered elsewhere: no (2026-12-03, [scale](../iterations/plan-question-ratings.md)). Abiotic structures that mimic fossils are a documented problem with published criteria and reference cases, and reader-agreement studies on real microfossils give the design. No blinded test of fossils against abiotic look-alikes that reports a false-positive rate was found; published images exist from which one could be assembled.
 
 Implemented · `preservation-null`

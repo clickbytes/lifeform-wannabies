@@ -100,7 +100,24 @@
     "field": "partial",
     "known": "A sediment trap provides a known route of arrival and a nominal cadence. Recovery of incoming paths has not been scored in LIFE.",
     "next": "Count known arrivals with a visible path in one timestamped sequence. Retain the eligible denominator and unscorable events.",
-    "source": "TODO.md#3-use-gelcam-to-test-how-arrival-looks-in-a-field-record"
+    "source": "TODO.md#3-use-gelcam-to-test-how-arrival-looks-in-a-field-record",
+    "rating": {
+      "foundation": 3,
+      "decidability": 2,
+      "leverage": 1,
+      "answered_elsewhere": "no",
+      "basis": "Imaging particles as they settle into a gel trap is established practice, so the question is well posed. No public sequence with per-particle arrival paths was found: the GelCam record names a SeaBASS deposit whose content was not opened, and at a 20-minute cadence a path may not be recorded at all.",
+      "sources": [
+        "https://par.nsf.gov/biblio/10660075",
+        "https://bco-dmo.org/dataset/860725/Dataset_description.pdf"
+      ],
+      "queries": [
+        "gel trap time-lapse camera sinking particles arrival sinking velocity in situ image sequence dataset",
+        "Estapa GelCam polyacrylamide gel sediment trap time-lapse Zenodo image data Limnology and Oceanography Methods"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "identity",
@@ -110,7 +127,27 @@
     "field": "partial",
     "known": "The public shear supplement shows five diatom panels and one polystyrene sequence across 1,632 frames. Its six display units supply candidate controls. Reader recovery across windows remains unmeasured.",
     "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length.",
-    "source": "simulations/tracking-recovery/README.md#what-the-public-film-contains"
+    "source": "simulations/tracking-recovery/README.md#what-the-public-film-contains",
+    "rating": {
+      "foundation": 3,
+      "decidability": 3,
+      "leverage": 1,
+      "answered_elsewhere": "partly",
+      "basis": "Following objects through occlusion and division is a benchmarked problem with public annotated ground truth, the particle tracking competition of 2014 and the Cell Tracking Challenge, so a blinded comparison against known events can be run now on those data. They score algorithms on cells and synthetic particles, not readers on sheared aggregates; for those the only keyed events found are the authors' own tracked fragmentations, in a deposit that reads as not available.",
+      "sources": [
+        "https://www.doi.org/10.1038/NMETH.2808",
+        "https://openaccess.city.ac.uk/id/eprint/18857/8/CTC%20Final.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10333123",
+        "https://pure.psu.edu/en/publications/a-novel-method-to-study-the-fragmentation-behavior-of-marine-snow/",
+        "https://www.bco-dmo.org/dataset/917040/description"
+      ],
+      "queries": [
+        "objective comparison particle tracking methods benchmark occlusion split merge ground truth Cell Tracking Challenge division annotation",
+        "marine snow aggregate fragmentation tracking individual aggregates before and after breakup conserved volume daughter fragments holographic or 3D imaging dataset"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "carryover",
@@ -120,7 +157,28 @@
     "field": "partial",
     "known": "FR2 measured how much light passes through the contents of a whole well of many vesicles (absorbance, A400). The pre-feed reading was taken just after transfer. In FR2 selection G5–G7, the held-out earlier-donor gain fell from 0.009918 to 0.000273 A400 after conditioning on pre-feed readings. Six of 16 eligible adjusted gains were positive. Two windows lacked G10 pre-feed measurements.",
     "next": "Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings.",
-    "source": "simulations/well-carryover/README.md#observed-result"
+    "source": "simulations/well-carryover/README.md#observed-result",
+    "rating": {
+      "foundation": 3,
+      "decidability": 2,
+      "leverage": 2,
+      "answered_elsewhere": "partly",
+      "basis": "Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors.",
+      "sources": [
+        "https://link.springer.com/article/10.1038/s41467-021-26647-4",
+        "https://www.biorxiv.org/content/10.1101/2023.10.24.563725.full.pdf",
+        "https://www.biorxiv.org/content/10.1101/2024.08.03.606486.full.pdf",
+        "https://arxiv.org/pdf/1501.01745",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911371"
+      ],
+      "queries": [
+        "artificial selection microbial communities heritability carryover transferred material confound simulations challenges community selection",
+        "chemical ecosystem selection heredity versus carryover serial transfer control prebiotic Baum Vetsigian transferable measurement of heredity",
+        "\"From messy chemistry to ecology\" autocatalysis heritability prebiotically plausible chemical systems no-transfer control parent offspring similarity data availability"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "persistence",
@@ -130,7 +188,26 @@
     "field": "open",
     "known": "The reviewed natural-gel records lack a joined record of force, exchange and particle identity.",
     "next": "Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle.",
-    "source": "TODO.md#5-find-a-natural-gel-with-measured-function-across-material-exchange"
+    "source": "TODO.md#5-find-a-natural-gel-with-measured-function-across-material-exchange",
+    "rating": {
+      "foundation": 1,
+      "decidability": 1,
+      "leverage": 3,
+      "answered_elsewhere": "no",
+      "basis": "Its parts are established separately: marine gels assemble reversibly from dissolved polymers, and stickiness is measured in bulk and with magnetic tweezers. No work was found that asks whether one particle keeps its adhesion while its material is replaced, so these searches cannot tell a real gap from a question the field has no reason to ask.",
+      "sources": [
+        "https://ideas.repec.org/a/nat/nature/v391y1998i6667d10.1038_35345.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293255",
+        "https://www.frontiersin.org/articles/10.3389/fmars.2020.00405",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3384133"
+      ],
+      "queries": [
+        "marine microgel polymer exchange turnover single particle adhesion force atomic force microscopy transparent exopolymer particles stickiness",
+        "hydrogel polymer exchange retains adhesion after network replaced isotope label single particle microgel turnover measured with adhesion"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "heredity",
@@ -140,7 +217,28 @@
     "field": "open",
     "known": "A filmed division and a genealogy of wells are available at different observational scales. Natural-gel studies lack measurements that link one particle to its parts and show whether the parts still rebuild its trait after a further division.",
     "next": "Follow two families through two generations in shared water. On each identified fragment measure the old carrier, newly incorporated material and the property itself (for example adhesion force). Test how much of the signal a small surviving core could supply.",
-    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
+    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
+    "rating": {
+      "foundation": 3,
+      "decidability": 1,
+      "leverage": 3,
+      "answered_elsewhere": "partly",
+      "basis": "Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Structural_inheritance",
+        "https://plato.stanford.edu/archives/win2023/entries/inheritance-systems/",
+        "https://www.arxiv.org/pdf/2211.03155",
+        "https://arxiv.org/pdf/1501.01745",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8755537",
+        "https://www.biorxiv.org/content/10.1101/2024.08.03.606486.full.pdf"
+      ],
+      "queries": [
+        "compositional inheritance protocell droplets daughter inherits composition experiment coacervate division heredity without genes",
+        "structural inheritance non-genetic template gel or membrane daughter rebuilds parent structure new material prion-like cortical inheritance synthetic self-replicating fibres inheritance of structure Otto"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "site",
@@ -150,7 +248,22 @@
     "field": "partial",
     "known": "Images of fixed soil crust show some of the same structures before and after wetting. Their recurrence alone cannot locate memory.",
     "next": "Swap residues of material between sites and test what the property follows. Compare crossed residue and substrate histories against fresh controls, with independent landmarks for registration.",
-    "source": "life.md#between-rainfall-events"
+    "source": "life.md#between-rainfall-events",
+    "rating": {
+      "foundation": 3,
+      "decidability": 1,
+      "leverage": 1,
+      "answered_elsewhere": "partly",
+      "basis": "Reciprocal transplants with a common garden are the standard design, and one biocrust study found that soil bacteria keep fidelity to their source while the visible community follows the new site. Nothing found crosses residue with substrate for a structure that reappears on rewetting, so the measurement is defined and has not been made.",
+      "sources": [
+        "https://www.frontiersin.org/articles/10.3389/fmicb.2022.821860"
+      ],
+      "queries": [
+        "biological soil crust rewetting reciprocal transplant legacy effect substrate versus inoculum what property follows"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "independence",
@@ -160,7 +273,27 @@
     "field": "open",
     "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. The origin of an independent hereditary mechanism is unresolved.",
     "next": "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent.",
-    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
+    "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
+    "rating": {
+      "foundation": 2,
+      "decidability": 1,
+      "leverage": 3,
+      "answered_elsewhere": "partly",
+      "basis": "For marine gels half of the question is answered by the field itself: the gels assemble without cells, but from polymers that phytoplankton and bacteria release, so their building material is biogenic. What stays open is the other half, whether a capacity to transmit a trait could arise independently of existing organisms; the shadow-biosphere literature poses it, and no agreed test was found.",
+      "sources": [
+        "https://ideas.repec.org/a/nat/nature/v391y1998i6667d10.1038_35345.html",
+        "https://wpd.ugr.es/~ireche/wp-content/uploads/Reche-et-al-2025-Biogeochemistry.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8482078",
+        "https://www.mso.anu.edu.au/%7Echarley/papers/DaviesetalShadow.pdf",
+        "https://researchportalplus.anu.edu.au/en/publications/finding-a-second-sample-of-life-on-earth/"
+      ],
+      "queries": [
+        "shadow biosphere second genesis contemporary abiogenesis would new life be consumed by existing organisms test proposals",
+        "abiotic formation marine gels from dissolved organic matter spontaneous assembly biogenic source of polymers Verdugo provenance"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "timing",
@@ -170,7 +303,24 @@
     "field": "open",
     "known": "The four-group microgel audit found no accessible free-gel trajectory spanning a calibrated pre-appearance field and subsequent fate.",
     "next": "Compare the same particle before and after the change. Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence.",
-    "source": "life.md#natural-microgel-history"
+    "source": "life.md#natural-microgel-history",
+    "rating": {
+      "foundation": 2,
+      "decidability": 1,
+      "leverage": 3,
+      "answered_elsewhere": "no",
+      "basis": "Telling an onset from a first detection is ordinary interval censoring, and serial-transfer chemistry reports dynamics that it reads as emergence. The search found no study that separates first appearance from first detectability in such a system, so there is no agreed method to adopt.",
+      "sources": [
+        "https://www.arxiv.org/pdf/2211.03155",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911371",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4034168"
+      ],
+      "queries": [
+        "emergence of autocatalysis observed onset serial transfer experiment time of first appearance versus detection threshold prebiotic chemistry"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "frequency",
@@ -180,7 +330,26 @@
     "field": "open",
     "known": "The manuscript has conditional detection calculations. Field exposure and end-to-end classification efficiency for a qualifying origin remain uncalibrated.",
     "next": "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit.",
-    "source": "RESEARCH_PROGRAM.md#questions-that-should-drive-the-next-iteration"
+    "source": "RESEARCH_PROGRAM.md#questions-that-should-drive-the-next-iteration",
+    "rating": {
+      "foundation": 3,
+      "decidability": 1,
+      "leverage": 2,
+      "answered_elsewhere": "no",
+      "basis": "The rate of abiogenesis is treated as a Poisson rate in a line of Bayesian papers, one of which proposes bounding it from above with laboratory null results, which is this question's design. No numeric upper bound on a present-day rate on Earth was found, and none can be derived here until the event and the exposure are defined.",
+      "sources": [
+        "https://arxiv.org/abs/1107.3835",
+        "https://pdf.arxiv.org/pdf/1806.08033",
+        "https://arxiv.org/pdf/2005.09008",
+        "https://researchportalplus.anu.edu.au/en/publications/finding-a-second-sample-of-life-on-earth/"
+      ],
+      "queries": [
+        "rate of abiogenesis upper limit Bayesian estimate early emergence Spiegel Turner Kipping; upper bound present-day origin of life rate on Earth",
+        "\"multiple origins of life\" on Earth present day detection limits search for second sample of life desert varnish Cleland Copley upper limit"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   },
   {
     "id": "preservation",
@@ -190,7 +359,26 @@
     "field": "partial",
     "known": "LIFE has compared selected microscopy panels and specimen locators. A calibrated false-positive rate for a defined collection remains missing.",
     "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.",
-    "source": "life.md#could-unrecognized-forms-already-be-in-collections"
+    "source": "life.md#could-unrecognized-forms-already-be-in-collections",
+    "rating": {
+      "foundation": 3,
+      "decidability": 2,
+      "leverage": 1,
+      "answered_elsewhere": "no",
+      "basis": "Abiotic structures that mimic fossils are a documented problem with published criteria and reference cases, and reader-agreement studies on real microfossils give the design. No blinded test of fossils against abiotic look-alikes that reports a false-positive rate was found; published images exist from which one could be assembled.",
+      "sources": [
+        "https://www.pure.ed.ac.uk/ws/portalfiles/portal/241165475/jgs2021_050.full.pdf",
+        "https://www.frontiersin.org/articles/10.3389/fevo.2025.1646756/full",
+        "https://www.pubmed.gov/29570411/",
+        "https://discovery-pp.ucl.ac.uk/id/eprint/10057314/1/Fenton%20et%20al%202018.pdf"
+      ],
+      "queries": [
+        "pseudofossils abiotic biomorphs false biosignatures blinded classification false positive rate microfossil biogenicity criteria",
+        "blind test experts distinguish microfossils from abiotic biomorphs images classification accuracy study machine learning morphology biogenicity"
+      ],
+      "depth": "search results and abstracts; no full text read",
+      "date": "2026-12-03"
+    }
   }
   ]
 }

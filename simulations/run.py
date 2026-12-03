@@ -30,6 +30,34 @@ def unique_keys(pairs):
     return result
 
 
+AXES = ("foundation", "decidability", "leverage")
+
+
+def check_rating(key, rating):
+    """Every question carries a dated rating on three axes, each 0 to 3.
+
+    The scale is fixed in iterations/plan-question-ratings.md. The axes stay
+    separate on purpose: a central question that nothing can decide and a
+    decidable one that changes nothing would share a single score.
+    """
+    if not isinstance(rating, dict):
+        raise ValueError(f"{key}: missing rating")
+    for axis in AXES:
+        value = rating.get(axis)
+        if isinstance(value, bool) or not isinstance(value, int) or not 0 <= value <= 3:
+            raise ValueError(f"{key}: rating {axis} must be an integer from 0 to 3")
+    if rating.get("answered_elsewhere") not in ("no", "partly", "yes"):
+        raise ValueError(f"{key}: rating answered_elsewhere must be no, partly or yes")
+    for field in ("basis", "depth", "date"):
+        if not isinstance(rating.get(field), str) or not rating[field].strip():
+            raise ValueError(f"{key}: rating missing {field}")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", rating["date"]):
+        raise ValueError(f"{key}: rating date must be YYYY-MM-DD")
+    # A rating that names neither what it found nor where it looked cannot be rechecked.
+    if not rating.get("sources") and not rating.get("queries"):
+        raise ValueError(f"{key}: rating needs a source or a recorded query")
+
+
 def load_coverage(root):
     register = json.loads((root / "questions.json").read_bytes(), object_pairs_hook=unique_keys)
     assessment = register["assessment"]
@@ -52,6 +80,7 @@ def load_coverage(root):
                 raise ValueError(f"{key}: missing {field}")
         if not (root.parent / record["source"].split("#")[0]).is_file():
             raise ValueError(f"{key}: missing evidence source {record['source']}")
+        check_rating(key, record.get("rating"))
         goals[key] = record
         mapped.update(record["models"])
     available = {path.parent.name for path in root.glob("*/model.py")}
@@ -199,6 +228,10 @@ def print_coverage(report):
         print()
         print(item["next"] + f" [LIFE](../{item['source']})")
         print(f"\nMethod · {item['method']}")
+        rating = item["rating"]
+        scores = ", ".join(f"{axis} {rating[axis]}" for axis in AXES)
+        print(f"\nRating · {scores} of 3; answered elsewhere: {rating['answered_elsewhere']} "
+              f"({rating['date']}, [scale](../iterations/plan-question-ratings.md)). {rating['basis']}")
         for label, key in [("Implemented", "implemented"), ("Planned", "planned")]:
             if item[key]:
                 names = ", ".join(f"`{name}`" for name in item[key])

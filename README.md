@@ -40,18 +40,18 @@ What is unfinished, in one place: decisions only the owner can take, leads that 
 - [OC-0002](cards/OC-0002.md), One aggregate becomes two in a display film, and the film is the only record of the moment between: closed as does not distinguish; the card names the record that would settle it.
 - [OC-0003](cards/OC-0003.md), Three FR2 windows exceed a null whose four parameters nobody measured: closed as no record; the card names the record that would settle it.
 
-**Research questions not yet answered** ([register](simulations/STATUS.md)). `open` has no model or no observation; `partial` has one of them.
+**Research questions not yet answered** ([register](simulations/STATUS.md)), most decidable first. Each is rated from 0 to 3 on three separate axes fixed in [the rating protocol](iterations/plan-question-ratings.md): F, how well founded it is in published work; D, whether a measurement that exists or is public could decide it; L, what an answer would change. The register gives the basis and sources of each rating.
 
-- arrival (partial): Can the camera see a particle on its way into view? Next: Count known arrivals with a visible path in one timestamped sequence.
-- identity (partial): Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears? Next: Compare blinded calls with known events.
-- carryover (partial): Can transferred material alone explain resemblance between wells? Next: Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings.
-- persistence (open): Does one gel still adhere after the material that gave it adhesion is replaced? Next: Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle.
-- heredity (open): Do physically separate descendants rebuild a parent's distinctive property when they receive new material? Next: Follow two families through two generations in shared water.
-- site (partial): Does a recurring property return with transferred material, or in the same place after rewetting? Next: Swap residues of material between sites and test what the property follows.
-- independence (open): Could an existing organism or its products account for the object? Next: Link object, producer history and material provenance in the same record.
-- timing (open): Did the capacity to transmit a trait arise during observation, or was it first noticed then? Next: Compare the same particle before and after the change.
-- frequency (open): What event frequency could our search have missed? Next: Define the event and independent opportunities.
-- preservation (partial): Could preparation, sectioning or minerals produce a fossil-like image? Next: Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.
+- identity (partial; F3 D3 L1, partly answered elsewhere): Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears? Next: Compare blinded calls with known events.
+- carryover (partial; F3 D2 L2, partly answered elsewhere): Can transferred material alone explain resemblance between wells? Next: Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings.
+- arrival (partial; F3 D2 L1): Can the camera see a particle on its way into view? Next: Count known arrivals with a visible path in one timestamped sequence.
+- preservation (partial; F3 D2 L1): Could preparation, sectioning or minerals produce a fossil-like image? Next: Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.
+- persistence (open; F1 D1 L3): Does one gel still adhere after the material that gave it adhesion is replaced? Next: Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle.
+- heredity (open; F3 D1 L3, partly answered elsewhere): Do physically separate descendants rebuild a parent's distinctive property when they receive new material? Next: Follow two families through two generations in shared water.
+- independence (open; F2 D1 L3, partly answered elsewhere): Could an existing organism or its products account for the object? Next: Link object, producer history and material provenance in the same record.
+- timing (open; F2 D1 L3): Did the capacity to transmit a trait arise during observation, or was it first noticed then? Next: Compare the same particle before and after the change.
+- frequency (open; F3 D1 L2): What event frequency could our search have missed? Next: Define the event and independent opportunities.
+- site (partial; F3 D1 L1, partly answered elsewhere): Does a recurring property return with transferred material, or in the same place after rewetting? Next: Swap residues of material between sites and test what the property follows.
 <!-- open-threads:end -->
 
 ## Build
@@ -162,7 +162,7 @@ Run `python tools/threads.py` after changing `WAITING.md`, a card or `simulation
 
 ### Versions used for the current checks
 
-Reproductions were last run on a Windows workstation with Pandoc 3.9, FFmpeg N-129461 (2 December 2026), and Python 3.14.7 in a virtual environment holding [requirements-build.txt](requirements-build.txt) (PyYAML and jsonschema), NumPy 2.5.5 and openpyxl. Pillow is needed by `analyses/boundary_controls.py`, `droplet_film.py`, `four_questions.py` and `soil_crust_registration.py`; nothing here needs SciPy or scikit-image. Without NumPy or openpyxl, `tests/test_transfer_history.py` is skipped as a whole, and the two tests in `tests/test_simulation_suite.py` that run the FR2 `well-carryover` model error rather than skip. Without `jsonschema` or PyYAML, `tests/test_records.py` cannot be imported and reports an error. The native-chamber tests that build Go skip when `go` is not on the path. Check the reported count: the current suite is 111 tests.
+Reproductions were last run on a Windows workstation with Pandoc 3.9, FFmpeg N-129461 (2 December 2026), and Python 3.14.7 in a virtual environment holding [requirements-build.txt](requirements-build.txt) (PyYAML and jsonschema), NumPy 2.5.5 and openpyxl. Pillow is needed by `analyses/boundary_controls.py`, `droplet_film.py`, `four_questions.py` and `soil_crust_registration.py`; nothing here needs SciPy or scikit-image. Without NumPy or openpyxl, `tests/test_transfer_history.py` is skipped as a whole, and the two tests in `tests/test_simulation_suite.py` that run the FR2 `well-carryover` model error rather than skip. Without `jsonschema` or PyYAML, `tests/test_records.py` cannot be imported and reports an error. The native-chamber tests that build Go skip when `go` is not on the path. Check the reported count: the current suite is 112 tests.
 
 The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map](migration/coverage.json) and the separate [v0.6.1–v0.6.7 provenance map](migration/later-releases.json). Run `python tools/inventory.py --check` to verify both against the pinned Git history and local release tags.
 

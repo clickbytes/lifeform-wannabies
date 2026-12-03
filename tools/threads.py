@@ -57,7 +57,15 @@ def cards(root):
 
 def questions(root):
     data = json.loads((root / "simulations" / "questions.json").read_text(encoding="utf-8"))
-    return [q for q in data["questions"] if q.get("field") != "closed"]
+    unanswered = [q for q in data["questions"] if q["field"] in ("open", "partial")]
+    # Decidability first, then leverage: the order in which work can be started.
+    # The sort is stable, so equal ratings keep the register's own order.
+    return sorted(unanswered, key=lambda q: (-q["rating"]["decidability"], -q["rating"]["leverage"]))
+
+
+def stamp(rating):
+    extra = "" if rating["answered_elsewhere"] == "no" else f", {rating['answered_elsewhere']} answered elsewhere"
+    return f"F{rating['foundation']} D{rating['decidability']} L{rating['leverage']}{extra}"
 
 
 def render(root=ROOT):
@@ -79,9 +87,12 @@ def render(root=ROOT):
     out.append("\n**Trails and incomplete investigations** ([cards](cards/README.md)): histories that left the same trace and were not separated.\n")
     out += threads or ["- None."]
 
-    out.append("\n**Research questions not yet answered** ([register](simulations/STATUS.md)). `open` has no model or no observation; `partial` has one of them.\n")
-    out += [f"- {q['id']} ({q['field']}): {first_sentence(q['question'], 120)} Next: {first_sentence(q['next'], 170)}"
-            for q in questions(root)]
+    out.append("\n**Research questions not yet answered** ([register](simulations/STATUS.md)), most decidable first. "
+               "Each is rated from 0 to 3 on three separate axes fixed in [the rating protocol](iterations/plan-question-ratings.md): "
+               "F, how well founded it is in published work; D, whether a measurement that exists or is public could decide it; "
+               "L, what an answer would change. The register gives the basis and sources of each rating.\n")
+    out += [f"- {q['id']} ({q['field']}; {stamp(q['rating'])}): {first_sentence(q['question'], 120)} "
+            f"Next: {first_sentence(q['next'], 170)}" for q in questions(root)]
     return "\n".join(out) + "\n"
 
 
