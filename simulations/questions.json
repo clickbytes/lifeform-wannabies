@@ -2,7 +2,7 @@
   "assessment": {
     "revision": "v0.6.10",
     "status": "unresolved",
-    "plain": "LIFE has images of gel particles (marine microgels) in seawater and, from a separate experiment, a film of a droplet dividing. These are evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission. (Sense note: 'hereditary' is ambiguous between heredity:sequence and heredity:material-carryover.)",
+    "plain": "LIFE has images of gel particles (marine microgels) in seawater and, from a separate experiment, a film of a droplet dividing. These are evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
   "models": {
@@ -182,7 +182,7 @@
       "decidability": 2,
       "leverage": 2,
       "answered_elsewhere": "partly",
-      "basis": "Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors. (Sense note: 'Heritability' is ambiguous between heredity:material-carryover and heredity:composition.)",
+      "basis": "Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors.",
       "sources": [
         "https://link.springer.com/article/10.1038/s41467-021-26647-4",
         "https://www.biorxiv.org/content/10.1101/2023.10.24.563725.full.pdf",
@@ -241,7 +241,7 @@
       "decidability": 1,
       "leverage": 3,
       "answered_elsewhere": "partly",
-      "basis": "Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture. (Sense note: 'Inheritance' is ambiguous between heredity:site and heredity:composition.) (Sense note: 'heritability' is ambiguous between heredity:sequence and heredity:composition.) (Sense note: 'inheritance' is ambiguous between heredity:material-carryover and heredity:site.)",
+      "basis": "Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture.",
       "sources": [
         "https://en.wikipedia.org/wiki/Structural_inheritance",
         "https://plato.stanford.edu/archives/win2023/entries/inheritance-systems/",
@@ -289,7 +289,7 @@
     "method": "Source attribution under competing provenance models",
     "models": ["source-attribution"],
     "field": "open",
-    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. For marine gels the material itself is biological by the field's own account: three reviews read in full derive the gel-forming polymers from phytoplankton and microbial exudates, and none names an abiotic source. The origin of an independent hereditary mechanism is unresolved. (Sense note: 'hereditary' is ambiguous between heredity:sequence and heredity:composition.) (Sense note: 'origin' is ambiguous between origin:chemical and origin:lineage.)",
+    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. For marine gels the material itself is biological by the field's own account: three reviews read in full derive the gel-forming polymers from phytoplankton and microbial exudates, and none names an abiotic source. The origin of an independent hereditary mechanism is unresolved.",
     "next": "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
     "rating": {

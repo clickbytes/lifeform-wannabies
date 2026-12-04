@@ -14,7 +14,7 @@ Can we trace the establishment of a hereditary organization independent of exist
 
 We identified 1,337 spectral records in public data from the BA3A borehole. In one treatment and time point, 36 filename labels disagreed with the condition column, limiting independent reconstruction of the fraction of active cells. In Mink Mountain chert, tomography of the same field revealed a filament segment invisible in optical images. These cases show how a method can reveal a missed object or change its interpretation. The reviewed material contains no natural case that documents, from the formation of a compartment, transmission of a variable trait, the origin of its transmission mechanism, and the time its lineage began. [@kashyap; @mink; @coutant]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 On land, the evidence depends partly on what remained on a surface before the next rainfall. In two Yellowstone samples, the total dissolved organic carbon places upper bounds of 4.12 and 3.65 µmol/L on the initial lauric acid concentration. The experiment with this water added amphiphiles at 10 mmol/L. In a biological soil crust, four labeled structures can be identified on both sides of rewetting. Model coacervate droplets regained the capacity to concentrate a tracer after five dry–wet cycles. These observations concern material availability, object continuity, and restored function, respectively. Whether a natural residue passes a history-dependent trait to offspring remains unresolved. [@springs; @crustwet; @faresdry]
 
@@ -24,7 +24,7 @@ A direct comparison of river and seawater showed spontaneous aggregation of nati
 
 At the Von Damm hydrothermal system, fluid compositions indicate abiotic formate production as waters mix beneath the seafloor. Experiments with fatty-acid vesicles have shown compartment growth, division, and partitioning of enclosed RNA. The first case addresses molecular origin; the second permits analysis of a compartment cycle. Both leave open the origin of a trait reproduced in offspring and subject to selection. [@formate; @zhu]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 Here, contemporary abiogenesis means **the establishment in an observed natural environment of a new lineage capable of transmitting variable traits without inheriting a working transmission mechanism from a previously living system**. This operational definition identifies an event. It leaves questions about sterile individuals and the exact boundary between chemistry and biology open while allowing intermediate stages to be investigated. Using a polymer produced by an organism has different genealogical implications from inheriting that organism's copying machinery.
 
@@ -45,7 +45,7 @@ The assessment unit is an observation of specified material. A photograph of a d
 | III. Independent origin | What evidence limits inheritance of a working mechanism from a known organism or its component? | Missed host, spore, vesicle, or inherited genetic element. |
 | IV. Time of lineage establishment | Were initial conditions and a transition from precursors to inheritance documented within a dated interval? | Late discovery of an existing lineage or dating the rock instead of the event. |
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 The original features A–J help identify cases. They comprise spontaneous formation in nature (A), growth or self-organization (B), persistence through material replacement (C), propagation (D), unexplained inheritance (E), cultivation difficulty (F), a long or unknown cycle (G), disputed classification (H), detection limits (I), and uncertain genealogy (J). Adding these labels does not produce a probability. An object can have a well-established biological origin and reproduction that is difficult to observe.
 
@@ -69,7 +69,7 @@ The original features A–J help identify cases. They comprise spontaneous forma
 | 14. Deep biosphere | Biomass turnover was modeled in sediments; incubation of material from old layers revealed activity and growth. [@lomstein; @morono; @kashyap] | Biomass turnover, sediment age, and the division time of one cell require separate measurements. |
 | 15. Nuvvuagittuq and Apex | Putative microfossils were studied in mineralogical, isotopic, and spatial context. [@dodd; @brasier15; @schopf18] | Each site and specimen has its own history. Both disputes are examined below. |
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Where do the ingredients come from, and what holds them together?
 
@@ -79,7 +79,7 @@ A field result would require maps of a pore, its gradient, and internal and exte
 
 What might happen to retained carbon? Muchowska, Varma, and Moran observed formation of nine of eleven Krebs-cycle intermediates in an iron-bearing solution starting with added pyruvate and glyoxylate. A similar metabolite set inside a pore could arise from nonenzymatic reactions or cellular activity. Self-maintenance of a network would require function to recur while components are used up or replaced. Inheritance additionally requires a relationship between successive systems' properties. Each conclusion requires a different measurement. [@muchowska; @lost]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'Inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'Inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 Natural water can also hinder a transition that appears readily in another environment. Milshteyn and colleagues added the same selected membrane-forming compounds to Yellowstone spring water and seawater. Vesicles appeared in the sampled spring waters, while the seawater treatment did not reproduce that result. The finding concerns added amphiphiles and specific water samples. Marine microgels are a different kind of compartment made of hydrated polymers. Solvent, ions, and material type must therefore accompany any proposed transition. [@springs; @chin]
 
@@ -89,13 +89,13 @@ In 1998, Uwins, Webb, and Taylor described objects about 20 nm to 1 µm across o
 
 In March 1999, the team announced plans for sequencing. An abstract of a December 1999 presentation, published in 2001, argued for DNA, RNA, and membranes. This is a later position of the discoverers. Our review did not establish an accession number for a sequence tied to an imaged nanobe, a current repository for the original specimen, or an independent inheritance measurement on that material. These are three specific targets for archival work. Findings about fetuin in medical particles offer a comparative explanation for a particular kind of propagation. [@uq; @uwinsconf; @nanon]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 A renewed analysis needs to link a micrograph, position in the rock, preparation history, and chemical signal. The strongest comparison would include the intact interior of the same core, an exposed surface, and a blank substrate prepared the same way. Expansion on the substrate alone, or a signal from around a filament, would weaken the reproduction interpretation. Another sandstone sample would remain an analogue unless old and new specimen identifiers can be linked.
 
 Two controls can already be compared. A diverse microbial community was confirmed in borehole water from Belgium's Boom Clay. The same study showed SEM structures smaller than 0.1 µm whose origin the authors could not establish. Activity of a whole sample therefore leaves the smallest object in an image unresolved. In medical “nanobacteria,” Cisar and colleagues showed apatite precipitation persisting over successive transfers, while 16S sequences previously attributed to the particles matched a known contaminant. Two apparently compatible signals can have different sources. The Australian core would benefit most from correlated chemistry, structure, and change in **the same filament**. [@boom; @cisar; @uwins]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:provenance` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:provenance` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 The base rate of such closures across claims of new life, with nanobacteria and arsenic-substituting bacteria among them, is kept in Supplement D.5 of the main paper of the sibling compendium *Recurrent Abiogenesis on Earth*; it is not repeated here.
 
@@ -107,7 +107,7 @@ In Verdugo's experiment, nine filtered seawater samples were incubated for 144 h
 
 **What a microgel can and cannot support.** The polymers that assemble into marine gels are products of organisms, by the account of the field that studies them. A gel forms without a cell building it, from material that a cell made. This manuscript therefore uses microgels to develop and check the methods for following one object, for persistence across material exchange and for heredity between fragments, and does not treat them as a candidate for independent origin. A difference between two gel families that survives division may reflect only the organisms that released their polymers, and no test here separates that from inheritance by the gel. The claim of independent origin rests on systems whose material is not biological. [@marvelgel; @domprimer]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Does the biosphere supply material, sustain function, or consume an object?
 
@@ -119,7 +119,7 @@ Activity around an aggregate can also come from its inhabitants. Alldredge and C
 
 Vesicle division establishes a membrane history; partitioning existing RNA establishes the fate of cargo. Zhu and Szostak observed both. Lincoln and Joyce showed competing RNA systems reciprocally copying themselves from supplied fragments, with some variants increasing in frequency. Kurihara and colleagues combined replication of enclosed DNA and compartment division in one model vesicle, with an enzymatic amplification system supplied by the investigators. This connects two stages in one object, while leaving the origin of the copying mechanism as a separate question. [@zhu; @lincoln; @kurihara]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 For microgels, transmission of **composition or state** matters even when no copied sequence can be identified. Segré and colleagues modeled transfer of component proportions between growing and dividing aggregates. Vasas and colleagues found that imperfect transfer limited sustained selection response in their model. Yeast prions experimentally demonstrate transmission of a protein conformation within an existing cellular lineage. An aggregate's inheritance should be measured as predictable differences **between lineages** persisting through material replacement. The next question is whether those differences affect the number of descendants across generations. [@segre; @vasas; @prions]
 
@@ -131,7 +131,7 @@ The obelisk authors distinguish a global catalog of 29,959 representatives clust
 
 Reanalysis of Tara Oceans data linked obelisk occurrence to a marine-plankton size fraction. The authors compared the relative contribution of mapped RNA fragments in libraries. A strong signal in a fraction cannot distinguish numerous hosts from many molecules in a few hosts. Borgs pose a related problem. Long reads from some of the same samples confirmed five earlier genome reconstructions, and transcripts provided evidence of expression. Analyses published in 2025 suggest convergence of some Borg and eukaryotic giant-virus features. Shared functions, genealogy of the studied group, and origin of its first member require distinct evidence. [@oceanrna; @borg; @borgcore; @borgconvergence]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 Filtration is one place these connections break. A small-particle fraction may contain CPR cells, cellular vesicles, and extracellular material. Retaining both filtrate and filter residue helps locate a signal. Linking it to a particular object additionally requires matched imaging and molecular measurement. Partner dependence complicates interpretation. TM7x bacteria grow on another bacterium's surface, and lipid studies indicate *Nanoarchaeum equitans* acquires lipids from its host. A limited set of intrinsic functions can thus result from a long dependent evolutionary history rather than a newly forming organism. [@luef; @vesicles; @tm7; @huber; @jahn]
 
@@ -185,7 +185,7 @@ Audit a bounded set chosen in advance, such as every available field on slides f
 
 Before revealing labels, two independent readers would assess 3D wall continuity, orientation relative to grains, and neighboring lookalikes. Assess diagnostic value against known fossils and abiotic controls. Report the count and proportion changing category after added context or a third dimension, with all evaluated and excluded specimens in the denominator. Reject a reclassification feature if it is equally common in mineral controls. Poorly preserved specimens should remain unresolved. This tests a real classification history; the fraction of changed labels does not estimate the number of origins of life.
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origins' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origins' here is ambiguous between `origin:chemical` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### What can be connected to LUCA?
 
@@ -205,7 +205,7 @@ Short persistence may matter as much as rare formation. At stationarity, mean ob
 
 Suppose the same field is imaged regularly. Objects arrive uniformly between frames, frames are separated by Δ, and object lifetime is exponentially distributed with mean τ. Assuming perfect recognition of a visible object, the probability of surviving until the first post-arrival image is **(τ/Δ) × [1 − exp(−Δ/τ)]**. This follows by averaging survival exp(−*t*/τ) across waiting times from zero to Δ. For a six-hour mean lifetime, daily images would catch about 24.5% of new objects, six-hourly images 63.2%, and hourly images 92.1%. These probabilities cover one sighting; establishing inheritance needs a much longer documented history.
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 Detection probability *q* combines survival, inclusion in the sampled fraction, signal preservation during preparation, and correct classification. Each probability is conditional on the preceding stages, so independence need not be assumed. Size can both increase passage through a filter and decrease visual detectability. Longer incubation helps detect late activity, while larger intervals between frames lose short-lived objects. These are distinct design parameters. For rocks, preservation, survival of alteration, sampling of the relevant fragment, and recognition in a collection are additional stages. [@luef; @kashyap; @nims; @aspidella]
 
@@ -229,7 +229,7 @@ The most stages can currently be compared in seawater. Some polymer and vesicle 
 
 Evidence also needs careful weighting. Filament shape and a carbonaceous coating can arise in one chemical process. RNA signal and support of bacterial growth can originate in the same cell-secreted vesicle. Two measurements in these cases do not constitute independent evidence for a new lineage. An observation that makes alternative explanations predict different outcomes is more informative. Passively inherited cargo should diminish after successive divisions and material exchange. Reproduction of a trait on new material, with a persistent dependence on lineage origin, would require another mechanism. [@carbonsulfur; @nims; @vesicles; @zhu]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'originate' here is ambiguous between `origin:provenance` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'originate' here is ambiguous between `origin:provenance` and `origin:lineage`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## Findings from the 20-question audit
 
@@ -291,7 +291,7 @@ At day 185, the threshold-exceeding fraction was higher than day 57 with formate
 
 **15. Which test does a mineral also pass?** The criterion “similar material grows again after transfer to a fresh sample” is met by the apatite propagation studied by Cisar and colleagues and by inoculation of a cell culture. It is an empirical false positive for a reproduction test defined that way. Mineral–fetuin complexes offer another control. Tracking inherited differences across many parent–offspring pairs after replacing initial material adds information absent from transferring sediment alone. [@cisar; @nanon; @asgard]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Walls, fossils, and chronology
 
@@ -310,15 +310,15 @@ The comparison catalog also includes roughly 3.4-billion-year-old Strelley Pool 
 
 **18. What can be bounded numerically after zero detections?** For “appearance of a new hereditary lineage per liter,” none of the reviewed series provides both exposure and correct-identification probability. For “division of a visible gel,” films provide tracking times for specific objects, not automatically liter-years. With a constant rate and independent detection, a zero count would give a 95% bound of about three divided by effective observation time in gel-hours. The unit would be divisions per gel-hour. Calculating it requires total time in view for all tracked gels and recovery of known events. Without both, the result is conditional. [@barzeev; @chinsecret; @kashyap]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 **19. How can an independent inheritance mechanism be recognized?** A yeast prion transmits protein state inside an existing cell lineage; model-vesicle DNA copying depended on supplied apparatus; an obelisk carries RNA and one has an identified bacterial host. None documents the birth of hereditary machinery from characterized precursors. A decisive record would show the first lineage difference and establish what copies it. Biological substrate can supply carbon without supplying a copying apparatus. Their origins require separate tests. [@prions; @kurihara; @obelisk; @shadow]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 **20. Can a new lineage's establishment be dated?** The secretion time of a *Phaeocystis* gel is known, but inheritance has not been observed. Obelisk samples have dates and repeated presence, but their history may predate the oldest sample. WF4-1's rock age bounds preservation, while its genealogy is unknown. No reviewed case combines a baseline with known detection limit, immigration control, first transmission of a variable trait, and later lineage. Such a record would distinguish contemporary origin from contemporary discovery. [@chinsecret; @obelisk; @coutant; @shadow]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## New measurements and controls {#new-measurements-and-controls}
 
@@ -339,7 +339,7 @@ A consumer of gel-derived carbon can also be identified. Taylor and Cunliffe com
 
 **Updated answers to questions 3–5, 8, and 11.** We have a controlled separation of source from TEP formation site and, separately, measured uptake of gel-derived carbon. A hypothesis that a newly formed hereditary system is consumed would also need evidence that the same object transmitted a trait before disappearing. Imaging the external side of Passow's membrane starting before the first signal would resolve more than another bulk TEP measurement a day later. [@passowform; @barzeev; @taylorc]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'hereditary' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Does a chemical population retain a trait after transfer?
 
@@ -397,7 +397,7 @@ Processes preserving a trace can also be studied in younger Roman Ruins chimneys
 
 **Questions 13–14, 16–17, and 19–20.** Detecting an obelisk in older data establishes that its signal already existed by that sample date. For Borgs, a specific contrast concerns Orange and Ochre elements and the genome of a proposed *Methanoperedens* host. Co-occurrence and abundance ratios can reflect differing copies per cell. Linking an element to one cell and its descendants would be stronger. This parallels the vesicle experiment: well genealogy does not settle the genealogy of every inhabitant. In rock, preserving coordinates across methods recovers missed structure; in sequence archives, reanalysis recovers earlier presence. Neither alone dates the establishment of inheritance. [@obelisk; @borgcore; @vesselect; @mink]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## What persists between rainfall events? {#between-rainfall-events}
 
@@ -466,7 +466,7 @@ Inland water supplies an example with native ingredients. In filtered river-wate
 
 **15. Where does a transmission mechanism come from?** External force suffices for droplet division in the pore model. Material and cargo in the rainwater experiment were prepared in advance. Soil-crust sheaths came from known cyanobacteria. None of these records connects natural compartment formation to repeatable transmission of a variable trait. Until transmission itself is shown, independent origin of its mechanism cannot be established. A natural candidate would require observations constraining an inherited cell or other existing replicator at stated detection sensitivity. [@rockfission; @raincoac; @crustwet; @obelisk]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### What can rock and film recover? Questions 16–20
 
@@ -500,11 +500,11 @@ At a 64-frame step, only 28/64 offsets retained the fuller **two bands → one �
 
 In water from Paul and Hummingbird lakes, Reche and colleagues tested particle disassembly when metal ions were chelated and reassembly after they were added. Calcium favored larger hydrodynamic sizes than iron under the tested conditions. Reversibility supplies a concrete alternative explanation for “family return” in question 10: restored ion composition may reproduce a size distribution after individual-gel continuity has been lost. With the same added amphiphile dose, the Yellowstone experiment produced stable vesicles in tested spring water but not its seawater sample. Environmental dependence should thus be tested separately for gels and membranes. An inheritance comparison still needs offspring function in both settings with known parents and calibrated detection. [@lakereche; @springs; @passowform]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 **20. When did the lineage begin?** None of the reviewed records brackets that date between two wetting events. First droplet appearance gives the first recorded visibility time. Inferring lineage origin additionally requires a preserved baseline and detection threshold, immigration control, recorded division, repeatable family differences, and the source of the transmission mechanism. Finding the same working system in an older dry sample moves its latest possible origin date backward. Dependence on an existing cell's inherited machinery would undermine an independent-origin interpretation. Rock can independently preserve evidence that a particular organization existed in an earlier era. [@crustwet; @rockfission; @vesselect; @mink]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inherited' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## Following the same object in water, soil, and rock {#object-identity-audit}
 
@@ -526,7 +526,7 @@ For rock, the existing specimen-level comparison identifies the type-2 spheroid 
 
 Across the three settings, establishing identity makes persistence testable. Testing heredity adds a further requirement: measurements on identifiable parents and descendants under shared conditions. A present-day date of independent origin would also require evidence about the copying mechanism and the population already present before first detection.
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'heredity' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'heredity' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### How closely can a dry location predict a wet one? {#soil-registration}
 
@@ -569,7 +569,7 @@ Four questions would test how far the result travels:
 3. Does the same splitting pattern occur in unannotated optical sections or in the underlying tomography? Agreement across slices would make a projection or publication overlay less plausible. The published panels each combine ten sections.
 4. In a gel movie with pre-appearance frames, do two apparent fragments remain distinguishable across a specified range of thresholds and later frames? The crust calculation supplies a static control for apparent division. An inheritance test would still require a parental difference measurable in the fragments.
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Four tests from a visible boundary to a transmitted trait
 
@@ -628,7 +628,7 @@ Each prediction concerns the mean absorbance of the two final wells supplied by 
 
 A benefit in an individual window could arise if two noisy absorbance readings together provide a better estimate of the material carried forward. The transferred amount was unmeasured in this analysis. These windows share ancestors and generations, so the 12 improvements cannot be treated as independent evidence of heredity. [@vesselect]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'heredity' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'heredity' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### Does earlier-donor prediction persist in late FR1? {#late-fr1-transfer-history}
 
@@ -704,7 +704,7 @@ Imagine two microscope images of seawater. The first shows one speck of gel. The
 
 “One” specifies which observations belong together. Estimating how often a property passes to descendants requires many independently tracked families. Even a repeatable parent–offspring difference leaves two questions about origin. When did the capacity to reproduce that difference arise? Could a living organism have supplied an already functioning means of transmission? A first sighting dates visibility. Evidence about the particle before that sighting and about the source of its material would help date the change itself. [Scope of the origin claim](#research-question-and-scope-of-inference)
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ### How do we know it is the same particle? A proposed study {#particle-tracking-study}
 
@@ -740,17 +740,17 @@ In the fossil record, the most defensible hypothesis is that renewed analysis ca
 
 In contemporary settings, two distinctions remain open. A system may form rarely, or form often and disappear rapidly. It may re-form because the environment imposes its organization or because it receives organization from a parent. Observing individual births and lifetimes distinguishes the first pair; comparing lineage traits in a common environment distinguishes the second. Evidence so far supports natural formation of some ingredients and structures, along with the possibility of missed traces. No reviewed natural case combines both resolutions with independently originated inheritance and a contemporary date of origin. [@formate; @chin; @verdugo; @obelisk; @kashyap]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'independently originated' here is ambiguous between `independent:from-nothing` and `independent:from-lineage`; 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'independently originated' here is ambiguous between `independent:from-nothing` and `independent:from-lineage`; 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 The original v0.3.0 contribution comprised comparison of tracked-object identity across four marine series, reading 16 points from Fig. S3C against BA3A file inventories, assessing what control images could establish, and selecting WF4-1 for comparison of methods on the same material. Mineral interpretations, organism identifications, and spectral classifications came from source publications. Principal outstanding materials are the BA3A included-cell table, a film following a free marine gel from birth, and independently scored known-origin specimens. Each would turn a specific gap into a measurement. [@kashyap; @chin; @barzeev; @nims; @coutant]
 
 Version v0.4.0 most changed the assessment of two links. Isotopes in RNA identified a specific recipient of gel-derived carbon. Well genealogies permitted quantitative analysis of how vesicle-population history influenced subsequent rounds. Their unresolved connection is whether a natural compartment develops an offspring-transmitted difference before material exchange, dissolution, or consumption. The strongest single record would link gel appearance outside a membrane, labeling of initial material, fragment fates from multiple parents in a common environment, and retesting after replacement. Loss of family differences would support shared initial material. Persistence would motivate investigation of the transmission mechanism and its origin. [@passowform; @taylorc; @vesselect]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'origin' here is ambiguous between `origin:lineage` and `origin:chemical`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 Version v0.5.0 links terrestrial and marine questions through the duration of distinct compartment composition. Rainwater can slow fusion of prepared droplets, while dried polymer mixtures can concentrate a fresh tracer after rewetting. Both supply measurable functions to track through later divisions. The reciprocal exchange of natural residues between sites, coupled to offspring observations in shared water, would discriminate among material history, location, and composition. If differences vanish when composition is matched, the material's chemistry explains them. If differences persist after original material is replaced and depend on parent identity, investigation of an inheritance mechanism is warranted. [@faresdry; @raincoac; @rockfission]
 
-*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md).*
+*Sense note (vocabulary of likeness, 4 December 2026): 'inheritance' here is ambiguous between `heredity:sequence` and `heredity:composition`; see [the vocabulary](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md).*
 
 ## References {.unnumbered}
 
