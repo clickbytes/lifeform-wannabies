@@ -1577,6 +1577,12 @@
                 "no_record"
               ]
             },
+            "summary": {
+              "description": "A self-contained statement of the result for the findings index.",
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
             "text": {
               "$ref": "#/$defs/text"
             }

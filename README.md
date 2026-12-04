@@ -1,5 +1,7 @@
 # Project LIFE
 
+The [findings](findings/README.md) bring together the project's tested observations, the evidence for each result and the measurements that could settle the remaining questions.
+
 **Research status:** working hypothesis and evidence audit; unpublished and not peer reviewed. No contemporary natural origin of an independent hereditary lineage has been established here. Work was paused on 3 December 2026; the [checkpoint](TODO.md#resume-here) says where it stands and how to resume.
 
 The [research programme](RESEARCH_PROGRAM.md) defines how case records, source audits, open questions, and decisions will be added to this manuscript. It also explains the relationship to the broader [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) compendium. For citation metadata, see [CITATION.cff](CITATION.cff) and cite the version tag you read.
@@ -161,7 +163,7 @@ Run `python tools/threads.py` after changing `WAITING.md`, a card or `simulation
 
 ### Versions used for the current checks
 
-Reproductions were last run on a Windows workstation with Pandoc 3.9, FFmpeg N-129461 (2 December 2026), and Python 3.14.7 in a virtual environment holding [requirements-build.txt](requirements-build.txt) (PyYAML and jsonschema), NumPy 2.5.5 and openpyxl. Pillow is needed by `analyses/boundary_controls.py`, `droplet_film.py`, `four_questions.py` and `soil_crust_registration.py`; nothing here needs SciPy or scikit-image. Without NumPy or openpyxl, `tests/test_transfer_history.py` is skipped as a whole, and the two tests in `tests/test_simulation_suite.py` that run the FR2 `well-carryover` model error rather than skip. Without `jsonschema` or PyYAML, `tests/test_records.py` cannot be imported and reports an error. The native-chamber tests that build Go skip when `go` is not on the path. Check the reported count: the current suite is 120 tests.
+Reproductions were last run on a Windows workstation with Pandoc 3.9, FFmpeg N-129461 (2 December 2026), and Python 3.14.7 in a virtual environment holding [requirements-build.txt](requirements-build.txt) (PyYAML and jsonschema), NumPy 2.5.5 and openpyxl. Pillow is needed by `analyses/boundary_controls.py`, `droplet_film.py`, `four_questions.py` and `soil_crust_registration.py`; nothing here needs SciPy or scikit-image. Without NumPy or openpyxl, `tests/test_transfer_history.py` is skipped as a whole, and the two tests in `tests/test_simulation_suite.py` that run the FR2 `well-carryover` model error rather than skip. Without `jsonschema` or PyYAML, `tests/test_records.py` cannot be imported and reports an error. The native-chamber tests that build Go skip when `go` is not on the path. Check the reported count: the current suite is 122 tests.
 
 The [M03 handoff](migration/handoffs/M03.md) explains the [baseline coverage map](migration/coverage.json) and the separate [v0.6.1–v0.6.7 provenance map](migration/later-releases.json). Run `python tools/inventory.py --check` to verify both against the pinned Git history and local release tags.
 

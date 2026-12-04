@@ -1,0 +1,182 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Project LIFE",
+  "repository": "https://github.com/clickbytes/lifeform-wannabies",
+  "version": "0.6.10",
+  "state": "paused",
+  "released": null,
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 0,
+      "reported": 0,
+      "checked": 2,
+      "reproduced": 0,
+      "computed": 1,
+      "derived": 0,
+      "open": 3,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 10,
+    "questions": 10,
+    "decisions_in_force": 3,
+    "iterations_closed": 0,
+    "sources": 3,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 0
+    }
+  },
+  "claims": [
+    {
+      "id": "OC-0001",
+      "path": "cards/OC-0001.md",
+      "title": "A bright structure appears in rewetted soil crust where the dry panel shows none",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not found",
+      "introduced": "",
+      "statement": "In a fixed, stained, dried and rewetted soil crust, the wet panel of one field carries bright structures that have no counterpart at the same coordinates in the dry panel of the same field."
+    },
+    {
+      "id": "OC-0001-R",
+      "path": "cards/OC-0001.md",
+      "title": "A bright structure appears in rewetted soil crust where the dry panel shows none: the card closed as no record",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two constructed ten-slice stacks give the same projection of a wet soil-crust patch even though they place it at different depths. The public supplements lack the individual slices for the dry and wet field in Fig. 4P–Q. Those slices would help distinguish swelling in place from material entering the imaged volume."
+    },
+    {
+      "id": "OC-0002",
+      "path": "cards/OC-0002.md",
+      "title": "One aggregate becomes two in a display film, and the film is the only record of the moment between",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "",
+      "statement": "In the diatom section of the published supplement, a panel that holds one bright aggregate in earlier frames holds two separated aggregates in later frames."
+    },
+    {
+      "id": "OC-0002-R",
+      "path": "cards/OC-0002.md",
+      "title": "One aggregate becomes two in a display film, and the film is the only record of the moment between: the card closed as does not distinguish",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In all four eligible diatom film panels, the projected-area ratio at separation fell below its own event-free range (5th–95th percentiles). In panel a, total brightness also fell. Neither measurement established that one aggregate broke rather than two overlapping aggregates moving apart. An independent view in depth could distinguish those histories."
+    },
+    {
+      "id": "OC-0003",
+      "path": "cards/OC-0003.md",
+      "title": "Three FR2 windows exceed a null whose four parameters nobody measured",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not found",
+      "introduced": "",
+      "statement": "On the FR2 well genealogy, three of sixteen eligible windows show a gain from knowing the earlier donor, after the recipient's pre-feed reading is added to both models, that lies above the 95th percentile of a passive-carryover null: drift G5-G7 (+0.00139 A400), selection G2-G4 (+0.00059) and selection G7-G9 (+0.00178). The null's retention, founder SD, innovation SD and measurement-error SD are…"
+    },
+    {
+      "id": "OC-0003-R",
+      "path": "cards/OC-0003.md",
+      "title": "Three FR2 windows exceed a null whose four parameters nobody measured: the card closed as no record",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Three of 16 eligible FR2 well comparisons still exceeded the passive-carryover model's 95th percentile after 2,000 replicates at its assumed parameters. The pre-feed readings could not calibrate that model: estimated reading noise conflicted with the initial wells' variance. Repeated readings of the same well would help separate optical error from variation in transferred material."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "D-0003",
+    "path": "decisions/D-0003.md",
+    "title": "Treat natural microgels as a test bed for the methods of persistence and heredity, not as a candidate for independent origin",
+    "question": "",
+    "closed": "",
+    "decision": "Natural microgels are kept as a test bed.",
+    "direction": null
+  },
+  "open_questions": [
+    {
+      "id": "arrival",
+      "title": "Can the camera see a particle on its way into view?",
+      "needs": [
+        "Count known arrivals with a visible path in one timestamped sequence. Retain the eligible denominator and unscorable events."
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears?",
+      "needs": [
+        "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length."
+      ]
+    },
+    {
+      "id": "carryover",
+      "title": "Can transferred material alone explain resemblance between wells?",
+      "needs": [
+        "Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings."
+      ]
+    },
+    {
+      "id": "persistence",
+      "title": "After a gel has exchanged its polymers with the surrounding water, does its adhesion still differ from that of a freshly assembled gel of the same composition?",
+      "needs": [
+        "Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle."
+      ]
+    },
+    {
+      "id": "heredity",
+      "title": "Do physically separate descendants rebuild a parent's distinctive property when they receive new material?",
+      "needs": [
+        "Follow two families through two generations in shared water. On each identified fragment measure the old carrier, newly incorporated material and the property itself (for example adhesion force). Test how much of the signal a small surviving core could supply, and whether two families differ only because different organisms released their polymers."
+      ]
+    },
+    {
+      "id": "site",
+      "title": "Does a recurring property return with transferred material, or in the same place after rewetting?",
+      "needs": [
+        "Swap residues of material between sites and test what the property follows. Compare crossed residue and substrate histories against fresh controls, with independent landmarks for registration."
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Where the material of an object comes from existing organisms, could its capacity to transmit a trait still have arisen without descending from one?",
+      "needs": [
+        "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent."
+      ]
+    },
+    {
+      "id": "timing",
+      "title": "Did the capacity to transmit a trait arise during observation, or was it first noticed then?",
+      "needs": [
+        "Compare the same particle before and after the change. Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence."
+      ]
+    },
+    {
+      "id": "frequency",
+      "title": "What event frequency could our search have missed?",
+      "needs": [
+        "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit."
+      ]
+    },
+    {
+      "id": "preservation",
+      "title": "Could preparation, sectioning or minerals produce a fossil-like image?",
+      "needs": [
+        "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods."
+      ]
+    }
+  ]
+}

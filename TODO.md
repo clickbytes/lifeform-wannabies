@@ -2,7 +2,9 @@
 
 ## Resume here
 
-**Paused by the owner on 3 December 2026.** Nothing is in progress, nothing is uncommitted and no pull request is open. No letter has been sent. The project can be left as it is.
+**Research paused by the owner on 3 December 2026.** No letter has been sent. On 4 December the owner requested the [findings report](findings/README.md). From `78d4411` on `main`, the report gathers three observations, their three card outcomes and the ten open or partially answered questions. Run `python -B tools/findings.py --check` to verify the saved copy against the records. The research queue below retains its order.
+
+Verification on 4 December passed for the saved report, all 122 unit tests, the record validator, the open-threads check and the documentation check (zero errors).
 
 *Where it stands.* Three overlooked-observation cards are closed and none separated its two histories; each names the record that would, and each such record is held by the study's authors or is not known to exist. Every research question, card and open owner item carries a rating, and the README's [open threads](README.md#open-threads) list them all, generated from the files that record them. [D-0003](decisions/D-0003.md) keeps microgels as a test bed for methods and withdraws them as a candidate for independent origin.
 

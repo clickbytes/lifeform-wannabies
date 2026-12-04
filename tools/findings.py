@@ -2,10 +2,11 @@
 
     python tools/findings.py              print the findings as JSON
     python tools/findings.py --out FILE   write them to FILE
+    python tools/findings.py --check      verify the saved project report
 
 The index (github.com/clickbytes/clickbytes) runs this command on a fresh clone and compiles its README from what
-it prints. Nothing is written into the repository, so the findings cannot drift from the records they are
-computed from. The shape is the index's contract, `clickbytes-findings/1`.
+it prints. The saved copy in findings/ lets readers inspect the same report offline.
+Its shape is the index's contract, `clickbytes-findings/1`.
 
 What is reported here, and what is not. Each overlooked-observation card gives a claim: its observation statement,
 and a status taken from how the card closed. A closed card also gives a second claim, its result (id suffix -R). A card that closed without separating its two histories
@@ -24,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = "clickbytes-findings/1"
 STATUSES = ["assumed", "reported", "checked", "reproduced", "computed", "derived", "open", "refuted", "withdrawn"]
 STATEMENT_LIMIT = 400
+SNAPSHOT = Path("findings/lifeform-wannabies.json")
 UNRESOLVED = {"no_record", "does_not_distinguish"}
 
 
@@ -96,7 +98,8 @@ def claim(path, root):
         "status": status,
         "novelty": "unknown",
         "statement_check": "not found" if card.get("observation.found_in_source") == "false" else "found",
-        "introduced": version(root),
+        # Cards have a research date but no release of introduction in their record.
+        "introduced": "",
         "statement": plain(card["observation.statement"], STATEMENT_LIMIT),
     }
 
@@ -117,8 +120,8 @@ def result_claim(path, root):
         "status": status,
         "novelty": "unknown",
         "statement_check": "not compared",
-        "introduced": version(root),
-        "statement": plain(text, STATEMENT_LIMIT),
+        "introduced": "",
+        "statement": plain(card.get("result.summary") or text, STATEMENT_LIMIT),
     }
 
 
@@ -184,14 +187,23 @@ def render(root=ROOT):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--out", help="write the findings to this file instead of printing them")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--out", help="write the findings to this file instead of printing them")
+    mode.add_argument("--check", action="store_true", help="compare the saved report with the current records")
     args = parser.parse_args(argv)
+    data = render().encode("utf-8")
+    if args.check:
+        path = ROOT / SNAPSHOT
+        if not path.is_file() or path.read_bytes() != data:
+            print(f"{SNAPSHOT.as_posix()}:1: STALE: regenerate with --out {SNAPSHOT.as_posix()}", file=sys.stderr)
+            return 1
+        return 0
     if args.out:
         # LF on every platform, so the file does not depend on where it was written.
-        Path(args.out).write_bytes(render().encode("utf-8"))
+        Path(args.out).write_bytes(data)
     else:
         # Bytes, not text: a Windows console may not encode every character a record holds.
-        sys.stdout.buffer.write(render().encode("utf-8"))
+        sys.stdout.buffer.write(data)
     return 0
 
 
