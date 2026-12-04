@@ -10,6 +10,7 @@ These notes cover the tools of a Claude Code session. The rules for the code its
 - **Time one thing at a time.** A benchmark taken while another command of the same session is still running is not a measurement. One such reading suggested a 1.8-fold gain that five clean repetitions showed to be nothing.
 - **When the owner asks for subagents**, give each one an explicit model, the files it owns, the instruction to fix nothing outside them, and the commands that decide whether it is done. Use the smallest model that fits: a small one for mechanical sweeps, a middle one for a specified implementation or prose, the largest for numerical or statistical correctness. Without that request, do the work in the main session.
 - **Put what only the owner can decide in [WAITING.md](WAITING.md)**, and when you offer the owner a choice, say that it is listed there. Open it at the start of a session, because some of its items are what the rest of the work is waiting for.
+- **Leave `findings/` and `tools/findings.py` to the owner.** They are the project's output to the clickbytes index; see AGENTS.md. Do not generate them unprompted.
 - **Run the identity guard** from the shared instructions before a commit or a push, and push only when the owner has asked for that push.
 - **Reply to the owner in Polish, in plain words.** Repository documents, code comments and commit messages stay in English.
 
