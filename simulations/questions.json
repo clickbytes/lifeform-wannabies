@@ -2,7 +2,7 @@
   "assessment": {
     "revision": "v0.6.10",
     "status": "unresolved",
-    "plain": "LIFE has images of gel particles (marine microgels) in seawater and, from a separate experiment, a film of a droplet dividing. These are evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission.",
+    "plain": "LIFE has images of gel particles (marine microgels) in seawater and, from a separate experiment, a film of a droplet dividing. These are evidence for individual steps. The reviewed records still lack one natural object followed from the appearance of an independently arising hereditary capacity through its transmission. (Sense note: 'hereditary' is ambiguous between heredity:sequence and heredity:material-carryover.)",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
   "models": {
@@ -145,7 +145,7 @@
     "models": ["tracking-recovery"],
     "field": "partial",
     "known": "The public shear supplement shows five diatom panels and one polystyrene sequence across 1,632 frames. Its six display units supply candidate controls. Reader recovery across windows remains unmeasured.",
-    "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length.",
+    "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length. Record each followed object as a twin vector (dimensions D1–D9 same/different/unknown with method and limit, and a cause of likeness or 'unresolved'), per the shared vocabulary of likeness.",
     "source": "simulations/tracking-recovery/README.md#what-the-public-film-contains",
     "rating": {
       "foundation": 3,
@@ -165,7 +165,7 @@
         "marine snow aggregate fragmentation tracking individual aggregates before and after breakup conserved volume daughter fragments holographic or 3D imaging dataset"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -182,7 +182,7 @@
       "decidability": 2,
       "leverage": 2,
       "answered_elsewhere": "partly",
-      "basis": "Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors.",
+      "basis": "Heritability of a group-level function is estimated in this field by parent-offspring regression, and a 2024 preprint from the same laboratory compares transfer vials with no-transfer controls in another chemical system, which is the control the FR2 comparison lacks. The searches found no treatment of physically transferred material as a confound of that regression slope. The public FR2 extract cannot calibrate the null (card OC-0003), so the deciding material needs a request to the authors. (Sense note: 'Heritability' is ambiguous between heredity:material-carryover and heredity:composition.)",
       "sources": [
         "https://link.springer.com/article/10.1038/s41467-021-26647-4",
         "https://www.biorxiv.org/content/10.1101/2023.10.24.563725.full.pdf",
@@ -196,7 +196,7 @@
         "\"From messy chemistry to ecology\" autocatalysis heritability prebiotically plausible chemical systems no-transfer control parent offspring similarity data availability"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -241,7 +241,7 @@
       "decidability": 1,
       "leverage": 3,
       "answered_elsewhere": "partly",
-      "basis": "Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture.",
+      "basis": "Inheritance of a structure without genes is documented in living cells, in the ciliate cortex and in prions, and has a theory and a metric for chemical systems, so the question is recognised and has methods. For abiotic compartments the searches found division and selection of composition and no measured parent-specific inheritance; one 2024 preprint claims the first, weak, evidence of heritability in a prebiotic mixture. (Sense note: 'Inheritance' is ambiguous between heredity:site and heredity:composition.) (Sense note: 'heritability' is ambiguous between heredity:sequence and heredity:composition.) (Sense note: 'inheritance' is ambiguous between heredity:material-carryover and heredity:site.)",
       "sources": [
         "https://en.wikipedia.org/wiki/Structural_inheritance",
         "https://plato.stanford.edu/archives/win2023/entries/inheritance-systems/",
@@ -255,7 +255,7 @@
         "structural inheritance non-genetic template gel or membrane daughter rebuilds parent structure new material prion-like cortical inheritance synthetic self-replicating fibres inheritance of structure Otto"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -289,7 +289,7 @@
     "method": "Source attribution under competing provenance models",
     "models": ["source-attribution"],
     "field": "open",
-    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. For marine gels the material itself is biological by the field's own account: three reviews read in full derive the gel-forming polymers from phytoplankton and microbial exudates, and none names an abiotic source. The origin of an independent hereditary mechanism is unresolved.",
+    "known": "Release of gel by a cell and transport of ready-made particles are observed and supply documented alternative histories. For marine gels the material itself is biological by the field's own account: three reviews read in full derive the gel-forming polymers from phytoplankton and microbial exudates, and none names an abiotic source. The origin of an independent hereditary mechanism is unresolved. (Sense note: 'hereditary' is ambiguous between heredity:sequence and heredity:composition.) (Sense note: 'origin' is ambiguous between origin:chemical and origin:lineage.)",
     "next": "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent.",
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry",
     "rating": {
@@ -310,7 +310,7 @@
         "abiotic formation marine gels from dissolved organic matter spontaneous assembly biogenic source of polymers Verdugo provenance"
       ],
       "depth": "three reviews read in full through a fetch agent, quotations in iterations/plan-question-ratings.md; everything else search results and abstracts",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -376,7 +376,7 @@
     "models": ["preservation-null"],
     "field": "partial",
     "known": "LIFE has compared selected microscopy panels and specimen locators. A calibrated false-positive rate for a defined collection remains missing.",
-    "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.",
+    "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods. Include abiotic biomorphs as controls: carbon–sulfur biomorphs self-assemble in sulfidic settings (Cosmidis and Templeton 2016) and organic biomorphs may be better preserved than microorganisms in early Earth sediments (Nims et al. 2021); a call is then made against both biological and abiotic look-alikes.",
     "source": "life.md#could-unrecognized-forms-already-be-in-collections",
     "rating": {
       "foundation": 3,
@@ -395,7 +395,7 @@
         "blind test experts distinguish microfossils from abiotic biomorphs images classification accuracy study machine learning morphology biogenicity"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   }
   ]

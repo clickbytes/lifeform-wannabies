@@ -73,3 +73,7 @@ rating:  # Required. Anchors in iterations/plan-question-ratings.md; re-rate wit
 ## Result
 
 <!-- Fill in when complete: the outcome and what it implies for each history. -->
+
+## If no cause can be named
+
+**(vocabulary of likeness, 4 December 2026)** The card may close as *unresolved* when no cause of likeness can be named ([shared vocabulary, Section 5](https://github.com/clickbytes/recurrent-abiogenesis/blob/research/vocabulary/docs/VOCABULARY.md)). List the causes excluded, with the method for each, and the causes not excluded, from: I homology, II xenology, III homoplasy, IV abiotic mimicry, V method artefact, VI catalogue and time artefact. Then name the measurement that would decide between the histories, with its limit, and the result that would move the card to a named cause or to dropped.
