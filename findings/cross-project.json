@@ -1,0 +1,172 @@
+{
+  "schema": "life-cross-project-findings/1",
+  "repository": "clickbytes/lifeform-wannabies",
+  "revision": "fa3a4bc09f28f653e7fd938947da940469518f98",
+  "working_tree_clean": false,
+  "findings": [
+    {
+      "id": "OC-0001",
+      "title": "A bright structure appears in rewetted soil crust where the dry panel shows none",
+      "type": "observation",
+      "native_type": "overlooked-observation card",
+      "status": "complete",
+      "statement": "In a fixed, stained, dried and rewetted soil crust, the wet panel of one field carries bright structures that have no counterpart at the same coordinates in the dry panel of the same field.",
+      "observed_unit": "One field of one specimen, with no stated denominator of matchable structures. The authors label four corresponding structures. Of six interior bright patches this repository resolved in the wet panel, three had a unique dry counterpart and three had none.",
+      "source": {
+        "record_path": "cards/OC-0001.md",
+        "locator": "Figure 4, panels P and Q",
+        "external_id": null
+      },
+      "method": {
+        "description": "time points: Two. One dry panel and one wet panel of the same field. The published record has no frame between them and none before the dry panel, so the order of events during wetting is not recorded.; depth handling: Collapsed. Each panel is a maximum-intensity projection over ten adjacent sections, so every slice is reduced to one plane and depth is not recoverable from the published image.; channel/instrument: Visible light after glutaraldehyde fixation and staining, published as an RGB JPEG of 750 by 894 pixels. No fluorescence channel, no spectral separation and no time-resolved signal.",
+        "version": null
+      },
+      "limits": [
+        "Taken from this repository's own reading of the two published panels (life.md, the section on what persists between rainfall events, and analyses/soil_crust_points.json, which pins the figure JPEG by SHA-256). The article's full text was not re-read for this card. The authors state continuity for four structures they label; the patches without a counterpart are this repository's count, not theirs.",
+        "The source record says this repository-derived statement was not found verbatim in the cited source.",
+        "The deciding record is missing: The per-slice voxel stack for the field of figure 4P-Q, ten slices dry and ten slices wet, or any per-slice image of that field. The published figure caption states the projection; the slices themselves are what separates the two histories."
+      ],
+      "next_step": "The per-slice voxel stack for the field of figure 4P-Q, ten slices dry and ten slices wet, or any per-slice image of that field. The published figure caption states the projection; the slices themselves are what separates the two histories.",
+      "evidence_group": "SRC-crustwet",
+      "novelty": "unknown",
+      "novelty_search": null
+    },
+    {
+      "id": "OC-0001-R",
+      "title": "A bright structure appears in rewetted soil crust where the dry panel shows none: result no_record",
+      "type": "observation",
+      "native_type": "overlooked-observation card result/no_record",
+      "status": "no_record",
+      "statement": "Two constructed ten-slice stacks give the same projection of a wet soil-crust patch even though they place it at different depths. The public supplements lack the individual slices for the dry and wet field in Fig. 4P–Q. Those slices would help distinguish swelling in place from material entering the imaged volume.",
+      "observed_unit": null,
+      "source": {
+        "record_path": "cards/OC-0001.md",
+        "locator": "Figure 4, panels P and Q",
+        "external_id": null
+      },
+      "method": {
+        "description": null,
+        "version": null
+      },
+      "limits": [
+        "Taken from this repository's own reading of the two published panels (life.md, the section on what persists between rainfall events, and analyses/soil_crust_points.json, which pins the figure JPEG by SHA-256). The article's full text was not re-read for this card. The authors state continuity for four structures they label; the patches without a counterpart are this repository's count, not theirs.",
+        "The source record says this repository-derived statement was not found verbatim in the cited source.",
+        "The deciding record is missing: The per-slice voxel stack for the field of figure 4P-Q, ten slices dry and ten slices wet, or any per-slice image of that field. The published figure caption states the projection; the slices themselves are what separates the two histories.",
+        "This is a bounded search result; it is not a measured biological negative.",
+        "The closing result has no structured method or model-version field in the card.",
+        "The closing result has no structured observation-unit field in the card."
+      ],
+      "next_step": "The per-slice voxel stack for the field of figure 4P-Q, ten slices dry and ten slices wet, or any per-slice image of that field. The published figure caption states the projection; the slices themselves are what separates the two histories.",
+      "evidence_group": "SRC-crustwet",
+      "novelty": "unknown",
+      "novelty_search": null
+    },
+    {
+      "id": "OC-0002",
+      "title": "One aggregate becomes two in a display film, and the film is the only record of the moment between",
+      "type": "observation",
+      "native_type": "overlooked-observation card",
+      "status": "complete",
+      "statement": "In the diatom section of the published supplement, a panel that holds one bright aggregate in earlier frames holds two separated aggregates in later frames.",
+      "observed_unit": "Five diatom panels and one polystyrene sequence, each shown once, selected by the authors for display. The article's 205 breakup events are a study-wide count and are not the denominator of this film. Nothing states how the five panels were chosen from the study.",
+      "source": {
+        "record_path": "cards/OC-0002.md",
+        "locator": "Supplementary video 1, diatom section, frames 163 to 703",
+        "external_id": null
+      },
+      "method": {
+        "description": "time points: 1,632 frames in presentation order, of which the diatom section is 163 to 703. The film states its own rate against the experiment, \"1/15 x real speed\", which is the only statement of experimental timing in the public material. Playback seconds are not experiment seconds, and the container's nominal rate of 600 frames per second is an artefact of the file.; depth handling: None. A single projection with no depth channel, no focal series and no stated depth of field. Two objects at different depths are one object in this record whenever they overlap.; channel/instrument: One greyscale intensity channel, bright aggregate on black, rendered into a 1920 by 1080 presentation with titles, species labels, institutional marks and an e-mail address burned into the image.",
+        "version": null
+      },
+      "limits": [
+        "The reading level describes the supplementary film, which was read in full and at frame level; the article's main text was not read for this card, and the source record sources/songbreakup.md logs that. The film announces the event in its own caption: \"Supplementary gifs showing deformation and breakup of diatom aggregates\". That the panels show breakup is the authors' statement. Which frames hold a transition, and whether those frames decide between the two histories, is not stated by anyone and is what this card asks."
+      ],
+      "next_step": "Use the measurement and closure criterion recorded in the card's 'What would close it' section.",
+      "evidence_group": "SRC-songbreakup",
+      "novelty": "unknown",
+      "novelty_search": null
+    },
+    {
+      "id": "OC-0002-R",
+      "title": "One aggregate becomes two in a display film, and the film is the only record of the moment between: result does_not_distinguish",
+      "type": "model_result",
+      "native_type": "overlooked-observation card result/does_not_distinguish",
+      "status": "does_not_distinguish",
+      "statement": "In all four eligible diatom film panels, the projected-area ratio at separation fell below its own event-free range (5th–95th percentiles). In panel a, total brightness also fell. Neither measurement established that one aggregate broke rather than two overlapping aggregates moving apart. An independent view in depth could distinguish those histories.",
+      "observed_unit": null,
+      "source": {
+        "record_path": "cards/OC-0002.md",
+        "locator": "Supplementary video 1, diatom section, frames 163 to 703",
+        "external_id": null
+      },
+      "method": {
+        "description": null,
+        "version": null
+      },
+      "limits": [
+        "The reading level describes the supplementary film, which was read in full and at frame level; the article's main text was not read for this card, and the source record sources/songbreakup.md logs that. The film announces the event in its own caption: \"Supplementary gifs showing deformation and breakup of diatom aggregates\". That the panels show breakup is the authors' statement. Which frames hold a transition, and whether those frames decide between the two histories, is not stated by anyone and is what this card asks.",
+        "The closing result has no structured method or model-version field in the card.",
+        "The closing result has no structured observation-unit field in the card."
+      ],
+      "next_step": "Use the measurement and closure criterion recorded in the card's 'What would close it' section.",
+      "evidence_group": "SRC-songbreakup",
+      "novelty": "unknown",
+      "novelty_search": null
+    },
+    {
+      "id": "OC-0003",
+      "title": "Three FR2 windows exceed a null whose four parameters nobody measured",
+      "type": "observation",
+      "native_type": "overlooked-observation card",
+      "status": "complete",
+      "statement": "On the FR2 well genealogy, three of sixteen eligible windows show a gain from knowing the earlier donor, after the recipient's pre-feed reading is added to both models, that lies above the 95th percentile of a passive-carryover null: drift G5-G7 (+0.00139 A400), selection G2-G4 (+0.00059) and selection G7-G9 (+0.00178). The null's retention, founder SD, innovation SD and measurement-error SD are all assumed.",
+      "observed_unit": "Every one of the 96 wells of each arm at each generation; sixteen of eighteen windows are eligible, the two that start at generation 8 lacking a final pre-feed reading. A well holds an unknown number of vesicles and none is followed.",
+      "source": {
+        "record_path": "cards/OC-0003.md",
+        "locator": "simulations/well-carryover/benchmark.tsv, column above_p95, rows D 5, S 2 and S 7; parameters in simulations/well-carryover/example.json",
+        "external_id": null
+      },
+      "method": {
+        "description": "time points: Two readings per well in each cycle: a pre-feed reading after the transfer, for generations 1 to 9, and an endpoint reading, for generations 0 to 10. Nothing within a cycle, and no reading of the donor between its own endpoint and the transfer.; depth handling: One optical absorbance of the whole well. No spatial resolution inside a well, and no separate reading of the transferred material.; channel/instrument: Absorbance at 400 nm (A400) only. No size, count, composition, label or lineage marker, so the two histories cannot be told apart by what was measured, only by how the readings relate.",
+        "version": null
+      },
+      "limits": [
+        "The statement is this repository's own result on the study's data, not a statement of the article. The extract fr2.csv was used as it stands; the article was not read for this card, as sources/vesselect.md logs.",
+        "The source record says this repository-derived statement was not found verbatim in the cited source."
+      ],
+      "next_step": "Use the measurement and closure criterion recorded in the card's 'What would close it' section.",
+      "evidence_group": "SRC-vesselect",
+      "novelty": "unknown",
+      "novelty_search": null
+    },
+    {
+      "id": "OC-0003-R",
+      "title": "Three FR2 windows exceed a null whose four parameters nobody measured: result no_record",
+      "type": "observation",
+      "native_type": "overlooked-observation card result/no_record",
+      "status": "no_record",
+      "statement": "Three of 16 eligible FR2 well comparisons still exceeded the passive-carryover model's 95th percentile after 2,000 replicates at its assumed parameters. The pre-feed readings could not calibrate that model: estimated reading noise conflicted with the initial wells' variance. Repeated readings of the same well would help separate optical error from variation in transferred material.",
+      "observed_unit": null,
+      "source": {
+        "record_path": "cards/OC-0003.md",
+        "locator": "simulations/well-carryover/benchmark.tsv, column above_p95, rows D 5, S 2 and S 7; parameters in simulations/well-carryover/example.json",
+        "external_id": null
+      },
+      "method": {
+        "description": null,
+        "version": null
+      },
+      "limits": [
+        "The statement is this repository's own result on the study's data, not a statement of the article. The extract fr2.csv was used as it stands; the article was not read for this card, as sources/vesselect.md logs.",
+        "The source record says this repository-derived statement was not found verbatim in the cited source.",
+        "This is a bounded search result; it is not a measured biological negative.",
+        "The closing result has no structured method or model-version field in the card.",
+        "The closing result has no structured observation-unit field in the card."
+      ],
+      "next_step": "Use the measurement and closure criterion recorded in the card's 'What would close it' section.",
+      "evidence_group": "SRC-vesselect",
+      "novelty": "unknown",
+      "novelty_search": null
+    }
+  ]
+}

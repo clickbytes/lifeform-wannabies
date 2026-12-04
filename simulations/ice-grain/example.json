@@ -1,0 +1,9 @@
+{
+  "goal": "ice-uptake",
+  "models": {"ice-grain": {
+    "bins": {"value": 10, "unit": "1", "basis": "assumed", "source": "Ideal radial bins in iterations/plan-ice-grain.md"},
+    "burial": {"value": 0.1, "unit": "1", "basis": "assumed", "source": "Overgrowth thickness divided by final radius"},
+    "mixed": {"value": 0, "unit": "1", "basis": "assumed", "source": "All deposited material remains in the assigned shell"}
+  }},
+  "target": {"from": "ice-grain.liquid_buried", "unit": "1", "at_least": 0.100001, "question": "Does the bin contrast exceed twice the assumed 0.05 absolute error at the stated precision?"}
+}

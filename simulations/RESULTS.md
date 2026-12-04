@@ -8,6 +8,7 @@ FR2 compares measured well readings with a passive null. The other results are p
 
 | Question | Result | Threshold | Met in scenario |
 | --- | ---: | ---: | --- |
+| [Does the bin contrast exceed twice the assumed 0.05 absolute error at the stated precision?](ice-grain/example.json) | 0.783 1 | ≥ 0.100001 1 | yes |
 | [Can the camera take at least two pictures on the incoming path for 80% of these simulated arrivals?](arrival-example.json) | 50.00% | ≥ 80.00% | no |
 | [Can at least half the eligible events be followed and correctly identified?](tracking-recovery/example.json) | 36.00% | ≥ 50.00% | no |
 | [After adjusting for the pre-feed reading, does the gain from knowing the earlier donor in G5–G7 reach the 95th percentile of this passive-transfer null? The result is the difference from that percentile.](well-carryover/example.json) | -0.00106658 A400 | ≥ 0 A400 | no |

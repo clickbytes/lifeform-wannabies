@@ -11,6 +11,12 @@ simulations/microgel-chamber/sweep.tsv text eol=lf
 simulations/COVERAGE.md text eol=lf
 simulations/STATUS.md text eol=lf
 simulations/RESULTS.md text eol=lf
+simulations/ice-grain/*.py text eol=lf
+simulations/ice-grain/example.json text eol=lf
+simulations/ice-grain/between-grid.json text eol=lf
+simulations/ice-grain/standard-calibration.json text eol=lf
+iterations/ice-depth-result.md text eol=lf
+simulations/ice-grain/*.tsv text eol=lf
 
 # gofmt writes LF and reports a file with CRLF as unformatted, so a Go file checked out
 # on Windows with core.autocrlf would fail `gofmt -l` without any change to its content.

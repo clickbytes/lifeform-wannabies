@@ -4,6 +4,19 @@ LIFE has images of gel particles (marine microgels) in seawater and, from a sepa
 
 [What does it mean to follow one particle and its descendants? An example and search terms](HOW-TO-READ.md)
 
+## Can the depth profile of an organic molecule identify how an ice grain acquired it?
+
+**Evidence** — decisive observation missing.
+A fresh grain has a candidate acetaldehyde impact signature. Adsorption onto growing grains is a published route.
+
+Measure depth response and held-out freezing, coating and overgrowth batches at matched retained amounts. [LIFE](../simulations/ice-grain/README.md)
+
+Method · Exact spherical shells with placement, segregation and depth-response sensitivity
+
+Rating · foundation 2, decidability 2, leverage 1 of 3; answered elsewhere: partly (2026-12-04, [scale](../iterations/plan-question-ratings.md)). The spectral comparison and ice adsorption have primary sources. Known-history batches could calibrate a depth assay. The inference concerns one acquisition step.
+
+Implemented · `ice-grain`
+
 ## Can the camera see a particle on its way into view?
 
 **Evidence** — some observations available.

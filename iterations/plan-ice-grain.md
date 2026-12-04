@@ -1,0 +1,9 @@
+# Can a depth measurement recover the uptake history of an ice grain?
+
+4 December 2026. Design calculation on main starting from fa3a4bc09f28f653e7fd938947da940469518f98. The study unit is one ideal spherical grain. The published spectral match and the proposed burial mechanism are already known. No Cassini event is reserved as a labelled validation grain.
+
+Compare equal radii and equal total retained solute. Assume liquid uptake gives uniform concentration per ice volume. Compare an infinitesimal surface coating and the same coating buried under ice of thickness 0.02, 0.10 or 0.25 final radii. Include a sensitivity case where 90% of the deposited solute redistributes uniformly. These are imposed end states. No rates or concentrations have been measured for these scenarios.
+
+Predict before calculation that the bulk measurement is identical in all cases. A depth bin can separate coating from liquid when the excess solute in that bin exceeds twice the absolute error per bin. Surface and buried deposition should coincide whenever both fall in the outermost bin. For a coating on a bin boundary, assign it to the deeper bin. Compare 1, 4, 10 and 50 equal radial bins. Use exact shell volumes, with independent absolute error bounds of 0.05 of total solute per bin as a design assumption. Report the maximum bin difference and the limiting error (half that difference). No time integration or radial solver mesh is required.
+
+For empirical validation, calibrate depth response and uncertainty on labelled ice standards, then reserve entire independent preparation batches from each of the three routes before choosing a classifier. Track final radius, deposition and freezing temperatures, added ice thickness and total retained solute. Score blinded batches and report ambiguous cases separately.

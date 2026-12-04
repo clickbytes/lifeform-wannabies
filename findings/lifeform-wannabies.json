@@ -18,8 +18,8 @@
       "refuted": 0,
       "withdrawn": 0
     },
-    "questions_open": 10,
-    "questions": 10,
+    "questions_open": 11,
+    "questions": 11,
     "decisions_in_force": 3,
     "iterations_closed": 0,
     "sources": 3,
@@ -108,6 +108,13 @@
     "direction": null
   },
   "open_questions": [
+    {
+      "id": "ice-uptake",
+      "title": "Can the depth profile of an organic molecule identify how an ice grain acquired it?",
+      "needs": [
+        "Measure depth response and held-out freezing, coating and overgrowth batches at matched retained amounts."
+      ]
+    },
     {
       "id": "arrival",
       "title": "Can the camera see a particle on its way into view?",

@@ -16,3 +16,13 @@ The [clickbytes index](https://github.com/clickbytes/clickbytes) reads the same 
 python -B tools/findings.py --out findings/lifeform-wannabies.json
 python -B tools/findings.py --check
 ```
+
+## Cross-project work
+
+The five-project programme uses a separate generated format that preserves each source project's record and evidence unit. See the [cross-project findings contract](../docs/cross-project-findings.md) and the [current repository baseline](../iterations/cross-project-status-2026-12-04.md). The project report above remains generated from this repository's cards.
+
+Generate or check LIFE's cross-project report with `python -B tools/cross_project_findings.py` or `python -B tools/cross_project_findings.py --check`. It is saved separately as [cross-project.json](cross-project.json). Missing source metadata stays null and is listed as a limitation.
+
+## Indexing the five project reports
+
+Use `python -B tools/cross_project_index.py` with one `--report owner/name=PATH` argument for each local `findings/cross-project.json`. The index records source revisions and report hashes, links to source records only when the source tree is clean, and lists null evidence groups as unresolved. Matching publication identifiers are review leads; they do not establish that observations are independent. Repeat the same arguments with `--check` to verify the saved [cross-project index](cross-project-index.json).
