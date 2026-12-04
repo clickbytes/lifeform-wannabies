@@ -145,7 +145,7 @@
     "models": ["tracking-recovery"],
     "field": "partial",
     "known": "The public shear supplement shows five diatom panels and one polystyrene sequence across 1,632 frames. Its six display units supply candidate controls. Reader recovery across windows remains unmeasured.",
-    "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length.",
+    "next": "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length. Record each followed object as a twin vector (dimensions D1–D9 same/different/unknown with method and limit, and a cause of likeness or 'unresolved'), per the shared vocabulary of likeness.",
     "source": "simulations/tracking-recovery/README.md#what-the-public-film-contains",
     "rating": {
       "foundation": 3,
@@ -165,7 +165,7 @@
         "marine snow aggregate fragmentation tracking individual aggregates before and after breakup conserved volume daughter fragments holographic or 3D imaging dataset"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -196,7 +196,7 @@
         "\"From messy chemistry to ecology\" autocatalysis heritability prebiotically plausible chemical systems no-transfer control parent offspring similarity data availability"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -255,7 +255,7 @@
         "structural inheritance non-genetic template gel or membrane daughter rebuilds parent structure new material prion-like cortical inheritance synthetic self-replicating fibres inheritance of structure Otto"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -310,7 +310,7 @@
         "abiotic formation marine gels from dissolved organic matter spontaneous assembly biogenic source of polymers Verdugo provenance"
       ],
       "depth": "three reviews read in full through a fetch agent, quotations in iterations/plan-question-ratings.md; everything else search results and abstracts",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -376,7 +376,7 @@
     "models": ["preservation-null"],
     "field": "partial",
     "known": "LIFE has compared selected microscopy panels and specimen locators. A calibrated false-positive rate for a defined collection remains missing.",
-    "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods.",
+    "next": "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods. Include abiotic biomorphs as controls: carbon–sulfur biomorphs self-assemble in sulfidic settings (Cosmidis and Templeton 2016) and organic biomorphs may be better preserved than microorganisms in early Earth sediments (Nims et al. 2021); a call is then made against both biological and abiotic look-alikes.",
     "source": "life.md#could-unrecognized-forms-already-be-in-collections",
     "rating": {
       "foundation": 3,
@@ -395,7 +395,7 @@
         "blind test experts distinguish microfossils from abiotic biomorphs images classification accuracy study machine learning morphology biogenicity"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   }
   ]

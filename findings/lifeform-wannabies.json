@@ -126,7 +126,7 @@
       "id": "identity",
       "title": "Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears?",
       "needs": [
-        "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length."
+        "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length. Record each followed object as a twin vector (dimensions D1–D9 same/different/unknown with method and limit, and a cause of likeness or 'unresolved'), per the shared vocabulary of likeness."
       ]
     },
     {
@@ -175,14 +175,14 @@
       "id": "frequency",
       "title": "What event frequency could our search have missed?",
       "needs": [
-        "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit."
+        "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit. Rule of three (a calculation, not a published value): if N sites are watched for T years and nothing is seen, the rate is below 3/(N·T) per site per year at about 95% confidence; 10^4 sites for 30 years exclude only rates above 10^-5 per site per year, which still allows about 10^4 events per site per billion years."
       ]
     },
     {
       "id": "preservation",
       "title": "Could preparation, sectioning or minerals produce a fossil-like image?",
       "needs": [
-        "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods."
+        "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods. Include abiotic biomorphs as controls: carbon–sulfur biomorphs self-assemble in sulfidic settings (Cosmidis and Templeton 2016) and organic biomorphs may be better preserved than microorganisms in early Earth sediments (Nims et al. 2021); a call is then made against both biological and abiotic look-alikes."
       ]
     }
   ]

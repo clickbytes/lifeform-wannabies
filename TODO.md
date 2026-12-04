@@ -41,6 +41,8 @@ If new material becomes available, use it ahead of another model sweep. The most
 
 Use the [findings report](findings/README.md) to trace a lead to its card and primary record before counting support across projects. The same film, well series or deposition described twice counts once. Keep novelty open until a dated search for the specific observation and its closest published explanation has been recorded. Questions about frequency, fossils and independent origin retain their existing scope while these narrower tests are performed.
 
+- **Vocabulary of likeness (4 December 2026).** On branch `research/vocabulary`: an audit assigns a sense from the shared vocabulary (recurrent-abiogenesis `docs/VOCABULARY.md`) to each use of origin, heredity, lineage, alive, new, arise and twin in the cards, the question register and `life.md`; ambiguous uses that carry evidence get an annotation of sense, with no statement changed; the preservation question gains abiotic biomorphs as a control and the identity question the D1–D9 vector.
+
 ## Do not undo
 
 - **The order of commits is evidence.** Each card's prediction, and each rating scale, was committed before the record it concerns was examined: `3c6d50d`, `07800f6`, `7b718c2`, `e1b2f3b`, `3969e5c`, `2c4e4b4`. Do not rewrite history on `main`; pull requests were merged with merge commits for this reason.
