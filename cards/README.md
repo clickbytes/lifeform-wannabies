@@ -14,6 +14,8 @@ A card is not a place to argue. It is a place to make one unresolved thing count
 
 ## How to write one
 
+When a card closes, its optional `result.summary` gives the [findings index](../findings/README.md) up to 400 characters for the observation unit, the outcome and its limit. Keep the dated prediction and full result in the card.
+
 The order is fixed, and it is the only part of the method that cannot be repaired afterwards.
 
 1. **Two histories first.** Each needs a name, a description, and a model under `simulations/` that can execute it. The validator rejects a card with fewer than two. If you cannot name a second history, you have a finding, not a card.

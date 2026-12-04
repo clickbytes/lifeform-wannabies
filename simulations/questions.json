@@ -6,6 +6,12 @@
     "source": "RESEARCH_PROGRAM.md#the-argument-each-case-must-carry"
   },
   "models": {
+    "ice-grain": {
+      "settles": "How much contrast an ideal depth measurement retains after burial and redistribution of adsorbed material.",
+      "histories": ["solute retained uniformly from a droplet", "solute deposited on ice and buried"],
+      "stage": "formation", "checked_on": "none",
+      "note": "The third control is an exposed coating. No measured radial profiles enter the calculation."
+    },
     "path-transit": {
       "settles": "How long a particle moving at constant speed along a fully visible straight path stays in view before it settles.",
       "histories": ["slow settling, long visible transit", "fast settling, short visible transit"],
@@ -92,6 +98,19 @@
     }
   },
   "questions": [
+  {
+    "id": "ice-uptake", "question": "Can the depth profile of an organic molecule identify how an ice grain acquired it?",
+    "method": "Exact spherical shells with placement, segregation and depth-response sensitivity",
+    "models": ["ice-grain"], "field": "open",
+    "known": "A fresh grain has a candidate acetaldehyde impact signature. Adsorption onto growing grains is a published route.",
+    "next": "Measure depth response and held-out freezing, coating and overgrowth batches at matched retained amounts.",
+    "source": "simulations/ice-grain/README.md",
+    "rating": {"foundation": 2, "decidability": 2, "leverage": 1, "answered_elsewhere": "partly",
+      "basis": "The spectral comparison and ice adsorption have primary sources. Known-history batches could calibrate a depth assay. The inference concerns one acquisition step.",
+      "sources": ["https://doi.org/10.1038/s41550-025-02655-y", "https://doi.org/10.1021/la204472k"],
+      "queries": ["Darvas acetaldehyde ice adsorption", "Cassini CDA E5 ice grain spectra Khawaja"],
+      "depth": "Published figure captions, data archive description and adsorption abstract.", "date": "2026-12-04"}
+  },
   {
     "id": "arrival",
     "question": "Can the camera see a particle on its way into view?",

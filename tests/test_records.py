@@ -142,6 +142,11 @@ class OverlookedCards(unittest.TestCase):
         value["status"] = "complete"
         value["result"] = {"outcome": "distinguishes", "text": "Only one history fits."}
         validate(value, "overlooked")
+        value["result"]["summary"] = "One history fits the specified comparison."
+        validate(value, "overlooked")
+        value["result"]["summary"] = "x" * 401
+        with self.assertRaisesRegex(RecordError, "result.summary: .*too long"):
+            validate(value, "overlooked")
 
     def test_rejections(self):
         def drop_prediction(v): del v["prediction"]

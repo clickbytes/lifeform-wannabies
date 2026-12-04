@@ -1,5 +1,18 @@
 # Working on Project LIFE
 
+## Prompt operators
+
+The owner can use operators to tune a reply. An operator at either end of a request or bullet applies to that item. Use `vs` between the alternatives to compare. Treat quoted text, code and URLs literally. With no operator, use ordinary judgment. Explicit wording takes precedence.
+
+- `?` asks for the shortest useful answer. `??` adds the main reason. `???` adds evidence, assumptions and relevant trade-offs. Further question marks ask for progressively finer detail where it helps.
+- `!` marks an important point. `!!` gives it higher priority. `!!!` makes it the first thing to address. More marks give an item greater relative priority. Keep confidence tied to the evidence.
+- `A vs B` asks for the strongest case for each alternative and one measurement that could distinguish them.
+- `@` asks for the exact evidence locator, such as a figure, file and row, or workbook cell. For a derived value, show the calculation.
+- `~` asks for the weakest assumption behind a claim and a plausible case where the claim fails.
+- `->` asks for one concrete next action. For a proposed measurement, explain what each outcome would imply.
+
+Combine operators freely. For example, `!!! ? Which measurement comes first` asks for the highest-priority recommendation in a few words. With `~ ? Ten channels are enough`, give the strongest reason that claim could fail in one sentence.
+
 ## Start or resume a session
 
 1. Read [TODO.md](TODO.md) first. Its opening checkpoint says where the interrupted work stopped, what is already verified and which action can be taken next. The user’s current request selects the task. For a general request to resume research, take the first ready research task.
@@ -8,11 +21,13 @@
 
 ## Carry out a task
 
+- **Check for prior work before proposing or starting each substantive task.** Follow the checkpoint to the actual artifact, including uncommitted outputs. Look for the same question or deliverable in relevant handoffs, branches, pull requests and companion projects. For research, also check relevant published work before claiming a gap. Compare the inputs, method and outcome to see exactly what was covered. If existing work answers the request, cite it and reuse it. If coverage is partial, identify the remaining gap and scope the new work to it. Recheck when the task changes or another contributor may have advanced it. When repeating work for verification or independent replication, state that purpose.
 - Treat a research suggestion as a hypothesis to examine. If the evidence points elsewhere, explain why. When two explanations fit the same observation, identify a measurement that could distinguish them and say what each outcome would imply. When that measurement is worth keeping, record it as an [overlooked-observation card](cards/README.md): two named histories, the observer the real study used, the measurement that separates them, a prediction carrying its own date and written before you look, and then the result. Write the prediction and commit it before examining the deciding record; the validator enforces the parts it can.
 - For a new analysis, record the question, observation unit, prior knowledge, eligibility and comparison in `iterations/` before computing the new result. Keep a direct path from a claim to the exact primary figure, source file, workbook cells or film frames. Record input version or checksum and the command that produces the result. The [research programme](RESEARCH_PROGRAM.md) defines the scientific criteria.
 - Follow data at the unit actually observed. A well may contain many vesicles, a particle may enter the field already formed, and two papers may describe the same experiment. Record access limits and distinguish a measured negative from a missing observation. Preserve disagreements with the companion at their source locators.
 - Anything only the owner can decide or do, such as writing to a study's authors, goes in [WAITING.md](WAITING.md), not in a paragraph of TODO.md. Never send, tag, release, merge or delete on the strength of its being listed there.
 - **Findings are computed, not written.** Every clickbytes project reports its leads and unusual established facts to the index at `clickbytes/clickbytes`, which runs `python tools/findings.py` on a bare clone and compiles its README from the JSON (`clickbytes-findings/1`). Here each card is a claim and a closed card adds its result (`-R`); novelty stays `unknown` because the records do not say what others have reported, and the index ranks. The script reads only front matter with the standard library, so keep it free of PyYAML. When a card is added, closed or re-rated, run `python -m unittest tests.test_findings`. Do not hand-write a findings file. The [workflow](.github/workflows/findings.yml) runs the script on `main` and tells the index; it sends the repository name and commit only.
+- For the approved five-project programme, use the separate [cross-project findings contract](docs/cross-project-findings.md) and its schema. Keep this repository's `clickbytes-findings/1` interface intact; the cross-project report links to source records and groups repeated descriptions of the same study or dataset.
 - Use [TODO.md](TODO.md) for live work, `iterations/` for protocols and results, and `migration/handoffs/` for completed or partial migration packets. Use the existing [record templates](templates/) and [ID map](migration/id-map.json) when a packet calls for structured records.
 - Before adding a model, read the [coverage table](simulations/COVERAGE.md), generated by `python simulations/catalog.py --coverage`. It gives each model the question it settles, the two histories it separates, its stage on the axis `formation -> maintenance -> heredity -> lineage` and the data it was checked on, and it lists the steps that have no model or no model checked against data. A new model carries those four fields in `simulations/questions.json`, and `tests/test_coverage.py` fails without them.
 - For a simulation task, run `python simulations/catalog.py --json` from the root and inspect the matching branch and model path before starting a variant. Follow the [simulation workflow](simulations/README.md). In handoffs, cite the branch, full commit, model path, run command and check outcome.

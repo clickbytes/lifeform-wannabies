@@ -1,8 +1,12 @@
+import contextlib
+import io
 import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -46,6 +50,26 @@ class Findings(unittest.TestCase):
     def test_command_prints_the_same_report_as_utf8(self):
         out = subprocess.check_output([sys.executable, "-B", str(ROOT / "tools" / "findings.py")])
         self.assertEqual(json.loads(out.decode("utf-8")), self.report)
+
+    def test_saved_report_matches_the_generator(self):
+        self.assertEqual(findings.main(["--check"]), 0)
+        for card in (ROOT / "cards").glob("OC-*.md"):
+            record, _ = findings.front_matter(card)
+            if "result.summary" in record:
+                self.assertEqual(findings.result_claim(card, ROOT)["statement"], record["result.summary"])
+
+    def test_check_reports_a_missing_or_stale_copy_without_writing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            snapshot = Path(directory) / "copy.json"
+            with patch.object(findings, "SNAPSHOT", snapshot):
+                for content in (None, b"stale"):
+                    if content is not None:
+                        snapshot.write_bytes(content)
+                    error = io.StringIO()
+                    with contextlib.redirect_stderr(error):
+                        self.assertEqual(findings.main(["--check"]), 1)
+                    self.assertIn("copy.json:1: STALE:", error.getvalue())
+                    self.assertEqual(snapshot.read_bytes() if snapshot.exists() else None, content)
 
     def test_runs_without_pyyaml(self):
         # The index runs the script on a bare clone, so it must not import the record loader.
