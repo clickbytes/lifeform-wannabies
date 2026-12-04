@@ -17,3 +17,5 @@ These notes cover the tools of a Claude Code session. The rules for the code its
 
 @AGENTS.md
 @TODO.md
+
+- Work may be split among models of different capability; the roles and rules are in [AGENTS.md](AGENTS.md#dividing-work-among-models).
