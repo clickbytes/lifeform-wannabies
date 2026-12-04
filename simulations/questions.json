@@ -319,7 +319,7 @@
     "method": "Interval-censored onset against entry, activation and detection-threshold crossing",
     "models": ["onset-history"],
     "field": "open",
-    "known": "The four-group microgel audit found no accessible free-gel trajectory spanning a calibrated pre-appearance field and subsequent fate.",
+    "known": "The four-group microgel audit found no accessible free-gel trajectory spanning a calibrated pre-appearance field and subsequent fate. A start that takes longer than the window of observation to become detectable cannot be seen by watching, however many sites are watched; only substitutes for time (space for time, archives dated by geology, acceleration, accumulated traces) can reach it.",
     "next": "Compare the same particle before and after the change. Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence.",
     "source": "life.md#natural-microgel-history",
     "rating": {
@@ -337,7 +337,7 @@
         "emergence of autocatalysis observed onset serial transfer experiment time of first appearance versus detection threshold prebiotic chemistry"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
@@ -347,7 +347,7 @@
     "models": ["effective-exposure"],
     "field": "open",
     "known": "The manuscript has conditional detection calculations. Field exposure and end-to-end classification efficiency for a qualifying origin remain uncalibrated.",
-    "next": "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit.",
+    "next": "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit. Rule of three (a calculation, not a published value): if N sites are watched for T years and nothing is seen, the rate is below 3/(N·T) per site per year at about 95% confidence; 10^4 sites for 30 years exclude only rates above 10^-5 per site per year, which still allows about 10^4 events per site per billion years.",
     "source": "RESEARCH_PROGRAM.md#questions-that-should-drive-the-next-iteration",
     "rating": {
       "foundation": 3,
@@ -366,7 +366,7 @@
         "\"multiple origins of life\" on Earth present day detection limits search for second sample of life desert varnish Cleland Copley upper limit"
       ],
       "depth": "search results and abstracts; no full text read",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   },
   {
