@@ -83,6 +83,8 @@ A renewed analysis needs to link a micrograph, position in the rock, preparation
 
 Two controls can already be compared. A diverse microbial community was confirmed in borehole water from Belgium's Boom Clay. The same study showed SEM structures smaller than 0.1 µm whose origin the authors could not establish. Activity of a whole sample therefore leaves the smallest object in an image unresolved. In medical “nanobacteria,” Cisar and colleagues showed apatite precipitation persisting over successive transfers, while 16S sequences previously attributed to the particles matched a known contaminant. Two apparently compatible signals can have different sources. The Australian core would benefit most from correlated chemistry, structure, and change in **the same filament**. [@boom; @cisar; @uwins]
 
+The base rate of such closures across claims of new life, with nanobacteria and arsenic-substituting bacteria among them, is kept in Supplement D.5 of the companion compendium, *Recurrent Abiogenesis on Earth*; it is not repeated here.
+
 ### Microgels and other natural organic aggregates
 
 In Verdugo's experiment, nine filtered seawater samples were incubated for 144 hours to form gels. During later observations of colonization, bacterial activity was stopped in successive samples every 80 minutes. This design documents changes in bacterial density within gels, while leaving the history of any individual gel between samples unknown. Related studies found transparent polysaccharide-rich particles (TEP) in seawater, as well as protein-containing particles identified with Coomassie dye (CSP). These classes are defined by detection methods and may overlap. [@chin; @verdugo; @tep; @csp]
