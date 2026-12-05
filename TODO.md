@@ -43,6 +43,9 @@ Use the [findings report](findings/README.md) to trace a lead to its card and pr
 
 - **Vocabulary of likeness (4 December 2026).** On branch `research/vocabulary`: an audit assigns a sense from the shared vocabulary (recurrent-abiogenesis `docs/VOCABULARY.md`) to each use of origin, heredity, lineage, alive, new, arise and twin in the cards, the question register and `life.md`; ambiguous uses that carry evidence get an annotation of sense, with no statement changed; the preservation question gains abiotic biomorphs as a control and the identity question the D1–D9 vector.
 
+- **Replies to the letters of 5 December 2026 (W-01, W-02, W-06).** When one arrives, record it on its card with the date, and if data come, write the prediction for its use before opening the data.
+- **Radiocarbon of this project's suspects (Half-Life 3, I-0001, 5 December 2026).** No radiocarbon measurement of the suspects' own carbon was found for marine microgels, marine snow aggregates, the OC-0001 crust, the BA3A vesicles or the nanobes. The persistence of a microgel can therefore not yet be read against the age of its carbon. See clickbytes/half-life-3 `data/suspects.csv`.
+
 ## Do not undo
 
 - **The order of commits is evidence.** Each card's prediction, and each rating scale, was committed before the record it concerns was examined: `3c6d50d`, `07800f6`, `7b718c2`, `e1b2f3b`, `3969e5c`, `2c4e4b4`. Do not rewrite history on `main`; pull requests were merged with merge commits for this reason.
