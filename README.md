@@ -31,9 +31,7 @@ Every entry carries a rating from 0 to 3 on three separate axes, fixed in [the r
 
 **Waiting on the owner** ([WAITING.md](WAITING.md)). Nothing here is done on anyone's behalf.
 
-- W-01 (F3 D2 L2): Write to the corresponding author of the soil crust study, Yuanming Zhang, using [the draft](correspondence/crust-authors.md), addressed from the article's own correspondence line.
-- W-02 (F3 D2 L2): Write to the corresponding author of the marine snow film, Matthew J. Rau, using [the draft](correspondence/song-authors.md), and optionally to the data repository about two linked datasets that read "Data not available".
-- W-06 (F2 D2 L2): Ask the authors of the vesicle-population study (Sokolskyi and Baum, Langmuir 2026) how the pre-feed reading was taken and whether repeated optical readings of the same well exist.
+- None.
 
 **Trails and incomplete investigations** ([cards](cards/README.md)): histories that left the same trace and were not separated.
 
