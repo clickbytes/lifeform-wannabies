@@ -26,6 +26,11 @@ Verification on 4 December passed for the saved report, all 122 unit tests, the 
 
 *To resume.* Start with [WAITING.md](WAITING.md): three letters wait for the owner's own account, and they are what the three cards depend on. Work that needs nobody's answer, in the order last recommended: (1) a model that separates inheritance by a gel from the identity of the organism that produced its polymers, under its own protocol with fresh seeds, which D-0003 names as missing; (2) a blinded reading of public tracking benchmarks with annotated divisions, for the identity question; (3) reading Chin and colleagues 1998 and the two works that did not load, before the persistence rating is touched again; (4) a protocol for the two BCO-DMO datasets linked to the film's article, written and committed before any file of theirs is opened. Before anything else run `python -m unittest discover -s tests`, `python tools/consistency.py`, `python tools/records.py` and `python tools/threads.py --check`; all four passed at the pause, with 114 tests.
 
+## From the sibling repositories (5 December 2026)
+
+- **A measurement for the microgel questions.** half-life-3 drafted a protocol: a ¹³C nanoSIMS pulse-chase on marine microgels against a fresh-gel null. It asks whether form or composition persists in a gel while its material is replaced, beyond a gel formed fresh under the same conditions. It bears on this project's persistence and heredity questions for microgels. It is a draft and has not been run. Link it to the matching cards when it is released.
+- **No non-living organic structure has been measured for form against exchange.** half-life-3's iteration on exchange across elements found form kept beyond the old material only in iron–polymer solids, as accounting. It was not tested against a fresh-structure null.
+
 ## Recommended next steps after the findings review (4 December 2026)
 
 This is a proposed order for resuming research. The owner paused research on 3 December. The ranking gives priority to a comparison that could change a conclusion, an independent way to check it, and the cost of obtaining the missing observation.
