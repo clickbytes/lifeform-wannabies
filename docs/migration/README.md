@@ -31,7 +31,7 @@ Full migration means all current content has an explicit destination, all biblio
 - Record evidence for persistence, heredity, independent origin, and contemporary origin separately. Do not calculate an overall probability of abiogenesis from them.
 - Use the companion repository as a structural reference and comparison source. Its findings require their own provenance before adoption here. A result appearing in both repositories is still one result if it rests on the same primary evidence.
 - Keep mechanical migration and scientific correction in separate commits. Establish a faithful first build before changing a scientific statement.
-- Do not add a license, DOI, affiliation, additional author, or claim of peer review during migration. Record any desired publication-policy change as a decision requiring the author's choice.
+- Do not add a license, DOI, affiliation, additional author, or claim of peer review during migration. Record any desired publication-policy change as a decision requiring the author's choice. (2026-12-09: the author chose to dedicate the project to the public domain, CC0 1.0; see LICENSE and CREDITS.md. This is that decision, recorded here.)
 
 The structural reference is [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis/tree/f5a5cec9507191f10ba36106db30d30857e72716), as inspected during the preceding repository comparison. Adopt its useful separation of records and narrative; implement the smaller contracts defined here.
 

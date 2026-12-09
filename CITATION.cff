@@ -8,6 +8,7 @@ authors:
   - given-names: "Paweł"
     family-names: "Potępa"
 repository-code: "https://github.com/clickbytes/lifeform-wannabies"
+license: CC0-1.0
 abstract: >-
   A versioned hypothesis paper and evidence audit asking whether contemporary
   natural environments can produce new systems with heritable organization,
